@@ -1,0 +1,2590 @@
+{
+ "models": {
+  "c17": {
+   "name": "Clássica 17 · Dó",
+   "root": "C",
+   "source": "Padrão",
+   "voice": "acustica",
+   "rows": [
+    [
+     "D6",
+     "B5",
+     "G5",
+     "E5",
+     "C5",
+     "A4",
+     "F4",
+     "D4",
+     "C4",
+     "E4",
+     "G4",
+     "B4",
+     "D5",
+     "F5",
+     "A5",
+     "C6",
+     "E6"
+    ]
+   ]
+  },
+  "c21": {
+   "name": "Estendida 21 · Dó",
+   "root": "C",
+   "source": "Padrão",
+   "voice": "acustica",
+   "rows": [
+    [
+     "D6",
+     "B5",
+     "G5",
+     "E5",
+     "C5",
+     "A4",
+     "F4",
+     "D4",
+     "B3",
+     "G3",
+     "F3",
+     "A3",
+     "C4",
+     "E4",
+     "G4",
+     "B4",
+     "D5",
+     "F5",
+     "A5",
+     "C6",
+     "E6"
+    ]
+   ]
+  },
+  "c5": {
+   "name": "Mini 5 · Dó",
+   "root": "C",
+   "source": "Virtual",
+   "voice": "cristal",
+   "rows": [
+    [
+     "F4",
+     "D4",
+     "C4",
+     "E4",
+     "G4"
+    ]
+   ]
+  },
+  "c6": {
+   "name": "Mini 6 · Dó",
+   "root": "C",
+   "source": "Virtual",
+   "voice": "cristal",
+   "rows": [
+    [
+     "A4",
+     "F4",
+     "D4",
+     "C4",
+     "E4",
+     "G4"
+    ]
+   ]
+  },
+  "c8": {
+   "name": "Mini 8 · Dó",
+   "root": "C",
+   "source": "Virtual",
+   "voice": "cristal",
+   "rows": [
+    [
+     "C5",
+     "A4",
+     "F4",
+     "D4",
+     "C4",
+     "E4",
+     "G4",
+     "B4"
+    ]
+   ]
+  },
+  "c10": {
+   "name": "Diatônica 10 · Dó",
+   "root": "C",
+   "source": "Virtual",
+   "voice": "caixa",
+   "rows": [
+    [
+     "E5",
+     "C5",
+     "A4",
+     "F4",
+     "D4",
+     "C4",
+     "E4",
+     "G4",
+     "B4",
+     "D5"
+    ]
+   ]
+  },
+  "c12": {
+   "name": "Diatônica 12 · Dó",
+   "root": "C",
+   "source": "Virtual",
+   "voice": "caixa",
+   "rows": [
+    [
+     "G5",
+     "E5",
+     "C5",
+     "A4",
+     "F4",
+     "D4",
+     "C4",
+     "E4",
+     "G4",
+     "B4",
+     "D5",
+     "F5"
+    ]
+   ]
+  },
+  "c13": {
+   "name": "Diatônica 13 · Dó",
+   "root": "C",
+   "source": "Virtual",
+   "voice": "caixa",
+   "rows": [
+    [
+     "G5",
+     "E5",
+     "C5",
+     "A4",
+     "F4",
+     "D4",
+     "C4",
+     "E4",
+     "G4",
+     "B4",
+     "D5",
+     "F5",
+     "A5"
+    ]
+   ]
+  },
+  "c15": {
+   "name": "Diatônica 15 · Dó",
+   "root": "C",
+   "source": "Virtual",
+   "voice": "caixa",
+   "rows": [
+    [
+     "B5",
+     "G5",
+     "E5",
+     "C5",
+     "A4",
+     "F4",
+     "D4",
+     "C4",
+     "E4",
+     "G4",
+     "B4",
+     "D5",
+     "F5",
+     "A5",
+     "C6"
+    ]
+   ]
+  },
+  "c16": {
+   "name": "Diatônica 16 · Dó",
+   "root": "C",
+   "source": "Virtual",
+   "voice": "caixa",
+   "rows": [
+    [
+     "D6",
+     "B5",
+     "G5",
+     "E5",
+     "C5",
+     "A4",
+     "F4",
+     "D4",
+     "C4",
+     "E4",
+     "G4",
+     "B4",
+     "D5",
+     "F5",
+     "A5",
+     "C6"
+    ]
+   ]
+  },
+  "c18": {
+   "name": "Diatônica 18 · Dó",
+   "root": "C",
+   "source": "Virtual",
+   "voice": "caixa",
+   "rows": [
+    [
+     "F6",
+     "D6",
+     "B5",
+     "G5",
+     "E5",
+     "C5",
+     "A4",
+     "F4",
+     "D4",
+     "C4",
+     "E4",
+     "G4",
+     "B4",
+     "D5",
+     "F5",
+     "A5",
+     "C6",
+     "E6"
+    ]
+   ]
+  },
+  "c19": {
+   "name": "Diatônica 19 · Dó",
+   "root": "C",
+   "source": "Virtual",
+   "voice": "caixa",
+   "rows": [
+    [
+     "F6",
+     "D6",
+     "B5",
+     "G5",
+     "E5",
+     "C5",
+     "A4",
+     "F4",
+     "D4",
+     "C4",
+     "E4",
+     "G4",
+     "B4",
+     "D5",
+     "F5",
+     "A5",
+     "C6",
+     "E6",
+     "G6"
+    ]
+   ]
+  },
+  "c20": {
+   "name": "Diatônica 20 · Dó",
+   "root": "C",
+   "source": "Virtual",
+   "voice": "caixa",
+   "rows": [
+    [
+     "A6",
+     "F6",
+     "D6",
+     "B5",
+     "G5",
+     "E5",
+     "C5",
+     "A4",
+     "F4",
+     "D4",
+     "C4",
+     "E4",
+     "G4",
+     "B4",
+     "D5",
+     "F5",
+     "A5",
+     "C6",
+     "E6",
+     "G6"
+    ]
+   ]
+  },
+  "c24": {
+   "name": "Diatônica 24 · Dó",
+   "root": "C",
+   "source": "Virtual",
+   "voice": "caixa",
+   "rows": [
+    [
+     "E7",
+     "C7",
+     "A6",
+     "F6",
+     "D6",
+     "B5",
+     "G5",
+     "E5",
+     "C5",
+     "A4",
+     "F4",
+     "D4",
+     "C4",
+     "E4",
+     "G4",
+     "B4",
+     "D5",
+     "F5",
+     "A5",
+     "C6",
+     "E6",
+     "G6",
+     "B6",
+     "D7"
+    ]
+   ]
+  },
+  "b17": {
+   "name": "Diatônica 17 · Si",
+   "root": "B",
+   "source": "Virtual",
+   "voice": "placa",
+   "rows": [
+    [
+     "C#6",
+     "A#5",
+     "F#5",
+     "D#5",
+     "B4",
+     "G#4",
+     "E4",
+     "C#4",
+     "B3",
+     "D#4",
+     "F#4",
+     "A#4",
+     "C#5",
+     "E5",
+     "G#5",
+     "B5",
+     "D#6"
+    ]
+   ]
+  },
+  "bb17": {
+   "name": "Diatônica 17 · Si♭",
+   "root": "A#",
+   "source": "Virtual",
+   "voice": "placa",
+   "rows": [
+    [
+     "C6",
+     "A5",
+     "F5",
+     "D5",
+     "A#4",
+     "G4",
+     "D#4",
+     "C4",
+     "A#3",
+     "D4",
+     "F4",
+     "A4",
+     "C5",
+     "D#5",
+     "G5",
+     "A#5",
+     "D6"
+    ]
+   ]
+  },
+  "d17": {
+   "name": "Diatônica 17 · Ré",
+   "root": "D",
+   "source": "Virtual",
+   "voice": "placa",
+   "rows": [
+    [
+     "E6",
+     "C#6",
+     "A5",
+     "F#5",
+     "D5",
+     "B4",
+     "G4",
+     "E4",
+     "D4",
+     "F#4",
+     "A4",
+     "C#5",
+     "E5",
+     "G5",
+     "B5",
+     "D6",
+     "F#6"
+    ]
+   ]
+  },
+  "a17": {
+   "name": "Diatônica 17 · Lá",
+   "root": "A",
+   "source": "Virtual",
+   "voice": "placa",
+   "rows": [
+    [
+     "B5",
+     "G#5",
+     "E5",
+     "C#5",
+     "A4",
+     "F#4",
+     "D4",
+     "B3",
+     "A3",
+     "C#4",
+     "E4",
+     "G#4",
+     "B4",
+     "D5",
+     "F#5",
+     "A5",
+     "C#6"
+    ]
+   ]
+  },
+  "g17": {
+   "name": "Diatônica 17 · Sol",
+   "root": "G",
+   "source": "Virtual",
+   "voice": "grave",
+   "rows": [
+    [
+     "A5",
+     "F#5",
+     "D5",
+     "B4",
+     "G4",
+     "E4",
+     "C4",
+     "A3",
+     "G3",
+     "B3",
+     "D4",
+     "F#4",
+     "A4",
+     "C5",
+     "E5",
+     "G5",
+     "B5"
+    ]
+   ]
+  },
+  "low17": {
+   "name": "Diatônica 17 · Dó grave",
+   "root": "C",
+   "source": "Virtual",
+   "voice": "grave",
+   "rows": [
+    [
+     "D5",
+     "B4",
+     "G4",
+     "E4",
+     "C4",
+     "A3",
+     "F3",
+     "D3",
+     "C3",
+     "E3",
+     "G3",
+     "B3",
+     "D4",
+     "F4",
+     "A4",
+     "C5",
+     "E5"
+    ]
+   ]
+  },
+  "f21": {
+   "name": "Diatônica 21 · Fá",
+   "root": "F",
+   "source": "Virtual",
+   "voice": "grave",
+   "rows": [
+    [
+     "D6",
+     "A#5",
+     "G5",
+     "E5",
+     "C5",
+     "A4",
+     "F4",
+     "D4",
+     "A#3",
+     "G3",
+     "F3",
+     "A3",
+     "C4",
+     "E4",
+     "G4",
+     "A#4",
+     "D5",
+     "F5",
+     "A5",
+     "C6",
+     "E6"
+    ]
+   ]
+  },
+  "p7": {
+   "name": "Penta 7 · Dó",
+   "root": "C",
+   "source": "Virtual",
+   "voice": "placa",
+   "rows": [
+    [
+     "C5",
+     "G4",
+     "D4",
+     "C4",
+     "E4",
+     "A4",
+     "D5"
+    ]
+   ]
+  },
+  "p9": {
+   "name": "Penta 9 · Lá m",
+   "root": "A",
+   "source": "Virtual",
+   "voice": "placa",
+   "rows": [
+    [
+     "D5",
+     "A4",
+     "E4",
+     "C4",
+     "A3",
+     "D4",
+     "G4",
+     "C5",
+     "E5"
+    ]
+   ]
+  },
+  "p11": {
+   "name": "Penta 11 · Sol",
+   "root": "G",
+   "source": "Virtual",
+   "voice": "placa",
+   "rows": [
+    [
+     "E5",
+     "B4",
+     "G4",
+     "D4",
+     "A3",
+     "G3",
+     "B3",
+     "E4",
+     "A4",
+     "D5",
+     "G5"
+    ]
+   ]
+  },
+  "p12": {
+   "name": "Penta 12 · Lá m",
+   "root": "A",
+   "source": "Virtual",
+   "voice": "placa",
+   "rows": [
+    [
+     "C6",
+     "G5",
+     "D5",
+     "A4",
+     "E4",
+     "C4",
+     "A3",
+     "D4",
+     "G4",
+     "C5",
+     "E5",
+     "A5"
+    ]
+   ]
+  },
+  "p15": {
+   "name": "Modal 15 · Hirajōshi",
+   "root": "D",
+   "source": "Virtual",
+   "voice": "placa",
+   "rows": [
+    [
+     "A6",
+     "E6",
+     "A#5",
+     "F5",
+     "D5",
+     "A4",
+     "E4",
+     "D4",
+     "F4",
+     "A#4",
+     "E5",
+     "A5",
+     "D6",
+     "F6",
+     "A#6"
+    ]
+   ]
+  },
+  "p17": {
+   "name": "Diatônica 17 · Lá menor",
+   "root": "A",
+   "source": "Virtual",
+   "voice": "placa",
+   "rows": [
+    [
+     "B5",
+     "G5",
+     "E5",
+     "C5",
+     "A4",
+     "F4",
+     "D4",
+     "B3",
+     "A3",
+     "C4",
+     "E4",
+     "G4",
+     "B4",
+     "D5",
+     "F5",
+     "A5",
+     "C6"
+    ]
+   ]
+  },
+  "p17-h": {
+   "name": "Harmônica 17 · Ré m harmônica",
+   "root": "D",
+   "source": "Virtual",
+   "voice": "placa",
+   "rows": [
+    [
+     "E6",
+     "C#6",
+     "A5",
+     "F5",
+     "D5",
+     "A#4",
+     "G4",
+     "E4",
+     "D4",
+     "F4",
+     "A4",
+     "C#5",
+     "E5",
+     "G5",
+     "A#5",
+     "D6",
+     "F6"
+    ]
+   ]
+  },
+  "x17": {
+   "name": "Cromática 17 · C4 a E5",
+   "root": "C",
+   "source": "Virtual",
+   "voice": "placa",
+   "rows": [
+    [
+     "E5",
+     "C5",
+     "A4",
+     "F4",
+     "D4",
+     "C4",
+     "E4",
+     "G4",
+     "B4",
+     "D5"
+    ],
+    [
+     "C#5",
+     "G#4",
+     "D#4",
+     "C#4",
+     "F#4",
+     "A#4",
+     "D#5"
+    ]
+   ]
+  },
+  "x24": {
+   "name": "Cromática 24 · C4 a B5",
+   "root": "C",
+   "source": "Virtual",
+   "voice": "placa",
+   "rows": [
+    [
+     "B5",
+     "G5",
+     "E5",
+     "C5",
+     "A4",
+     "F4",
+     "D4",
+     "C4",
+     "E4",
+     "G4",
+     "B4",
+     "D5",
+     "F5",
+     "A5"
+    ],
+    [
+     "A#5",
+     "F#5",
+     "C#5",
+     "G#4",
+     "D#4",
+     "C#4",
+     "F#4",
+     "A#4",
+     "D#5",
+     "G#5"
+    ]
+   ]
+  },
+  "x30": {
+   "name": "Cromática 30 · G3 a C6",
+   "root": "C",
+   "source": "Virtual",
+   "voice": "placa",
+   "rows": [
+    [
+     "C6",
+     "A5",
+     "F5",
+     "D5",
+     "B4",
+     "G4",
+     "E4",
+     "C4",
+     "A3",
+     "G3",
+     "B3",
+     "D4",
+     "F4",
+     "A4",
+     "C5",
+     "E5",
+     "G5",
+     "B5"
+    ],
+    [
+     "A#5",
+     "F#5",
+     "C#5",
+     "G#4",
+     "D#4",
+     "A#3",
+     "G#3",
+     "C#4",
+     "F#4",
+     "A#4",
+     "D#5",
+     "G#5"
+    ]
+   ]
+  },
+  "x32": {
+   "name": "Cromática 32 · F3 a C6",
+   "root": "C",
+   "source": "Virtual",
+   "voice": "placa",
+   "rows": [
+    [
+     "B5",
+     "G5",
+     "E5",
+     "C5",
+     "A4",
+     "F4",
+     "D4",
+     "B3",
+     "G3",
+     "F3",
+     "A3",
+     "C4",
+     "E4",
+     "G4",
+     "B4",
+     "D5",
+     "F5",
+     "A5",
+     "C6"
+    ],
+    [
+     "G#5",
+     "D#5",
+     "A#4",
+     "F#4",
+     "C#4",
+     "G#3",
+     "F#3",
+     "A#3",
+     "D#4",
+     "G#4",
+     "C#5",
+     "F#5",
+     "A#5"
+    ]
+   ]
+  },
+  "x34": {
+   "name": "Cromática 34 · F3 a D6",
+   "root": "C",
+   "source": "Virtual",
+   "voice": "placa",
+   "rows": [
+    [
+     "D6",
+     "B5",
+     "G5",
+     "E5",
+     "C5",
+     "A4",
+     "F4",
+     "D4",
+     "B3",
+     "G3",
+     "F3",
+     "A3",
+     "C4",
+     "E4",
+     "G4",
+     "B4",
+     "D5",
+     "F5",
+     "A5",
+     "C6"
+    ],
+    [
+     "C#6",
+     "G#5",
+     "D#5",
+     "A#4",
+     "F#4",
+     "C#4",
+     "G#3",
+     "F#3",
+     "A#3",
+     "D#4",
+     "G#4",
+     "C#5",
+     "F#5",
+     "A#5"
+    ]
+   ]
+  },
+  "x36": {
+   "name": "Cromática 36 · F3 a E6",
+   "root": "C",
+   "source": "Virtual",
+   "voice": "placa",
+   "rows": [
+    [
+     "D6",
+     "B5",
+     "G5",
+     "E5",
+     "C5",
+     "A4",
+     "F4",
+     "D4",
+     "B3",
+     "G3",
+     "F3",
+     "A3",
+     "C4",
+     "E4",
+     "G4",
+     "B4",
+     "D5",
+     "F5",
+     "A5",
+     "C6",
+     "E6"
+    ],
+    [
+     "C#6",
+     "G#5",
+     "D#5",
+     "A#4",
+     "F#4",
+     "C#4",
+     "G#3",
+     "F#3",
+     "A#3",
+     "D#4",
+     "G#4",
+     "C#5",
+     "F#5",
+     "A#5",
+     "D#6"
+    ]
+   ]
+  },
+  "x37": {
+   "name": "Cromática 37 · C3 a C6",
+   "root": "C",
+   "source": "Virtual",
+   "voice": "placa",
+   "rows": [
+    [
+     "C6",
+     "A5",
+     "F5",
+     "D5",
+     "B4",
+     "G4",
+     "E4",
+     "C4",
+     "A3",
+     "F3",
+     "D3",
+     "C3",
+     "E3",
+     "G3",
+     "B3",
+     "D4",
+     "F4",
+     "A4",
+     "C5",
+     "E5",
+     "G5",
+     "B5"
+    ],
+    [
+     "G#5",
+     "D#5",
+     "A#4",
+     "F#4",
+     "C#4",
+     "G#3",
+     "D#3",
+     "C#3",
+     "F#3",
+     "A#3",
+     "D#4",
+     "G#4",
+     "C#5",
+     "F#5",
+     "A#5"
+    ]
+   ]
+  },
+  "x38": {
+   "name": "Cromática 38 · C3 a C#6",
+   "root": "C",
+   "source": "Virtual",
+   "voice": "placa",
+   "rows": [
+    [
+     "C6",
+     "A5",
+     "F5",
+     "D5",
+     "B4",
+     "G4",
+     "E4",
+     "C4",
+     "A3",
+     "F3",
+     "D3",
+     "C3",
+     "E3",
+     "G3",
+     "B3",
+     "D4",
+     "F4",
+     "A4",
+     "C5",
+     "E5",
+     "G5",
+     "B5"
+    ],
+    [
+     "C#6",
+     "G#5",
+     "D#5",
+     "A#4",
+     "F#4",
+     "C#4",
+     "G#3",
+     "D#3",
+     "C#3",
+     "F#3",
+     "A#3",
+     "D#4",
+     "G#4",
+     "C#5",
+     "F#5",
+     "A#5"
+    ]
+   ]
+  },
+  "x41": {
+   "name": "Cromática 41 · C3 a E6",
+   "root": "C",
+   "source": "Virtual",
+   "voice": "placa",
+   "rows": [
+    [
+     "E6",
+     "C6",
+     "A5",
+     "F5",
+     "D5",
+     "B4",
+     "G4",
+     "E4",
+     "C4",
+     "A3",
+     "F3",
+     "D3",
+     "C3",
+     "E3",
+     "G3",
+     "B3",
+     "D4",
+     "F4",
+     "A4",
+     "C5",
+     "E5",
+     "G5",
+     "B5",
+     "D6"
+    ],
+    [
+     "C#6",
+     "G#5",
+     "D#5",
+     "A#4",
+     "F#4",
+     "C#4",
+     "G#3",
+     "D#3",
+     "C#3",
+     "F#3",
+     "A#3",
+     "D#4",
+     "G#4",
+     "C#5",
+     "F#5",
+     "A#5",
+     "D#6"
+    ]
+   ]
+  },
+  "x42": {
+   "name": "Cromática 42 · C3 a F6",
+   "root": "C",
+   "source": "Virtual",
+   "voice": "placa",
+   "rows": [
+    [
+     "E6",
+     "C6",
+     "A5",
+     "F5",
+     "D5",
+     "B4",
+     "G4",
+     "E4",
+     "C4",
+     "A3",
+     "F3",
+     "D3",
+     "C3",
+     "E3",
+     "G3",
+     "B3",
+     "D4",
+     "F4",
+     "A4",
+     "C5",
+     "E5",
+     "G5",
+     "B5",
+     "D6",
+     "F6"
+    ],
+    [
+     "C#6",
+     "G#5",
+     "D#5",
+     "A#4",
+     "F#4",
+     "C#4",
+     "G#3",
+     "D#3",
+     "C#3",
+     "F#3",
+     "A#3",
+     "D#4",
+     "G#4",
+     "C#5",
+     "F#5",
+     "A#5",
+     "D#6"
+    ]
+   ]
+  },
+  "x48": {
+   "name": "Cromática 48 · C3 a B6",
+   "root": "C",
+   "source": "Virtual",
+   "voice": "placa",
+   "rows": [
+    [
+     "B6",
+     "G6",
+     "E6",
+     "C6",
+     "A5",
+     "F5",
+     "D5",
+     "B4",
+     "G4",
+     "E4",
+     "C4",
+     "A3",
+     "F3",
+     "D3",
+     "C3",
+     "E3",
+     "G3",
+     "B3",
+     "D4",
+     "F4",
+     "A4",
+     "C5",
+     "E5",
+     "G5",
+     "B5",
+     "D6",
+     "F6",
+     "A6"
+    ],
+    [
+     "A#6",
+     "F#6",
+     "C#6",
+     "G#5",
+     "D#5",
+     "A#4",
+     "F#4",
+     "C#4",
+     "G#3",
+     "D#3",
+     "C#3",
+     "F#3",
+     "A#3",
+     "D#4",
+     "G#4",
+     "C#5",
+     "F#5",
+     "A#5",
+     "D#6",
+     "G#6"
+    ]
+   ]
+  },
+  "x49": {
+   "name": "Cromática 49 · C3 a C7",
+   "root": "C",
+   "source": "Virtual",
+   "voice": "placa",
+   "rows": [
+    [
+     "B6",
+     "G6",
+     "E6",
+     "C6",
+     "A5",
+     "F5",
+     "D5",
+     "B4",
+     "G4",
+     "E4",
+     "C4",
+     "A3",
+     "F3",
+     "D3",
+     "C3",
+     "E3",
+     "G3",
+     "B3",
+     "D4",
+     "F4",
+     "A4",
+     "C5",
+     "E5",
+     "G5",
+     "B5",
+     "D6",
+     "F6",
+     "A6",
+     "C7"
+    ],
+    [
+     "A#6",
+     "F#6",
+     "C#6",
+     "G#5",
+     "D#5",
+     "A#4",
+     "F#4",
+     "C#4",
+     "G#3",
+     "D#3",
+     "C#3",
+     "F#3",
+     "A#3",
+     "D#4",
+     "G#4",
+     "C#5",
+     "F#5",
+     "A#5",
+     "D#6",
+     "G#6"
+    ]
+   ]
+  },
+  "x61": {
+   "name": "Cromática 61 · C2 a C7",
+   "root": "C",
+   "source": "Virtual",
+   "voice": "placa",
+   "rows": [
+    [
+     "C7",
+     "A6",
+     "F6",
+     "D6",
+     "B5",
+     "G5",
+     "E5",
+     "C5",
+     "A4",
+     "F4",
+     "D4",
+     "B3",
+     "G3",
+     "E3",
+     "C3",
+     "A2",
+     "F2",
+     "D2",
+     "C2",
+     "E2",
+     "G2",
+     "B2",
+     "D3",
+     "F3",
+     "A3",
+     "C4",
+     "E4",
+     "G4",
+     "B4",
+     "D5",
+     "F5",
+     "A5",
+     "C6",
+     "E6",
+     "G6",
+     "B6"
+    ],
+    [
+     "G#6",
+     "D#6",
+     "A#5",
+     "F#5",
+     "C#5",
+     "G#4",
+     "D#4",
+     "A#3",
+     "F#3",
+     "C#3",
+     "G#2",
+     "D#2",
+     "C#2",
+     "F#2",
+     "A#2",
+     "D#3",
+     "G#3",
+     "C#4",
+     "F#4",
+     "A#4",
+     "D#5",
+     "G#5",
+     "C#6",
+     "F#6",
+     "A#6"
+    ]
+   ]
+  },
+  "hb5": {
+   "name": "HOKEMA B5",
+   "root": "F",
+   "source": "HOKEMA",
+   "voice": "placa",
+   "rows": [
+    [
+     "Ab5",
+     "C5",
+     "F4",
+     "F5",
+     "C6"
+    ]
+   ]
+  },
+  "hb7": {
+   "name": "HOKEMA B7",
+   "root": "C",
+   "source": "HOKEMA",
+   "voice": "placa",
+   "rows": [
+    [
+     "E4",
+     "G3",
+     "D4",
+     "E3",
+     "C4",
+     "A3",
+     "A4"
+    ]
+   ]
+  },
+  "hb9": {
+   "name": "HOKEMA B9",
+   "root": "A",
+   "source": "HOKEMA",
+   "voice": "placa",
+   "rows": [
+    [
+     "A4",
+     "C5",
+     "C4",
+     "A4",
+     "A3",
+     "F4",
+     "E4",
+     "E5",
+     "B4"
+    ]
+   ]
+  },
+  "sansula9": {
+   "name": "Sansula Basic",
+   "root": "A",
+   "source": "HOKEMA",
+   "voice": "membrana",
+   "rows": [
+    [
+     "A4",
+     "C5",
+     "C4",
+     "A4",
+     "A3",
+     "F4",
+     "E4",
+     "E5",
+     "B4"
+    ]
+   ]
+  },
+  "hb11": {
+   "name": "HOKEMA B11 Melody",
+   "root": "G",
+   "source": "HOKEMA",
+   "voice": "placa",
+   "rows": [
+    [
+     "G5",
+     "A4",
+     "E5",
+     "D4",
+     "C5",
+     "G3",
+     "D5",
+     "G4",
+     "F#5",
+     "B4",
+     "A5"
+    ]
+   ]
+  },
+  "sansula11": {
+   "name": "Sansula Basic Melody",
+   "root": "G",
+   "source": "HOKEMA",
+   "voice": "membrana",
+   "rows": [
+    [
+     "G5",
+     "A4",
+     "E5",
+     "D4",
+     "C5",
+     "G3",
+     "D5",
+     "G4",
+     "F#5",
+     "B4",
+     "A5"
+    ]
+   ]
+  },
+  "hb15": {
+   "name": "HOKEMA B15",
+   "root": "G",
+   "source": "HOKEMA",
+   "voice": "placa",
+   "rows": [
+    [
+     "F#5",
+     "E4",
+     "D5",
+     "C4",
+     "B4",
+     "A3",
+     "G4",
+     "G3",
+     "A4",
+     "B3",
+     "C5",
+     "D4",
+     "E5",
+     "F#4",
+     "G5"
+    ]
+   ]
+  },
+  "hb17": {
+   "name": "HOKEMA B17",
+   "root": "C",
+   "source": "HOKEMA",
+   "voice": "placa",
+   "rows": [
+    [
+     "D6",
+     "B5",
+     "G5",
+     "E5",
+     "C5",
+     "A4",
+     "F4",
+     "D4",
+     "C4",
+     "E4",
+     "G4",
+     "B4",
+     "D5",
+     "F5",
+     "A5",
+     "C6",
+     "E6"
+    ]
+   ]
+  },
+  "ht15": {
+   "name": "Hugh Tracey Alto · Sol",
+   "root": "G",
+   "source": "Referência",
+   "voice": "caixa",
+   "rows": [
+    [
+     "F#5",
+     "D5",
+     "B4",
+     "G4",
+     "E4",
+     "C4",
+     "A3",
+     "G3",
+     "B3",
+     "D4",
+     "F#4",
+     "A4",
+     "C5",
+     "E5",
+     "G5"
+    ]
+   ]
+  },
+  "ht17": {
+   "name": "Hugh Tracey Treble · Sol",
+   "root": "G",
+   "source": "Referência",
+   "voice": "caixa",
+   "rows": [
+    [
+     "C6",
+     "A5",
+     "F#5",
+     "D5",
+     "B4",
+     "G4",
+     "E4",
+     "C4",
+     "B3",
+     "D4",
+     "F#4",
+     "A4",
+     "C5",
+     "E5",
+     "G5",
+     "B5",
+     "D6"
+    ]
+   ]
+  },
+  "htbb": {
+   "name": "Hugh Tracey Treble · Si♭",
+   "root": "A#",
+   "source": "Referência",
+   "voice": "caixa",
+   "rows": [
+    [
+     "C6",
+     "A5",
+     "F5",
+     "D5",
+     "A#4",
+     "G4",
+     "D#4",
+     "C4",
+     "A#3",
+     "D4",
+     "F4",
+     "A4",
+     "C5",
+     "D#5",
+     "G5",
+     "A#5",
+     "D6"
+    ]
+   ]
+  },
+  "htd": {
+   "name": "Hugh Tracey Treble · Ré",
+   "root": "D",
+   "source": "Referência",
+   "voice": "caixa",
+   "rows": [
+    [
+     "C#6",
+     "A5",
+     "F#5",
+     "D5",
+     "B4",
+     "G4",
+     "E4",
+     "C#4",
+     "B3",
+     "D4",
+     "F#4",
+     "A4",
+     "C#5",
+     "E5",
+     "G5",
+     "B5",
+     "D6"
+    ]
+   ]
+  },
+  "hl17": {
+   "name": "Hluru EQ 17 · Dó",
+   "root": "C",
+   "source": "Hluru",
+   "voice": "eletrica",
+   "rows": [
+    [
+     "D6",
+     "B5",
+     "G5",
+     "E5",
+     "C5",
+     "A4",
+     "F4",
+     "D4",
+     "C4",
+     "E4",
+     "G4",
+     "B4",
+     "D5",
+     "F5",
+     "A5",
+     "C6",
+     "E6"
+    ]
+   ]
+  },
+  "hl21": {
+   "name": "Hluru EQ 21 · Dó",
+   "root": "C",
+   "source": "Hluru",
+   "voice": "eletrica",
+   "rows": [
+    [
+     "D6",
+     "B5",
+     "G5",
+     "E5",
+     "C5",
+     "A4",
+     "F4",
+     "D4",
+     "B3",
+     "G3",
+     "F3",
+     "A3",
+     "C4",
+     "E4",
+     "G4",
+     "B4",
+     "D5",
+     "F5",
+     "A5",
+     "C6",
+     "E6"
+    ]
+   ]
+  },
+  "hl34c": {
+   "name": "Hluru 34 · Dó",
+   "root": "C",
+   "source": "Hluru",
+   "voice": "placa",
+   "rows": [
+    [
+     "D6",
+     "B5",
+     "G5",
+     "E5",
+     "C5",
+     "A4",
+     "F4",
+     "D4",
+     "C4",
+     "E4",
+     "G4",
+     "B4",
+     "D5",
+     "F5",
+     "A5",
+     "C6",
+     "E6"
+    ],
+    [
+     "D#6",
+     "C6",
+     "G#5",
+     "F5",
+     "C#5",
+     "A#4",
+     "B3",
+     "G3",
+     "F3",
+     "A3",
+     "G#4",
+     "C5",
+     "D#5",
+     "F#5",
+     "A#5",
+     "C#6",
+     "F6"
+    ]
+   ]
+  },
+  "hl34b": {
+   "name": "Hluru 34 · Si",
+   "root": "B",
+   "source": "Hluru",
+   "voice": "placa",
+   "rows": [
+    [
+     "C#6",
+     "A#5",
+     "F#5",
+     "D#5",
+     "B4",
+     "G#4",
+     "E4",
+     "C#4",
+     "B3",
+     "D#4",
+     "F#4",
+     "A#4",
+     "C#5",
+     "E5",
+     "G#5",
+     "B5",
+     "D#6"
+    ],
+    [
+     "D6",
+     "B5",
+     "G5",
+     "E5",
+     "C5",
+     "A4",
+     "A#3",
+     "F#3",
+     "E3",
+     "G#3",
+     "G4",
+     "B4",
+     "D5",
+     "F5",
+     "A5",
+     "C6",
+     "E6"
+    ]
+   ]
+  }
+ },
+ "scales": {
+  "Maior · Jônio": [
+   0,
+   2,
+   4,
+   5,
+   7,
+   9,
+   11
+  ],
+  "Menor natural · Eólio": [
+   0,
+   2,
+   3,
+   5,
+   7,
+   8,
+   10
+  ],
+  "Dórico": [
+   0,
+   2,
+   3,
+   5,
+   7,
+   9,
+   10
+  ],
+  "Frígio": [
+   0,
+   1,
+   3,
+   5,
+   7,
+   8,
+   10
+  ],
+  "Lídio": [
+   0,
+   2,
+   4,
+   6,
+   7,
+   9,
+   11
+  ],
+  "Mixolídio": [
+   0,
+   2,
+   4,
+   5,
+   7,
+   9,
+   10
+  ],
+  "Lócrio": [
+   0,
+   1,
+   3,
+   5,
+   6,
+   8,
+   10
+  ],
+  "Menor harmônica": [
+   0,
+   2,
+   3,
+   5,
+   7,
+   8,
+   11
+  ],
+  "Menor melódica ascendente": [
+   0,
+   2,
+   3,
+   5,
+   7,
+   9,
+   11
+  ],
+  "Maior harmônica": [
+   0,
+   2,
+   4,
+   5,
+   7,
+   8,
+   11
+  ],
+  "Pentatônica maior": [
+   0,
+   2,
+   4,
+   7,
+   9
+  ],
+  "Pentatônica menor": [
+   0,
+   3,
+   5,
+   7,
+   10
+  ],
+  "Blues maior": [
+   0,
+   2,
+   3,
+   4,
+   7,
+   9
+  ],
+  "Blues menor": [
+   0,
+   3,
+   5,
+   6,
+   7,
+   10
+  ],
+  "Tons inteiros": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10
+  ],
+  "Diminuta tom–semitom": [
+   0,
+   2,
+   3,
+   5,
+   6,
+   8,
+   9,
+   11
+  ],
+  "Diminuta semitom–tom": [
+   0,
+   1,
+   3,
+   4,
+   6,
+   7,
+   9,
+   10
+  ],
+  "Cromática": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "Bebop dominante": [
+   0,
+   2,
+   4,
+   5,
+   7,
+   9,
+   10,
+   11
+  ],
+  "Bebop maior": [
+   0,
+   2,
+   4,
+   5,
+   7,
+   8,
+   9,
+   11
+  ],
+  "Bebop dórico": [
+   0,
+   2,
+   3,
+   4,
+   5,
+   7,
+   9,
+   10
+  ],
+  "Bebop menor melódica": [
+   0,
+   2,
+   3,
+   5,
+   7,
+   8,
+   9,
+   11
+  ],
+  "Dórico ♭2": [
+   0,
+   1,
+   3,
+   5,
+   7,
+   9,
+   10
+  ],
+  "Lídio aumentado": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   11
+  ],
+  "Lídio dominante": [
+   0,
+   2,
+   4,
+   6,
+   7,
+   9,
+   10
+  ],
+  "Mixolídio ♭6": [
+   0,
+   2,
+   4,
+   5,
+   7,
+   8,
+   10
+  ],
+  "Lócrio ♮2": [
+   0,
+   2,
+   3,
+   5,
+   6,
+   8,
+   10
+  ],
+  "Alterada": [
+   0,
+   1,
+   3,
+   4,
+   6,
+   8,
+   10
+  ],
+  "Lócrio ♮6": [
+   0,
+   1,
+   3,
+   5,
+   6,
+   9,
+   10
+  ],
+  "Jônio aumentado": [
+   0,
+   2,
+   4,
+   5,
+   8,
+   10,
+   11
+  ],
+  "Dórico ♯4": [
+   0,
+   2,
+   3,
+   6,
+   7,
+   9,
+   10
+  ],
+  "Frígio dominante": [
+   0,
+   1,
+   4,
+   5,
+   7,
+   8,
+   10
+  ],
+  "Lídio ♯2": [
+   0,
+   3,
+   4,
+   6,
+   7,
+   9,
+   11
+  ],
+  "Ultralócrio": [
+   0,
+   1,
+   3,
+   4,
+   6,
+   8,
+   9
+  ],
+  "Dórico ♭5": [
+   0,
+   2,
+   3,
+   5,
+   6,
+   9,
+   10
+  ],
+  "Frígio ♭4": [
+   0,
+   1,
+   3,
+   4,
+   7,
+   8,
+   10
+  ],
+  "Lídio menor": [
+   0,
+   2,
+   3,
+   6,
+   7,
+   9,
+   11
+  ],
+  "Mixolídio ♭2": [
+   0,
+   1,
+   4,
+   5,
+   7,
+   9,
+   10
+  ],
+  "Lídio aumentado ♯2": [
+   0,
+   3,
+   4,
+   6,
+   8,
+   9,
+   11
+  ],
+  "Lócrio ♭♭7": [
+   0,
+   1,
+   3,
+   5,
+   6,
+   8,
+   9
+  ],
+  "Dupla harmônica maior": [
+   0,
+   1,
+   4,
+   5,
+   7,
+   8,
+   11
+  ],
+  "Húngara menor": [
+   0,
+   2,
+   3,
+   6,
+   7,
+   8,
+   11
+  ],
+  "Húngara maior": [
+   0,
+   3,
+   4,
+   6,
+   7,
+   9,
+   10
+  ],
+  "Napolitana menor": [
+   0,
+   1,
+   3,
+   5,
+   7,
+   8,
+   11
+  ],
+  "Napolitana maior": [
+   0,
+   1,
+   3,
+   5,
+   7,
+   9,
+   11
+  ],
+  "Persa": [
+   0,
+   1,
+   4,
+   5,
+   6,
+   8,
+   11
+  ],
+  "Maior ♭2": [
+   0,
+   1,
+   4,
+   5,
+   7,
+   9,
+   11
+  ],
+  "Menor com quarta aumentada": [
+   0,
+   2,
+   3,
+   6,
+   7,
+   8,
+   10
+  ],
+  "Enigmática descendente": [
+   0,
+   1,
+   4,
+   5,
+   8,
+   10,
+   11
+  ],
+  "Enigmática ascendente": [
+   0,
+   1,
+   4,
+   6,
+   8,
+   10,
+   11
+  ],
+  "Aumentada": [
+   0,
+   3,
+   4,
+   7,
+   8,
+   11
+  ],
+  "Aumentada invertida": [
+   0,
+   1,
+   4,
+   5,
+   8,
+   9
+  ],
+  "Hexatônica lídia": [
+   0,
+   2,
+   4,
+   6,
+   7,
+   11
+  ],
+  "Prometeu": [
+   0,
+   2,
+   4,
+   6,
+   9,
+   10
+  ],
+  "Hexatônica com tons inteiros e quinta": [
+   0,
+   2,
+   4,
+   6,
+   7,
+   8
+  ],
+  "Trítono": [
+   0,
+   1,
+   4,
+   6,
+   7,
+   10
+  ],
+  "Suspensa · Egípcia": [
+   0,
+   2,
+   5,
+   7,
+   9
+  ],
+  "Pentatônica menor sem terça": [
+   0,
+   2,
+   5,
+   7,
+   10
+  ],
+  "Pentatônica menor ♭6": [
+   0,
+   3,
+   5,
+   8,
+   10
+  ],
+  "Pentatônica dominante": [
+   0,
+   2,
+   4,
+   7,
+   10
+  ],
+  "Kumoi": [
+   0,
+   2,
+   3,
+   7,
+   9
+  ],
+  "Hirajōshi": [
+   0,
+   2,
+   3,
+   7,
+   8
+  ],
+  "Iwato": [
+   0,
+   1,
+   5,
+   6,
+   8
+  ],
+  "In sen": [
+   0,
+   1,
+   5,
+   7,
+   10
+  ],
+  "Akebono": [
+   0,
+   2,
+   5,
+   7,
+   8
+  ],
+  "Pelog · aproximação": [
+   0,
+   1,
+   4,
+   7,
+   8
+  ],
+  "Pentatônica maior sem quinta": [
+   0,
+   2,
+   4,
+   5,
+   9
+  ],
+  "Menor hexatônica": [
+   0,
+   2,
+   3,
+   5,
+   7,
+   10
+  ],
+  "Maior hexatônica": [
+   0,
+   2,
+   4,
+   5,
+   7,
+   9
+  ],
+  "Dórica hexatônica": [
+   0,
+   2,
+   3,
+   5,
+   7,
+   9
+  ],
+  "Pentacorde menor": [
+   0,
+   2,
+   3,
+   5,
+   7
+  ],
+  "Maior pentacorde": [
+   0,
+   2,
+   4,
+   5,
+   7
+  ],
+  "Tetracorde aberto": [
+   0,
+   2,
+   4,
+   7
+  ],
+  "Tríade maior": [
+   0,
+   4,
+   7
+  ],
+  "Tríade menor": [
+   0,
+   3,
+   7
+  ],
+  "Quinta justa": [
+   0,
+   7
+  ],
+  "Tônica": [
+   0
+  ]
+ },
+ "voices": {
+  "acustica": [
+   "Acústica · FreePats"
+  ],
+  "quenia": [
+   "Quênia · VCSL"
+  ],
+  "tanzania": [
+   "Tanzânia · VCSL"
+  ],
+  "caixa": [
+   "Caixa de madeira"
+  ],
+  "placa": [
+   "Madeira maciça"
+  ],
+  "cristal": [
+   "Acrílica"
+  ],
+  "membrana": [
+   "Membrana"
+  ],
+  "grave": [
+   "Caixa grave"
+  ],
+  "eletrica": [
+   "Eletroacústica"
+  ],
+  "buzz": [
+   "Com chocalho"
+  ],
+  "feltro": [
+   "Abafada"
+  ]
+ },
+ "aliases": {
+  "major": "Maior · Jônio",
+  "maior": "Maior · Jônio",
+  "minor": "Menor natural · Eólio",
+  "menor": "Menor natural · Eólio",
+  "chromatic": "Cromática",
+  "Yō · aproximação": "Pentatônica menor sem terça",
+  "Ritusen": "Suspensa · Egípcia"
+ },
+ "chords": {
+  "": [
+   0,
+   4,
+   7
+  ],
+  "m": [
+   0,
+   3,
+   7
+  ],
+  "5": [
+   0,
+   7
+  ],
+  "dim": [
+   0,
+   3,
+   6
+  ],
+  "aug": [
+   0,
+   4,
+   8
+  ],
+  "sus2": [
+   0,
+   2,
+   7
+  ],
+  "sus4": [
+   0,
+   5,
+   7
+  ],
+  "6": [
+   0,
+   4,
+   7,
+   9
+  ],
+  "m6": [
+   0,
+   3,
+   7,
+   9
+  ],
+  "7": [
+   0,
+   4,
+   7,
+   10
+  ],
+  "maj7": [
+   0,
+   4,
+   7,
+   11
+  ],
+  "m7": [
+   0,
+   3,
+   7,
+   10
+  ],
+  "m7b5": [
+   0,
+   3,
+   6,
+   10
+  ],
+  "dim7": [
+   0,
+   3,
+   6,
+   9
+  ],
+  "mMaj7": [
+   0,
+   3,
+   7,
+   11
+  ],
+  "add9": [
+   0,
+   4,
+   7,
+   14
+  ],
+  "madd9": [
+   0,
+   3,
+   7,
+   14
+  ],
+  "9": [
+   0,
+   4,
+   7,
+   10,
+   14
+  ],
+  "maj9": [
+   0,
+   4,
+   7,
+   11,
+   14
+  ],
+  "m9": [
+   0,
+   3,
+   7,
+   10,
+   14
+  ],
+  "7sus4": [
+   0,
+   5,
+   7,
+   10
+  ],
+  "11": [
+   0,
+   4,
+   7,
+   10,
+   14,
+   17
+  ],
+  "13": [
+   0,
+   4,
+   7,
+   10,
+   14,
+   17,
+   21
+  ]
+ }
+}

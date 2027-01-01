@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kalimba Composer"
+  short_description: "Compose kalimba solos, duets, trios and mixed ensembles"
+  default_prompt: "Use $kalimba-composer to write a trio for Quênia, Tanzânia and Acústica with independent parts, then export audio, tabs, MIDI, stems and the editable score."

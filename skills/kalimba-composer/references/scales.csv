@@ -1,0 +1,925 @@
+﻿Root;Scale;Semitones;Pitch_classes
+C;Maior · Jônio;0,2,4,5,7,9,11;C D E F G A B
+C;Menor natural · Eólio;0,2,3,5,7,8,10;C D D# F G G# A#
+C;Dórico;0,2,3,5,7,9,10;C D D# F G A A#
+C;Frígio;0,1,3,5,7,8,10;C C# D# F G G# A#
+C;Lídio;0,2,4,6,7,9,11;C D E F# G A B
+C;Mixolídio;0,2,4,5,7,9,10;C D E F G A A#
+C;Lócrio;0,1,3,5,6,8,10;C C# D# F F# G# A#
+C;Menor harmônica;0,2,3,5,7,8,11;C D D# F G G# B
+C;Menor melódica ascendente;0,2,3,5,7,9,11;C D D# F G A B
+C;Maior harmônica;0,2,4,5,7,8,11;C D E F G G# B
+C;Pentatônica maior;0,2,4,7,9;C D E G A
+C;Pentatônica menor;0,3,5,7,10;C D# F G A#
+C;Blues maior;0,2,3,4,7,9;C D D# E G A
+C;Blues menor;0,3,5,6,7,10;C D# F F# G A#
+C;Tons inteiros;0,2,4,6,8,10;C D E F# G# A#
+C;Diminuta tom–semitom;0,2,3,5,6,8,9,11;C D D# F F# G# A B
+C;Diminuta semitom–tom;0,1,3,4,6,7,9,10;C C# D# E F# G A A#
+C;Cromática;0,1,2,3,4,5,6,7,8,9,10,11;C C# D D# E F F# G G# A A# B
+C;Bebop dominante;0,2,4,5,7,9,10,11;C D E F G A A# B
+C;Bebop maior;0,2,4,5,7,8,9,11;C D E F G G# A B
+C;Bebop dórico;0,2,3,4,5,7,9,10;C D D# E F G A A#
+C;Bebop menor melódica;0,2,3,5,7,8,9,11;C D D# F G G# A B
+C;Dórico ♭2;0,1,3,5,7,9,10;C C# D# F G A A#
+C;Lídio aumentado;0,2,4,6,8,10,11;C D E F# G# A# B
+C;Lídio dominante;0,2,4,6,7,9,10;C D E F# G A A#
+C;Mixolídio ♭6;0,2,4,5,7,8,10;C D E F G G# A#
+C;Lócrio ♮2;0,2,3,5,6,8,10;C D D# F F# G# A#
+C;Alterada;0,1,3,4,6,8,10;C C# D# E F# G# A#
+C;Lócrio ♮6;0,1,3,5,6,9,10;C C# D# F F# A A#
+C;Jônio aumentado;0,2,4,5,8,10,11;C D E F G# A# B
+C;Dórico ♯4;0,2,3,6,7,9,10;C D D# F# G A A#
+C;Frígio dominante;0,1,4,5,7,8,10;C C# E F G G# A#
+C;Lídio ♯2;0,3,4,6,7,9,11;C D# E F# G A B
+C;Ultralócrio;0,1,3,4,6,8,9;C C# D# E F# G# A
+C;Dórico ♭5;0,2,3,5,6,9,10;C D D# F F# A A#
+C;Frígio ♭4;0,1,3,4,7,8,10;C C# D# E G G# A#
+C;Lídio menor;0,2,3,6,7,9,11;C D D# F# G A B
+C;Mixolídio ♭2;0,1,4,5,7,9,10;C C# E F G A A#
+C;Lídio aumentado ♯2;0,3,4,6,8,9,11;C D# E F# G# A B
+C;Lócrio ♭♭7;0,1,3,5,6,8,9;C C# D# F F# G# A
+C;Dupla harmônica maior;0,1,4,5,7,8,11;C C# E F G G# B
+C;Húngara menor;0,2,3,6,7,8,11;C D D# F# G G# B
+C;Húngara maior;0,3,4,6,7,9,10;C D# E F# G A A#
+C;Napolitana menor;0,1,3,5,7,8,11;C C# D# F G G# B
+C;Napolitana maior;0,1,3,5,7,9,11;C C# D# F G A B
+C;Persa;0,1,4,5,6,8,11;C C# E F F# G# B
+C;Maior ♭2;0,1,4,5,7,9,11;C C# E F G A B
+C;Menor com quarta aumentada;0,2,3,6,7,8,10;C D D# F# G G# A#
+C;Enigmática descendente;0,1,4,5,8,10,11;C C# E F G# A# B
+C;Enigmática ascendente;0,1,4,6,8,10,11;C C# E F# G# A# B
+C;Aumentada;0,3,4,7,8,11;C D# E G G# B
+C;Aumentada invertida;0,1,4,5,8,9;C C# E F G# A
+C;Hexatônica lídia;0,2,4,6,7,11;C D E F# G B
+C;Prometeu;0,2,4,6,9,10;C D E F# A A#
+C;Hexatônica com tons inteiros e quinta;0,2,4,6,7,8;C D E F# G G#
+C;Trítono;0,1,4,6,7,10;C C# E F# G A#
+C;Suspensa · Egípcia;0,2,5,7,9;C D F G A
+C;Pentatônica menor sem terça;0,2,5,7,10;C D F G A#
+C;Pentatônica menor ♭6;0,3,5,8,10;C D# F G# A#
+C;Pentatônica dominante;0,2,4,7,10;C D E G A#
+C;Kumoi;0,2,3,7,9;C D D# G A
+C;Hirajōshi;0,2,3,7,8;C D D# G G#
+C;Iwato;0,1,5,6,8;C C# F F# G#
+C;In sen;0,1,5,7,10;C C# F G A#
+C;Akebono;0,2,5,7,8;C D F G G#
+C;Pelog · aproximação;0,1,4,7,8;C C# E G G#
+C;Pentatônica maior sem quinta;0,2,4,5,9;C D E F A
+C;Menor hexatônica;0,2,3,5,7,10;C D D# F G A#
+C;Maior hexatônica;0,2,4,5,7,9;C D E F G A
+C;Dórica hexatônica;0,2,3,5,7,9;C D D# F G A
+C;Pentacorde menor;0,2,3,5,7;C D D# F G
+C;Maior pentacorde;0,2,4,5,7;C D E F G
+C;Tetracorde aberto;0,2,4,7;C D E G
+C;Tríade maior;0,4,7;C E G
+C;Tríade menor;0,3,7;C D# G
+C;Quinta justa;0,7;C G
+C;Tônica;0;C
+C#;Maior · Jônio;0,2,4,5,7,9,11;C# D# F F# G# A# C
+C#;Menor natural · Eólio;0,2,3,5,7,8,10;C# D# E F# G# A B
+C#;Dórico;0,2,3,5,7,9,10;C# D# E F# G# A# B
+C#;Frígio;0,1,3,5,7,8,10;C# D E F# G# A B
+C#;Lídio;0,2,4,6,7,9,11;C# D# F G G# A# C
+C#;Mixolídio;0,2,4,5,7,9,10;C# D# F F# G# A# B
+C#;Lócrio;0,1,3,5,6,8,10;C# D E F# G A B
+C#;Menor harmônica;0,2,3,5,7,8,11;C# D# E F# G# A C
+C#;Menor melódica ascendente;0,2,3,5,7,9,11;C# D# E F# G# A# C
+C#;Maior harmônica;0,2,4,5,7,8,11;C# D# F F# G# A C
+C#;Pentatônica maior;0,2,4,7,9;C# D# F G# A#
+C#;Pentatônica menor;0,3,5,7,10;C# E F# G# B
+C#;Blues maior;0,2,3,4,7,9;C# D# E F G# A#
+C#;Blues menor;0,3,5,6,7,10;C# E F# G G# B
+C#;Tons inteiros;0,2,4,6,8,10;C# D# F G A B
+C#;Diminuta tom–semitom;0,2,3,5,6,8,9,11;C# D# E F# G A A# C
+C#;Diminuta semitom–tom;0,1,3,4,6,7,9,10;C# D E F G G# A# B
+C#;Cromática;0,1,2,3,4,5,6,7,8,9,10,11;C# D D# E F F# G G# A A# B C
+C#;Bebop dominante;0,2,4,5,7,9,10,11;C# D# F F# G# A# B C
+C#;Bebop maior;0,2,4,5,7,8,9,11;C# D# F F# G# A A# C
+C#;Bebop dórico;0,2,3,4,5,7,9,10;C# D# E F F# G# A# B
+C#;Bebop menor melódica;0,2,3,5,7,8,9,11;C# D# E F# G# A A# C
+C#;Dórico ♭2;0,1,3,5,7,9,10;C# D E F# G# A# B
+C#;Lídio aumentado;0,2,4,6,8,10,11;C# D# F G A B C
+C#;Lídio dominante;0,2,4,6,7,9,10;C# D# F G G# A# B
+C#;Mixolídio ♭6;0,2,4,5,7,8,10;C# D# F F# G# A B
+C#;Lócrio ♮2;0,2,3,5,6,8,10;C# D# E F# G A B
+C#;Alterada;0,1,3,4,6,8,10;C# D E F G A B
+C#;Lócrio ♮6;0,1,3,5,6,9,10;C# D E F# G A# B
+C#;Jônio aumentado;0,2,4,5,8,10,11;C# D# F F# A B C
+C#;Dórico ♯4;0,2,3,6,7,9,10;C# D# E G G# A# B
+C#;Frígio dominante;0,1,4,5,7,8,10;C# D F F# G# A B
+C#;Lídio ♯2;0,3,4,6,7,9,11;C# E F G G# A# C
+C#;Ultralócrio;0,1,3,4,6,8,9;C# D E F G A A#
+C#;Dórico ♭5;0,2,3,5,6,9,10;C# D# E F# G A# B
+C#;Frígio ♭4;0,1,3,4,7,8,10;C# D E F G# A B
+C#;Lídio menor;0,2,3,6,7,9,11;C# D# E G G# A# C
+C#;Mixolídio ♭2;0,1,4,5,7,9,10;C# D F F# G# A# B
+C#;Lídio aumentado ♯2;0,3,4,6,8,9,11;C# E F G A A# C
+C#;Lócrio ♭♭7;0,1,3,5,6,8,9;C# D E F# G A A#
+C#;Dupla harmônica maior;0,1,4,5,7,8,11;C# D F F# G# A C
+C#;Húngara menor;0,2,3,6,7,8,11;C# D# E G G# A C
+C#;Húngara maior;0,3,4,6,7,9,10;C# E F G G# A# B
+C#;Napolitana menor;0,1,3,5,7,8,11;C# D E F# G# A C
+C#;Napolitana maior;0,1,3,5,7,9,11;C# D E F# G# A# C
+C#;Persa;0,1,4,5,6,8,11;C# D F F# G A C
+C#;Maior ♭2;0,1,4,5,7,9,11;C# D F F# G# A# C
+C#;Menor com quarta aumentada;0,2,3,6,7,8,10;C# D# E G G# A B
+C#;Enigmática descendente;0,1,4,5,8,10,11;C# D F F# A B C
+C#;Enigmática ascendente;0,1,4,6,8,10,11;C# D F G A B C
+C#;Aumentada;0,3,4,7,8,11;C# E F G# A C
+C#;Aumentada invertida;0,1,4,5,8,9;C# D F F# A A#
+C#;Hexatônica lídia;0,2,4,6,7,11;C# D# F G G# C
+C#;Prometeu;0,2,4,6,9,10;C# D# F G A# B
+C#;Hexatônica com tons inteiros e quinta;0,2,4,6,7,8;C# D# F G G# A
+C#;Trítono;0,1,4,6,7,10;C# D F G G# B
+C#;Suspensa · Egípcia;0,2,5,7,9;C# D# F# G# A#
+C#;Pentatônica menor sem terça;0,2,5,7,10;C# D# F# G# B
+C#;Pentatônica menor ♭6;0,3,5,8,10;C# E F# A B
+C#;Pentatônica dominante;0,2,4,7,10;C# D# F G# B
+C#;Kumoi;0,2,3,7,9;C# D# E G# A#
+C#;Hirajōshi;0,2,3,7,8;C# D# E G# A
+C#;Iwato;0,1,5,6,8;C# D F# G A
+C#;In sen;0,1,5,7,10;C# D F# G# B
+C#;Akebono;0,2,5,7,8;C# D# F# G# A
+C#;Pelog · aproximação;0,1,4,7,8;C# D F G# A
+C#;Pentatônica maior sem quinta;0,2,4,5,9;C# D# F F# A#
+C#;Menor hexatônica;0,2,3,5,7,10;C# D# E F# G# B
+C#;Maior hexatônica;0,2,4,5,7,9;C# D# F F# G# A#
+C#;Dórica hexatônica;0,2,3,5,7,9;C# D# E F# G# A#
+C#;Pentacorde menor;0,2,3,5,7;C# D# E F# G#
+C#;Maior pentacorde;0,2,4,5,7;C# D# F F# G#
+C#;Tetracorde aberto;0,2,4,7;C# D# F G#
+C#;Tríade maior;0,4,7;C# F G#
+C#;Tríade menor;0,3,7;C# E G#
+C#;Quinta justa;0,7;C# G#
+C#;Tônica;0;C#
+D;Maior · Jônio;0,2,4,5,7,9,11;D E F# G A B C#
+D;Menor natural · Eólio;0,2,3,5,7,8,10;D E F G A A# C
+D;Dórico;0,2,3,5,7,9,10;D E F G A B C
+D;Frígio;0,1,3,5,7,8,10;D D# F G A A# C
+D;Lídio;0,2,4,6,7,9,11;D E F# G# A B C#
+D;Mixolídio;0,2,4,5,7,9,10;D E F# G A B C
+D;Lócrio;0,1,3,5,6,8,10;D D# F G G# A# C
+D;Menor harmônica;0,2,3,5,7,8,11;D E F G A A# C#
+D;Menor melódica ascendente;0,2,3,5,7,9,11;D E F G A B C#
+D;Maior harmônica;0,2,4,5,7,8,11;D E F# G A A# C#
+D;Pentatônica maior;0,2,4,7,9;D E F# A B
+D;Pentatônica menor;0,3,5,7,10;D F G A C
+D;Blues maior;0,2,3,4,7,9;D E F F# A B
+D;Blues menor;0,3,5,6,7,10;D F G G# A C
+D;Tons inteiros;0,2,4,6,8,10;D E F# G# A# C
+D;Diminuta tom–semitom;0,2,3,5,6,8,9,11;D E F G G# A# B C#
+D;Diminuta semitom–tom;0,1,3,4,6,7,9,10;D D# F F# G# A B C
+D;Cromática;0,1,2,3,4,5,6,7,8,9,10,11;D D# E F F# G G# A A# B C C#
+D;Bebop dominante;0,2,4,5,7,9,10,11;D E F# G A B C C#
+D;Bebop maior;0,2,4,5,7,8,9,11;D E F# G A A# B C#
+D;Bebop dórico;0,2,3,4,5,7,9,10;D E F F# G A B C
+D;Bebop menor melódica;0,2,3,5,7,8,9,11;D E F G A A# B C#
+D;Dórico ♭2;0,1,3,5,7,9,10;D D# F G A B C
+D;Lídio aumentado;0,2,4,6,8,10,11;D E F# G# A# C C#
+D;Lídio dominante;0,2,4,6,7,9,10;D E F# G# A B C
+D;Mixolídio ♭6;0,2,4,5,7,8,10;D E F# G A A# C
+D;Lócrio ♮2;0,2,3,5,6,8,10;D E F G G# A# C
+D;Alterada;0,1,3,4,6,8,10;D D# F F# G# A# C
+D;Lócrio ♮6;0,1,3,5,6,9,10;D D# F G G# B C
+D;Jônio aumentado;0,2,4,5,8,10,11;D E F# G A# C C#
+D;Dórico ♯4;0,2,3,6,7,9,10;D E F G# A B C
+D;Frígio dominante;0,1,4,5,7,8,10;D D# F# G A A# C
+D;Lídio ♯2;0,3,4,6,7,9,11;D F F# G# A B C#
+D;Ultralócrio;0,1,3,4,6,8,9;D D# F F# G# A# B
+D;Dórico ♭5;0,2,3,5,6,9,10;D E F G G# B C
+D;Frígio ♭4;0,1,3,4,7,8,10;D D# F F# A A# C
+D;Lídio menor;0,2,3,6,7,9,11;D E F G# A B C#
+D;Mixolídio ♭2;0,1,4,5,7,9,10;D D# F# G A B C
+D;Lídio aumentado ♯2;0,3,4,6,8,9,11;D F F# G# A# B C#
+D;Lócrio ♭♭7;0,1,3,5,6,8,9;D D# F G G# A# B
+D;Dupla harmônica maior;0,1,4,5,7,8,11;D D# F# G A A# C#
+D;Húngara menor;0,2,3,6,7,8,11;D E F G# A A# C#
+D;Húngara maior;0,3,4,6,7,9,10;D F F# G# A B C
+D;Napolitana menor;0,1,3,5,7,8,11;D D# F G A A# C#
+D;Napolitana maior;0,1,3,5,7,9,11;D D# F G A B C#
+D;Persa;0,1,4,5,6,8,11;D D# F# G G# A# C#
+D;Maior ♭2;0,1,4,5,7,9,11;D D# F# G A B C#
+D;Menor com quarta aumentada;0,2,3,6,7,8,10;D E F G# A A# C
+D;Enigmática descendente;0,1,4,5,8,10,11;D D# F# G A# C C#
+D;Enigmática ascendente;0,1,4,6,8,10,11;D D# F# G# A# C C#
+D;Aumentada;0,3,4,7,8,11;D F F# A A# C#
+D;Aumentada invertida;0,1,4,5,8,9;D D# F# G A# B
+D;Hexatônica lídia;0,2,4,6,7,11;D E F# G# A C#
+D;Prometeu;0,2,4,6,9,10;D E F# G# B C
+D;Hexatônica com tons inteiros e quinta;0,2,4,6,7,8;D E F# G# A A#
+D;Trítono;0,1,4,6,7,10;D D# F# G# A C
+D;Suspensa · Egípcia;0,2,5,7,9;D E G A B
+D;Pentatônica menor sem terça;0,2,5,7,10;D E G A C
+D;Pentatônica menor ♭6;0,3,5,8,10;D F G A# C
+D;Pentatônica dominante;0,2,4,7,10;D E F# A C
+D;Kumoi;0,2,3,7,9;D E F A B
+D;Hirajōshi;0,2,3,7,8;D E F A A#
+D;Iwato;0,1,5,6,8;D D# G G# A#
+D;In sen;0,1,5,7,10;D D# G A C
+D;Akebono;0,2,5,7,8;D E G A A#
+D;Pelog · aproximação;0,1,4,7,8;D D# F# A A#
+D;Pentatônica maior sem quinta;0,2,4,5,9;D E F# G B
+D;Menor hexatônica;0,2,3,5,7,10;D E F G A C
+D;Maior hexatônica;0,2,4,5,7,9;D E F# G A B
+D;Dórica hexatônica;0,2,3,5,7,9;D E F G A B
+D;Pentacorde menor;0,2,3,5,7;D E F G A
+D;Maior pentacorde;0,2,4,5,7;D E F# G A
+D;Tetracorde aberto;0,2,4,7;D E F# A
+D;Tríade maior;0,4,7;D F# A
+D;Tríade menor;0,3,7;D F A
+D;Quinta justa;0,7;D A
+D;Tônica;0;D
+D#;Maior · Jônio;0,2,4,5,7,9,11;D# F G G# A# C D
+D#;Menor natural · Eólio;0,2,3,5,7,8,10;D# F F# G# A# B C#
+D#;Dórico;0,2,3,5,7,9,10;D# F F# G# A# C C#
+D#;Frígio;0,1,3,5,7,8,10;D# E F# G# A# B C#
+D#;Lídio;0,2,4,6,7,9,11;D# F G A A# C D
+D#;Mixolídio;0,2,4,5,7,9,10;D# F G G# A# C C#
+D#;Lócrio;0,1,3,5,6,8,10;D# E F# G# A B C#
+D#;Menor harmônica;0,2,3,5,7,8,11;D# F F# G# A# B D
+D#;Menor melódica ascendente;0,2,3,5,7,9,11;D# F F# G# A# C D
+D#;Maior harmônica;0,2,4,5,7,8,11;D# F G G# A# B D
+D#;Pentatônica maior;0,2,4,7,9;D# F G A# C
+D#;Pentatônica menor;0,3,5,7,10;D# F# G# A# C#
+D#;Blues maior;0,2,3,4,7,9;D# F F# G A# C
+D#;Blues menor;0,3,5,6,7,10;D# F# G# A A# C#
+D#;Tons inteiros;0,2,4,6,8,10;D# F G A B C#
+D#;Diminuta tom–semitom;0,2,3,5,6,8,9,11;D# F F# G# A B C D
+D#;Diminuta semitom–tom;0,1,3,4,6,7,9,10;D# E F# G A A# C C#
+D#;Cromática;0,1,2,3,4,5,6,7,8,9,10,11;D# E F F# G G# A A# B C C# D
+D#;Bebop dominante;0,2,4,5,7,9,10,11;D# F G G# A# C C# D
+D#;Bebop maior;0,2,4,5,7,8,9,11;D# F G G# A# B C D
+D#;Bebop dórico;0,2,3,4,5,7,9,10;D# F F# G G# A# C C#
+D#;Bebop menor melódica;0,2,3,5,7,8,9,11;D# F F# G# A# B C D
+D#;Dórico ♭2;0,1,3,5,7,9,10;D# E F# G# A# C C#
+D#;Lídio aumentado;0,2,4,6,8,10,11;D# F G A B C# D
+D#;Lídio dominante;0,2,4,6,7,9,10;D# F G A A# C C#
+D#;Mixolídio ♭6;0,2,4,5,7,8,10;D# F G G# A# B C#
+D#;Lócrio ♮2;0,2,3,5,6,8,10;D# F F# G# A B C#
+D#;Alterada;0,1,3,4,6,8,10;D# E F# G A B C#
+D#;Lócrio ♮6;0,1,3,5,6,9,10;D# E F# G# A C C#
+D#;Jônio aumentado;0,2,4,5,8,10,11;D# F G G# B C# D
+D#;Dórico ♯4;0,2,3,6,7,9,10;D# F F# A A# C C#
+D#;Frígio dominante;0,1,4,5,7,8,10;D# E G G# A# B C#
+D#;Lídio ♯2;0,3,4,6,7,9,11;D# F# G A A# C D
+D#;Ultralócrio;0,1,3,4,6,8,9;D# E F# G A B C
+D#;Dórico ♭5;0,2,3,5,6,9,10;D# F F# G# A C C#
+D#;Frígio ♭4;0,1,3,4,7,8,10;D# E F# G A# B C#
+D#;Lídio menor;0,2,3,6,7,9,11;D# F F# A A# C D
+D#;Mixolídio ♭2;0,1,4,5,7,9,10;D# E G G# A# C C#
+D#;Lídio aumentado ♯2;0,3,4,6,8,9,11;D# F# G A B C D
+D#;Lócrio ♭♭7;0,1,3,5,6,8,9;D# E F# G# A B C
+D#;Dupla harmônica maior;0,1,4,5,7,8,11;D# E G G# A# B D
+D#;Húngara menor;0,2,3,6,7,8,11;D# F F# A A# B D
+D#;Húngara maior;0,3,4,6,7,9,10;D# F# G A A# C C#
+D#;Napolitana menor;0,1,3,5,7,8,11;D# E F# G# A# B D
+D#;Napolitana maior;0,1,3,5,7,9,11;D# E F# G# A# C D
+D#;Persa;0,1,4,5,6,8,11;D# E G G# A B D
+D#;Maior ♭2;0,1,4,5,7,9,11;D# E G G# A# C D
+D#;Menor com quarta aumentada;0,2,3,6,7,8,10;D# F F# A A# B C#
+D#;Enigmática descendente;0,1,4,5,8,10,11;D# E G G# B C# D
+D#;Enigmática ascendente;0,1,4,6,8,10,11;D# E G A B C# D
+D#;Aumentada;0,3,4,7,8,11;D# F# G A# B D
+D#;Aumentada invertida;0,1,4,5,8,9;D# E G G# B C
+D#;Hexatônica lídia;0,2,4,6,7,11;D# F G A A# D
+D#;Prometeu;0,2,4,6,9,10;D# F G A C C#
+D#;Hexatônica com tons inteiros e quinta;0,2,4,6,7,8;D# F G A A# B
+D#;Trítono;0,1,4,6,7,10;D# E G A A# C#
+D#;Suspensa · Egípcia;0,2,5,7,9;D# F G# A# C
+D#;Pentatônica menor sem terça;0,2,5,7,10;D# F G# A# C#
+D#;Pentatônica menor ♭6;0,3,5,8,10;D# F# G# B C#
+D#;Pentatônica dominante;0,2,4,7,10;D# F G A# C#
+D#;Kumoi;0,2,3,7,9;D# F F# A# C
+D#;Hirajōshi;0,2,3,7,8;D# F F# A# B
+D#;Iwato;0,1,5,6,8;D# E G# A B
+D#;In sen;0,1,5,7,10;D# E G# A# C#
+D#;Akebono;0,2,5,7,8;D# F G# A# B
+D#;Pelog · aproximação;0,1,4,7,8;D# E G A# B
+D#;Pentatônica maior sem quinta;0,2,4,5,9;D# F G G# C
+D#;Menor hexatônica;0,2,3,5,7,10;D# F F# G# A# C#
+D#;Maior hexatônica;0,2,4,5,7,9;D# F G G# A# C
+D#;Dórica hexatônica;0,2,3,5,7,9;D# F F# G# A# C
+D#;Pentacorde menor;0,2,3,5,7;D# F F# G# A#
+D#;Maior pentacorde;0,2,4,5,7;D# F G G# A#
+D#;Tetracorde aberto;0,2,4,7;D# F G A#
+D#;Tríade maior;0,4,7;D# G A#
+D#;Tríade menor;0,3,7;D# F# A#
+D#;Quinta justa;0,7;D# A#
+D#;Tônica;0;D#
+E;Maior · Jônio;0,2,4,5,7,9,11;E F# G# A B C# D#
+E;Menor natural · Eólio;0,2,3,5,7,8,10;E F# G A B C D
+E;Dórico;0,2,3,5,7,9,10;E F# G A B C# D
+E;Frígio;0,1,3,5,7,8,10;E F G A B C D
+E;Lídio;0,2,4,6,7,9,11;E F# G# A# B C# D#
+E;Mixolídio;0,2,4,5,7,9,10;E F# G# A B C# D
+E;Lócrio;0,1,3,5,6,8,10;E F G A A# C D
+E;Menor harmônica;0,2,3,5,7,8,11;E F# G A B C D#
+E;Menor melódica ascendente;0,2,3,5,7,9,11;E F# G A B C# D#
+E;Maior harmônica;0,2,4,5,7,8,11;E F# G# A B C D#
+E;Pentatônica maior;0,2,4,7,9;E F# G# B C#
+E;Pentatônica menor;0,3,5,7,10;E G A B D
+E;Blues maior;0,2,3,4,7,9;E F# G G# B C#
+E;Blues menor;0,3,5,6,7,10;E G A A# B D
+E;Tons inteiros;0,2,4,6,8,10;E F# G# A# C D
+E;Diminuta tom–semitom;0,2,3,5,6,8,9,11;E F# G A A# C C# D#
+E;Diminuta semitom–tom;0,1,3,4,6,7,9,10;E F G G# A# B C# D
+E;Cromática;0,1,2,3,4,5,6,7,8,9,10,11;E F F# G G# A A# B C C# D D#
+E;Bebop dominante;0,2,4,5,7,9,10,11;E F# G# A B C# D D#
+E;Bebop maior;0,2,4,5,7,8,9,11;E F# G# A B C C# D#
+E;Bebop dórico;0,2,3,4,5,7,9,10;E F# G G# A B C# D
+E;Bebop menor melódica;0,2,3,5,7,8,9,11;E F# G A B C C# D#
+E;Dórico ♭2;0,1,3,5,7,9,10;E F G A B C# D
+E;Lídio aumentado;0,2,4,6,8,10,11;E F# G# A# C D D#
+E;Lídio dominante;0,2,4,6,7,9,10;E F# G# A# B C# D
+E;Mixolídio ♭6;0,2,4,5,7,8,10;E F# G# A B C D
+E;Lócrio ♮2;0,2,3,5,6,8,10;E F# G A A# C D
+E;Alterada;0,1,3,4,6,8,10;E F G G# A# C D
+E;Lócrio ♮6;0,1,3,5,6,9,10;E F G A A# C# D
+E;Jônio aumentado;0,2,4,5,8,10,11;E F# G# A C D D#
+E;Dórico ♯4;0,2,3,6,7,9,10;E F# G A# B C# D
+E;Frígio dominante;0,1,4,5,7,8,10;E F G# A B C D
+E;Lídio ♯2;0,3,4,6,7,9,11;E G G# A# B C# D#
+E;Ultralócrio;0,1,3,4,6,8,9;E F G G# A# C C#
+E;Dórico ♭5;0,2,3,5,6,9,10;E F# G A A# C# D
+E;Frígio ♭4;0,1,3,4,7,8,10;E F G G# B C D
+E;Lídio menor;0,2,3,6,7,9,11;E F# G A# B C# D#
+E;Mixolídio ♭2;0,1,4,5,7,9,10;E F G# A B C# D
+E;Lídio aumentado ♯2;0,3,4,6,8,9,11;E G G# A# C C# D#
+E;Lócrio ♭♭7;0,1,3,5,6,8,9;E F G A A# C C#
+E;Dupla harmônica maior;0,1,4,5,7,8,11;E F G# A B C D#
+E;Húngara menor;0,2,3,6,7,8,11;E F# G A# B C D#
+E;Húngara maior;0,3,4,6,7,9,10;E G G# A# B C# D
+E;Napolitana menor;0,1,3,5,7,8,11;E F G A B C D#
+E;Napolitana maior;0,1,3,5,7,9,11;E F G A B C# D#
+E;Persa;0,1,4,5,6,8,11;E F G# A A# C D#
+E;Maior ♭2;0,1,4,5,7,9,11;E F G# A B C# D#
+E;Menor com quarta aumentada;0,2,3,6,7,8,10;E F# G A# B C D
+E;Enigmática descendente;0,1,4,5,8,10,11;E F G# A C D D#
+E;Enigmática ascendente;0,1,4,6,8,10,11;E F G# A# C D D#
+E;Aumentada;0,3,4,7,8,11;E G G# B C D#
+E;Aumentada invertida;0,1,4,5,8,9;E F G# A C C#
+E;Hexatônica lídia;0,2,4,6,7,11;E F# G# A# B D#
+E;Prometeu;0,2,4,6,9,10;E F# G# A# C# D
+E;Hexatônica com tons inteiros e quinta;0,2,4,6,7,8;E F# G# A# B C
+E;Trítono;0,1,4,6,7,10;E F G# A# B D
+E;Suspensa · Egípcia;0,2,5,7,9;E F# A B C#
+E;Pentatônica menor sem terça;0,2,5,7,10;E F# A B D
+E;Pentatônica menor ♭6;0,3,5,8,10;E G A C D
+E;Pentatônica dominante;0,2,4,7,10;E F# G# B D
+E;Kumoi;0,2,3,7,9;E F# G B C#
+E;Hirajōshi;0,2,3,7,8;E F# G B C
+E;Iwato;0,1,5,6,8;E F A A# C
+E;In sen;0,1,5,7,10;E F A B D
+E;Akebono;0,2,5,7,8;E F# A B C
+E;Pelog · aproximação;0,1,4,7,8;E F G# B C
+E;Pentatônica maior sem quinta;0,2,4,5,9;E F# G# A C#
+E;Menor hexatônica;0,2,3,5,7,10;E F# G A B D
+E;Maior hexatônica;0,2,4,5,7,9;E F# G# A B C#
+E;Dórica hexatônica;0,2,3,5,7,9;E F# G A B C#
+E;Pentacorde menor;0,2,3,5,7;E F# G A B
+E;Maior pentacorde;0,2,4,5,7;E F# G# A B
+E;Tetracorde aberto;0,2,4,7;E F# G# B
+E;Tríade maior;0,4,7;E G# B
+E;Tríade menor;0,3,7;E G B
+E;Quinta justa;0,7;E B
+E;Tônica;0;E
+F;Maior · Jônio;0,2,4,5,7,9,11;F G A A# C D E
+F;Menor natural · Eólio;0,2,3,5,7,8,10;F G G# A# C C# D#
+F;Dórico;0,2,3,5,7,9,10;F G G# A# C D D#
+F;Frígio;0,1,3,5,7,8,10;F F# G# A# C C# D#
+F;Lídio;0,2,4,6,7,9,11;F G A B C D E
+F;Mixolídio;0,2,4,5,7,9,10;F G A A# C D D#
+F;Lócrio;0,1,3,5,6,8,10;F F# G# A# B C# D#
+F;Menor harmônica;0,2,3,5,7,8,11;F G G# A# C C# E
+F;Menor melódica ascendente;0,2,3,5,7,9,11;F G G# A# C D E
+F;Maior harmônica;0,2,4,5,7,8,11;F G A A# C C# E
+F;Pentatônica maior;0,2,4,7,9;F G A C D
+F;Pentatônica menor;0,3,5,7,10;F G# A# C D#
+F;Blues maior;0,2,3,4,7,9;F G G# A C D
+F;Blues menor;0,3,5,6,7,10;F G# A# B C D#
+F;Tons inteiros;0,2,4,6,8,10;F G A B C# D#
+F;Diminuta tom–semitom;0,2,3,5,6,8,9,11;F G G# A# B C# D E
+F;Diminuta semitom–tom;0,1,3,4,6,7,9,10;F F# G# A B C D D#
+F;Cromática;0,1,2,3,4,5,6,7,8,9,10,11;F F# G G# A A# B C C# D D# E
+F;Bebop dominante;0,2,4,5,7,9,10,11;F G A A# C D D# E
+F;Bebop maior;0,2,4,5,7,8,9,11;F G A A# C C# D E
+F;Bebop dórico;0,2,3,4,5,7,9,10;F G G# A A# C D D#
+F;Bebop menor melódica;0,2,3,5,7,8,9,11;F G G# A# C C# D E
+F;Dórico ♭2;0,1,3,5,7,9,10;F F# G# A# C D D#
+F;Lídio aumentado;0,2,4,6,8,10,11;F G A B C# D# E
+F;Lídio dominante;0,2,4,6,7,9,10;F G A B C D D#
+F;Mixolídio ♭6;0,2,4,5,7,8,10;F G A A# C C# D#
+F;Lócrio ♮2;0,2,3,5,6,8,10;F G G# A# B C# D#
+F;Alterada;0,1,3,4,6,8,10;F F# G# A B C# D#
+F;Lócrio ♮6;0,1,3,5,6,9,10;F F# G# A# B D D#
+F;Jônio aumentado;0,2,4,5,8,10,11;F G A A# C# D# E
+F;Dórico ♯4;0,2,3,6,7,9,10;F G G# B C D D#
+F;Frígio dominante;0,1,4,5,7,8,10;F F# A A# C C# D#
+F;Lídio ♯2;0,3,4,6,7,9,11;F G# A B C D E
+F;Ultralócrio;0,1,3,4,6,8,9;F F# G# A B C# D
+F;Dórico ♭5;0,2,3,5,6,9,10;F G G# A# B D D#
+F;Frígio ♭4;0,1,3,4,7,8,10;F F# G# A C C# D#
+F;Lídio menor;0,2,3,6,7,9,11;F G G# B C D E
+F;Mixolídio ♭2;0,1,4,5,7,9,10;F F# A A# C D D#
+F;Lídio aumentado ♯2;0,3,4,6,8,9,11;F G# A B C# D E
+F;Lócrio ♭♭7;0,1,3,5,6,8,9;F F# G# A# B C# D
+F;Dupla harmônica maior;0,1,4,5,7,8,11;F F# A A# C C# E
+F;Húngara menor;0,2,3,6,7,8,11;F G G# B C C# E
+F;Húngara maior;0,3,4,6,7,9,10;F G# A B C D D#
+F;Napolitana menor;0,1,3,5,7,8,11;F F# G# A# C C# E
+F;Napolitana maior;0,1,3,5,7,9,11;F F# G# A# C D E
+F;Persa;0,1,4,5,6,8,11;F F# A A# B C# E
+F;Maior ♭2;0,1,4,5,7,9,11;F F# A A# C D E
+F;Menor com quarta aumentada;0,2,3,6,7,8,10;F G G# B C C# D#
+F;Enigmática descendente;0,1,4,5,8,10,11;F F# A A# C# D# E
+F;Enigmática ascendente;0,1,4,6,8,10,11;F F# A B C# D# E
+F;Aumentada;0,3,4,7,8,11;F G# A C C# E
+F;Aumentada invertida;0,1,4,5,8,9;F F# A A# C# D
+F;Hexatônica lídia;0,2,4,6,7,11;F G A B C E
+F;Prometeu;0,2,4,6,9,10;F G A B D D#
+F;Hexatônica com tons inteiros e quinta;0,2,4,6,7,8;F G A B C C#
+F;Trítono;0,1,4,6,7,10;F F# A B C D#
+F;Suspensa · Egípcia;0,2,5,7,9;F G A# C D
+F;Pentatônica menor sem terça;0,2,5,7,10;F G A# C D#
+F;Pentatônica menor ♭6;0,3,5,8,10;F G# A# C# D#
+F;Pentatônica dominante;0,2,4,7,10;F G A C D#
+F;Kumoi;0,2,3,7,9;F G G# C D
+F;Hirajōshi;0,2,3,7,8;F G G# C C#
+F;Iwato;0,1,5,6,8;F F# A# B C#
+F;In sen;0,1,5,7,10;F F# A# C D#
+F;Akebono;0,2,5,7,8;F G A# C C#
+F;Pelog · aproximação;0,1,4,7,8;F F# A C C#
+F;Pentatônica maior sem quinta;0,2,4,5,9;F G A A# D
+F;Menor hexatônica;0,2,3,5,7,10;F G G# A# C D#
+F;Maior hexatônica;0,2,4,5,7,9;F G A A# C D
+F;Dórica hexatônica;0,2,3,5,7,9;F G G# A# C D
+F;Pentacorde menor;0,2,3,5,7;F G G# A# C
+F;Maior pentacorde;0,2,4,5,7;F G A A# C
+F;Tetracorde aberto;0,2,4,7;F G A C
+F;Tríade maior;0,4,7;F A C
+F;Tríade menor;0,3,7;F G# C
+F;Quinta justa;0,7;F C
+F;Tônica;0;F
+F#;Maior · Jônio;0,2,4,5,7,9,11;F# G# A# B C# D# F
+F#;Menor natural · Eólio;0,2,3,5,7,8,10;F# G# A B C# D E
+F#;Dórico;0,2,3,5,7,9,10;F# G# A B C# D# E
+F#;Frígio;0,1,3,5,7,8,10;F# G A B C# D E
+F#;Lídio;0,2,4,6,7,9,11;F# G# A# C C# D# F
+F#;Mixolídio;0,2,4,5,7,9,10;F# G# A# B C# D# E
+F#;Lócrio;0,1,3,5,6,8,10;F# G A B C D E
+F#;Menor harmônica;0,2,3,5,7,8,11;F# G# A B C# D F
+F#;Menor melódica ascendente;0,2,3,5,7,9,11;F# G# A B C# D# F
+F#;Maior harmônica;0,2,4,5,7,8,11;F# G# A# B C# D F
+F#;Pentatônica maior;0,2,4,7,9;F# G# A# C# D#
+F#;Pentatônica menor;0,3,5,7,10;F# A B C# E
+F#;Blues maior;0,2,3,4,7,9;F# G# A A# C# D#
+F#;Blues menor;0,3,5,6,7,10;F# A B C C# E
+F#;Tons inteiros;0,2,4,6,8,10;F# G# A# C D E
+F#;Diminuta tom–semitom;0,2,3,5,6,8,9,11;F# G# A B C D D# F
+F#;Diminuta semitom–tom;0,1,3,4,6,7,9,10;F# G A A# C C# D# E
+F#;Cromática;0,1,2,3,4,5,6,7,8,9,10,11;F# G G# A A# B C C# D D# E F
+F#;Bebop dominante;0,2,4,5,7,9,10,11;F# G# A# B C# D# E F
+F#;Bebop maior;0,2,4,5,7,8,9,11;F# G# A# B C# D D# F
+F#;Bebop dórico;0,2,3,4,5,7,9,10;F# G# A A# B C# D# E
+F#;Bebop menor melódica;0,2,3,5,7,8,9,11;F# G# A B C# D D# F
+F#;Dórico ♭2;0,1,3,5,7,9,10;F# G A B C# D# E
+F#;Lídio aumentado;0,2,4,6,8,10,11;F# G# A# C D E F
+F#;Lídio dominante;0,2,4,6,7,9,10;F# G# A# C C# D# E
+F#;Mixolídio ♭6;0,2,4,5,7,8,10;F# G# A# B C# D E
+F#;Lócrio ♮2;0,2,3,5,6,8,10;F# G# A B C D E
+F#;Alterada;0,1,3,4,6,8,10;F# G A A# C D E
+F#;Lócrio ♮6;0,1,3,5,6,9,10;F# G A B C D# E
+F#;Jônio aumentado;0,2,4,5,8,10,11;F# G# A# B D E F
+F#;Dórico ♯4;0,2,3,6,7,9,10;F# G# A C C# D# E
+F#;Frígio dominante;0,1,4,5,7,8,10;F# G A# B C# D E
+F#;Lídio ♯2;0,3,4,6,7,9,11;F# A A# C C# D# F
+F#;Ultralócrio;0,1,3,4,6,8,9;F# G A A# C D D#
+F#;Dórico ♭5;0,2,3,5,6,9,10;F# G# A B C D# E
+F#;Frígio ♭4;0,1,3,4,7,8,10;F# G A A# C# D E
+F#;Lídio menor;0,2,3,6,7,9,11;F# G# A C C# D# F
+F#;Mixolídio ♭2;0,1,4,5,7,9,10;F# G A# B C# D# E
+F#;Lídio aumentado ♯2;0,3,4,6,8,9,11;F# A A# C D D# F
+F#;Lócrio ♭♭7;0,1,3,5,6,8,9;F# G A B C D D#
+F#;Dupla harmônica maior;0,1,4,5,7,8,11;F# G A# B C# D F
+F#;Húngara menor;0,2,3,6,7,8,11;F# G# A C C# D F
+F#;Húngara maior;0,3,4,6,7,9,10;F# A A# C C# D# E
+F#;Napolitana menor;0,1,3,5,7,8,11;F# G A B C# D F
+F#;Napolitana maior;0,1,3,5,7,9,11;F# G A B C# D# F
+F#;Persa;0,1,4,5,6,8,11;F# G A# B C D F
+F#;Maior ♭2;0,1,4,5,7,9,11;F# G A# B C# D# F
+F#;Menor com quarta aumentada;0,2,3,6,7,8,10;F# G# A C C# D E
+F#;Enigmática descendente;0,1,4,5,8,10,11;F# G A# B D E F
+F#;Enigmática ascendente;0,1,4,6,8,10,11;F# G A# C D E F
+F#;Aumentada;0,3,4,7,8,11;F# A A# C# D F
+F#;Aumentada invertida;0,1,4,5,8,9;F# G A# B D D#
+F#;Hexatônica lídia;0,2,4,6,7,11;F# G# A# C C# F
+F#;Prometeu;0,2,4,6,9,10;F# G# A# C D# E
+F#;Hexatônica com tons inteiros e quinta;0,2,4,6,7,8;F# G# A# C C# D
+F#;Trítono;0,1,4,6,7,10;F# G A# C C# E
+F#;Suspensa · Egípcia;0,2,5,7,9;F# G# B C# D#
+F#;Pentatônica menor sem terça;0,2,5,7,10;F# G# B C# E
+F#;Pentatônica menor ♭6;0,3,5,8,10;F# A B D E
+F#;Pentatônica dominante;0,2,4,7,10;F# G# A# C# E
+F#;Kumoi;0,2,3,7,9;F# G# A C# D#
+F#;Hirajōshi;0,2,3,7,8;F# G# A C# D
+F#;Iwato;0,1,5,6,8;F# G B C D
+F#;In sen;0,1,5,7,10;F# G B C# E
+F#;Akebono;0,2,5,7,8;F# G# B C# D
+F#;Pelog · aproximação;0,1,4,7,8;F# G A# C# D
+F#;Pentatônica maior sem quinta;0,2,4,5,9;F# G# A# B D#
+F#;Menor hexatônica;0,2,3,5,7,10;F# G# A B C# E
+F#;Maior hexatônica;0,2,4,5,7,9;F# G# A# B C# D#
+F#;Dórica hexatônica;0,2,3,5,7,9;F# G# A B C# D#
+F#;Pentacorde menor;0,2,3,5,7;F# G# A B C#
+F#;Maior pentacorde;0,2,4,5,7;F# G# A# B C#
+F#;Tetracorde aberto;0,2,4,7;F# G# A# C#
+F#;Tríade maior;0,4,7;F# A# C#
+F#;Tríade menor;0,3,7;F# A C#
+F#;Quinta justa;0,7;F# C#
+F#;Tônica;0;F#
+G;Maior · Jônio;0,2,4,5,7,9,11;G A B C D E F#
+G;Menor natural · Eólio;0,2,3,5,7,8,10;G A A# C D D# F
+G;Dórico;0,2,3,5,7,9,10;G A A# C D E F
+G;Frígio;0,1,3,5,7,8,10;G G# A# C D D# F
+G;Lídio;0,2,4,6,7,9,11;G A B C# D E F#
+G;Mixolídio;0,2,4,5,7,9,10;G A B C D E F
+G;Lócrio;0,1,3,5,6,8,10;G G# A# C C# D# F
+G;Menor harmônica;0,2,3,5,7,8,11;G A A# C D D# F#
+G;Menor melódica ascendente;0,2,3,5,7,9,11;G A A# C D E F#
+G;Maior harmônica;0,2,4,5,7,8,11;G A B C D D# F#
+G;Pentatônica maior;0,2,4,7,9;G A B D E
+G;Pentatônica menor;0,3,5,7,10;G A# C D F
+G;Blues maior;0,2,3,4,7,9;G A A# B D E
+G;Blues menor;0,3,5,6,7,10;G A# C C# D F
+G;Tons inteiros;0,2,4,6,8,10;G A B C# D# F
+G;Diminuta tom–semitom;0,2,3,5,6,8,9,11;G A A# C C# D# E F#
+G;Diminuta semitom–tom;0,1,3,4,6,7,9,10;G G# A# B C# D E F
+G;Cromática;0,1,2,3,4,5,6,7,8,9,10,11;G G# A A# B C C# D D# E F F#
+G;Bebop dominante;0,2,4,5,7,9,10,11;G A B C D E F F#
+G;Bebop maior;0,2,4,5,7,8,9,11;G A B C D D# E F#
+G;Bebop dórico;0,2,3,4,5,7,9,10;G A A# B C D E F
+G;Bebop menor melódica;0,2,3,5,7,8,9,11;G A A# C D D# E F#
+G;Dórico ♭2;0,1,3,5,7,9,10;G G# A# C D E F
+G;Lídio aumentado;0,2,4,6,8,10,11;G A B C# D# F F#
+G;Lídio dominante;0,2,4,6,7,9,10;G A B C# D E F
+G;Mixolídio ♭6;0,2,4,5,7,8,10;G A B C D D# F
+G;Lócrio ♮2;0,2,3,5,6,8,10;G A A# C C# D# F
+G;Alterada;0,1,3,4,6,8,10;G G# A# B C# D# F
+G;Lócrio ♮6;0,1,3,5,6,9,10;G G# A# C C# E F
+G;Jônio aumentado;0,2,4,5,8,10,11;G A B C D# F F#
+G;Dórico ♯4;0,2,3,6,7,9,10;G A A# C# D E F
+G;Frígio dominante;0,1,4,5,7,8,10;G G# B C D D# F
+G;Lídio ♯2;0,3,4,6,7,9,11;G A# B C# D E F#
+G;Ultralócrio;0,1,3,4,6,8,9;G G# A# B C# D# E
+G;Dórico ♭5;0,2,3,5,6,9,10;G A A# C C# E F
+G;Frígio ♭4;0,1,3,4,7,8,10;G G# A# B D D# F
+G;Lídio menor;0,2,3,6,7,9,11;G A A# C# D E F#
+G;Mixolídio ♭2;0,1,4,5,7,9,10;G G# B C D E F
+G;Lídio aumentado ♯2;0,3,4,6,8,9,11;G A# B C# D# E F#
+G;Lócrio ♭♭7;0,1,3,5,6,8,9;G G# A# C C# D# E
+G;Dupla harmônica maior;0,1,4,5,7,8,11;G G# B C D D# F#
+G;Húngara menor;0,2,3,6,7,8,11;G A A# C# D D# F#
+G;Húngara maior;0,3,4,6,7,9,10;G A# B C# D E F
+G;Napolitana menor;0,1,3,5,7,8,11;G G# A# C D D# F#
+G;Napolitana maior;0,1,3,5,7,9,11;G G# A# C D E F#
+G;Persa;0,1,4,5,6,8,11;G G# B C C# D# F#
+G;Maior ♭2;0,1,4,5,7,9,11;G G# B C D E F#
+G;Menor com quarta aumentada;0,2,3,6,7,8,10;G A A# C# D D# F
+G;Enigmática descendente;0,1,4,5,8,10,11;G G# B C D# F F#
+G;Enigmática ascendente;0,1,4,6,8,10,11;G G# B C# D# F F#
+G;Aumentada;0,3,4,7,8,11;G A# B D D# F#
+G;Aumentada invertida;0,1,4,5,8,9;G G# B C D# E
+G;Hexatônica lídia;0,2,4,6,7,11;G A B C# D F#
+G;Prometeu;0,2,4,6,9,10;G A B C# E F
+G;Hexatônica com tons inteiros e quinta;0,2,4,6,7,8;G A B C# D D#
+G;Trítono;0,1,4,6,7,10;G G# B C# D F
+G;Suspensa · Egípcia;0,2,5,7,9;G A C D E
+G;Pentatônica menor sem terça;0,2,5,7,10;G A C D F
+G;Pentatônica menor ♭6;0,3,5,8,10;G A# C D# F
+G;Pentatônica dominante;0,2,4,7,10;G A B D F
+G;Kumoi;0,2,3,7,9;G A A# D E
+G;Hirajōshi;0,2,3,7,8;G A A# D D#
+G;Iwato;0,1,5,6,8;G G# C C# D#
+G;In sen;0,1,5,7,10;G G# C D F
+G;Akebono;0,2,5,7,8;G A C D D#
+G;Pelog · aproximação;0,1,4,7,8;G G# B D D#
+G;Pentatônica maior sem quinta;0,2,4,5,9;G A B C E
+G;Menor hexatônica;0,2,3,5,7,10;G A A# C D F
+G;Maior hexatônica;0,2,4,5,7,9;G A B C D E
+G;Dórica hexatônica;0,2,3,5,7,9;G A A# C D E
+G;Pentacorde menor;0,2,3,5,7;G A A# C D
+G;Maior pentacorde;0,2,4,5,7;G A B C D
+G;Tetracorde aberto;0,2,4,7;G A B D
+G;Tríade maior;0,4,7;G B D
+G;Tríade menor;0,3,7;G A# D
+G;Quinta justa;0,7;G D
+G;Tônica;0;G
+G#;Maior · Jônio;0,2,4,5,7,9,11;G# A# C C# D# F G
+G#;Menor natural · Eólio;0,2,3,5,7,8,10;G# A# B C# D# E F#
+G#;Dórico;0,2,3,5,7,9,10;G# A# B C# D# F F#
+G#;Frígio;0,1,3,5,7,8,10;G# A B C# D# E F#
+G#;Lídio;0,2,4,6,7,9,11;G# A# C D D# F G
+G#;Mixolídio;0,2,4,5,7,9,10;G# A# C C# D# F F#
+G#;Lócrio;0,1,3,5,6,8,10;G# A B C# D E F#
+G#;Menor harmônica;0,2,3,5,7,8,11;G# A# B C# D# E G
+G#;Menor melódica ascendente;0,2,3,5,7,9,11;G# A# B C# D# F G
+G#;Maior harmônica;0,2,4,5,7,8,11;G# A# C C# D# E G
+G#;Pentatônica maior;0,2,4,7,9;G# A# C D# F
+G#;Pentatônica menor;0,3,5,7,10;G# B C# D# F#
+G#;Blues maior;0,2,3,4,7,9;G# A# B C D# F
+G#;Blues menor;0,3,5,6,7,10;G# B C# D D# F#
+G#;Tons inteiros;0,2,4,6,8,10;G# A# C D E F#
+G#;Diminuta tom–semitom;0,2,3,5,6,8,9,11;G# A# B C# D E F G
+G#;Diminuta semitom–tom;0,1,3,4,6,7,9,10;G# A B C D D# F F#
+G#;Cromática;0,1,2,3,4,5,6,7,8,9,10,11;G# A A# B C C# D D# E F F# G
+G#;Bebop dominante;0,2,4,5,7,9,10,11;G# A# C C# D# F F# G
+G#;Bebop maior;0,2,4,5,7,8,9,11;G# A# C C# D# E F G
+G#;Bebop dórico;0,2,3,4,5,7,9,10;G# A# B C C# D# F F#
+G#;Bebop menor melódica;0,2,3,5,7,8,9,11;G# A# B C# D# E F G
+G#;Dórico ♭2;0,1,3,5,7,9,10;G# A B C# D# F F#
+G#;Lídio aumentado;0,2,4,6,8,10,11;G# A# C D E F# G
+G#;Lídio dominante;0,2,4,6,7,9,10;G# A# C D D# F F#
+G#;Mixolídio ♭6;0,2,4,5,7,8,10;G# A# C C# D# E F#
+G#;Lócrio ♮2;0,2,3,5,6,8,10;G# A# B C# D E F#
+G#;Alterada;0,1,3,4,6,8,10;G# A B C D E F#
+G#;Lócrio ♮6;0,1,3,5,6,9,10;G# A B C# D F F#
+G#;Jônio aumentado;0,2,4,5,8,10,11;G# A# C C# E F# G
+G#;Dórico ♯4;0,2,3,6,7,9,10;G# A# B D D# F F#
+G#;Frígio dominante;0,1,4,5,7,8,10;G# A C C# D# E F#
+G#;Lídio ♯2;0,3,4,6,7,9,11;G# B C D D# F G
+G#;Ultralócrio;0,1,3,4,6,8,9;G# A B C D E F
+G#;Dórico ♭5;0,2,3,5,6,9,10;G# A# B C# D F F#
+G#;Frígio ♭4;0,1,3,4,7,8,10;G# A B C D# E F#
+G#;Lídio menor;0,2,3,6,7,9,11;G# A# B D D# F G
+G#;Mixolídio ♭2;0,1,4,5,7,9,10;G# A C C# D# F F#
+G#;Lídio aumentado ♯2;0,3,4,6,8,9,11;G# B C D E F G
+G#;Lócrio ♭♭7;0,1,3,5,6,8,9;G# A B C# D E F
+G#;Dupla harmônica maior;0,1,4,5,7,8,11;G# A C C# D# E G
+G#;Húngara menor;0,2,3,6,7,8,11;G# A# B D D# E G
+G#;Húngara maior;0,3,4,6,7,9,10;G# B C D D# F F#
+G#;Napolitana menor;0,1,3,5,7,8,11;G# A B C# D# E G
+G#;Napolitana maior;0,1,3,5,7,9,11;G# A B C# D# F G
+G#;Persa;0,1,4,5,6,8,11;G# A C C# D E G
+G#;Maior ♭2;0,1,4,5,7,9,11;G# A C C# D# F G
+G#;Menor com quarta aumentada;0,2,3,6,7,8,10;G# A# B D D# E F#
+G#;Enigmática descendente;0,1,4,5,8,10,11;G# A C C# E F# G
+G#;Enigmática ascendente;0,1,4,6,8,10,11;G# A C D E F# G
+G#;Aumentada;0,3,4,7,8,11;G# B C D# E G
+G#;Aumentada invertida;0,1,4,5,8,9;G# A C C# E F
+G#;Hexatônica lídia;0,2,4,6,7,11;G# A# C D D# G
+G#;Prometeu;0,2,4,6,9,10;G# A# C D F F#
+G#;Hexatônica com tons inteiros e quinta;0,2,4,6,7,8;G# A# C D D# E
+G#;Trítono;0,1,4,6,7,10;G# A C D D# F#
+G#;Suspensa · Egípcia;0,2,5,7,9;G# A# C# D# F
+G#;Pentatônica menor sem terça;0,2,5,7,10;G# A# C# D# F#
+G#;Pentatônica menor ♭6;0,3,5,8,10;G# B C# E F#
+G#;Pentatônica dominante;0,2,4,7,10;G# A# C D# F#
+G#;Kumoi;0,2,3,7,9;G# A# B D# F
+G#;Hirajōshi;0,2,3,7,8;G# A# B D# E
+G#;Iwato;0,1,5,6,8;G# A C# D E
+G#;In sen;0,1,5,7,10;G# A C# D# F#
+G#;Akebono;0,2,5,7,8;G# A# C# D# E
+G#;Pelog · aproximação;0,1,4,7,8;G# A C D# E
+G#;Pentatônica maior sem quinta;0,2,4,5,9;G# A# C C# F
+G#;Menor hexatônica;0,2,3,5,7,10;G# A# B C# D# F#
+G#;Maior hexatônica;0,2,4,5,7,9;G# A# C C# D# F
+G#;Dórica hexatônica;0,2,3,5,7,9;G# A# B C# D# F
+G#;Pentacorde menor;0,2,3,5,7;G# A# B C# D#
+G#;Maior pentacorde;0,2,4,5,7;G# A# C C# D#
+G#;Tetracorde aberto;0,2,4,7;G# A# C D#
+G#;Tríade maior;0,4,7;G# C D#
+G#;Tríade menor;0,3,7;G# B D#
+G#;Quinta justa;0,7;G# D#
+G#;Tônica;0;G#
+A;Maior · Jônio;0,2,4,5,7,9,11;A B C# D E F# G#
+A;Menor natural · Eólio;0,2,3,5,7,8,10;A B C D E F G
+A;Dórico;0,2,3,5,7,9,10;A B C D E F# G
+A;Frígio;0,1,3,5,7,8,10;A A# C D E F G
+A;Lídio;0,2,4,6,7,9,11;A B C# D# E F# G#
+A;Mixolídio;0,2,4,5,7,9,10;A B C# D E F# G
+A;Lócrio;0,1,3,5,6,8,10;A A# C D D# F G
+A;Menor harmônica;0,2,3,5,7,8,11;A B C D E F G#
+A;Menor melódica ascendente;0,2,3,5,7,9,11;A B C D E F# G#
+A;Maior harmônica;0,2,4,5,7,8,11;A B C# D E F G#
+A;Pentatônica maior;0,2,4,7,9;A B C# E F#
+A;Pentatônica menor;0,3,5,7,10;A C D E G
+A;Blues maior;0,2,3,4,7,9;A B C C# E F#
+A;Blues menor;0,3,5,6,7,10;A C D D# E G
+A;Tons inteiros;0,2,4,6,8,10;A B C# D# F G
+A;Diminuta tom–semitom;0,2,3,5,6,8,9,11;A B C D D# F F# G#
+A;Diminuta semitom–tom;0,1,3,4,6,7,9,10;A A# C C# D# E F# G
+A;Cromática;0,1,2,3,4,5,6,7,8,9,10,11;A A# B C C# D D# E F F# G G#
+A;Bebop dominante;0,2,4,5,7,9,10,11;A B C# D E F# G G#
+A;Bebop maior;0,2,4,5,7,8,9,11;A B C# D E F F# G#
+A;Bebop dórico;0,2,3,4,5,7,9,10;A B C C# D E F# G
+A;Bebop menor melódica;0,2,3,5,7,8,9,11;A B C D E F F# G#
+A;Dórico ♭2;0,1,3,5,7,9,10;A A# C D E F# G
+A;Lídio aumentado;0,2,4,6,8,10,11;A B C# D# F G G#
+A;Lídio dominante;0,2,4,6,7,9,10;A B C# D# E F# G
+A;Mixolídio ♭6;0,2,4,5,7,8,10;A B C# D E F G
+A;Lócrio ♮2;0,2,3,5,6,8,10;A B C D D# F G
+A;Alterada;0,1,3,4,6,8,10;A A# C C# D# F G
+A;Lócrio ♮6;0,1,3,5,6,9,10;A A# C D D# F# G
+A;Jônio aumentado;0,2,4,5,8,10,11;A B C# D F G G#
+A;Dórico ♯4;0,2,3,6,7,9,10;A B C D# E F# G
+A;Frígio dominante;0,1,4,5,7,8,10;A A# C# D E F G
+A;Lídio ♯2;0,3,4,6,7,9,11;A C C# D# E F# G#
+A;Ultralócrio;0,1,3,4,6,8,9;A A# C C# D# F F#
+A;Dórico ♭5;0,2,3,5,6,9,10;A B C D D# F# G
+A;Frígio ♭4;0,1,3,4,7,8,10;A A# C C# E F G
+A;Lídio menor;0,2,3,6,7,9,11;A B C D# E F# G#
+A;Mixolídio ♭2;0,1,4,5,7,9,10;A A# C# D E F# G
+A;Lídio aumentado ♯2;0,3,4,6,8,9,11;A C C# D# F F# G#
+A;Lócrio ♭♭7;0,1,3,5,6,8,9;A A# C D D# F F#
+A;Dupla harmônica maior;0,1,4,5,7,8,11;A A# C# D E F G#
+A;Húngara menor;0,2,3,6,7,8,11;A B C D# E F G#
+A;Húngara maior;0,3,4,6,7,9,10;A C C# D# E F# G
+A;Napolitana menor;0,1,3,5,7,8,11;A A# C D E F G#
+A;Napolitana maior;0,1,3,5,7,9,11;A A# C D E F# G#
+A;Persa;0,1,4,5,6,8,11;A A# C# D D# F G#
+A;Maior ♭2;0,1,4,5,7,9,11;A A# C# D E F# G#
+A;Menor com quarta aumentada;0,2,3,6,7,8,10;A B C D# E F G
+A;Enigmática descendente;0,1,4,5,8,10,11;A A# C# D F G G#
+A;Enigmática ascendente;0,1,4,6,8,10,11;A A# C# D# F G G#
+A;Aumentada;0,3,4,7,8,11;A C C# E F G#
+A;Aumentada invertida;0,1,4,5,8,9;A A# C# D F F#
+A;Hexatônica lídia;0,2,4,6,7,11;A B C# D# E G#
+A;Prometeu;0,2,4,6,9,10;A B C# D# F# G
+A;Hexatônica com tons inteiros e quinta;0,2,4,6,7,8;A B C# D# E F
+A;Trítono;0,1,4,6,7,10;A A# C# D# E G
+A;Suspensa · Egípcia;0,2,5,7,9;A B D E F#
+A;Pentatônica menor sem terça;0,2,5,7,10;A B D E G
+A;Pentatônica menor ♭6;0,3,5,8,10;A C D F G
+A;Pentatônica dominante;0,2,4,7,10;A B C# E G
+A;Kumoi;0,2,3,7,9;A B C E F#
+A;Hirajōshi;0,2,3,7,8;A B C E F
+A;Iwato;0,1,5,6,8;A A# D D# F
+A;In sen;0,1,5,7,10;A A# D E G
+A;Akebono;0,2,5,7,8;A B D E F
+A;Pelog · aproximação;0,1,4,7,8;A A# C# E F
+A;Pentatônica maior sem quinta;0,2,4,5,9;A B C# D F#
+A;Menor hexatônica;0,2,3,5,7,10;A B C D E G
+A;Maior hexatônica;0,2,4,5,7,9;A B C# D E F#
+A;Dórica hexatônica;0,2,3,5,7,9;A B C D E F#
+A;Pentacorde menor;0,2,3,5,7;A B C D E
+A;Maior pentacorde;0,2,4,5,7;A B C# D E
+A;Tetracorde aberto;0,2,4,7;A B C# E
+A;Tríade maior;0,4,7;A C# E
+A;Tríade menor;0,3,7;A C E
+A;Quinta justa;0,7;A E
+A;Tônica;0;A
+A#;Maior · Jônio;0,2,4,5,7,9,11;A# C D D# F G A
+A#;Menor natural · Eólio;0,2,3,5,7,8,10;A# C C# D# F F# G#
+A#;Dórico;0,2,3,5,7,9,10;A# C C# D# F G G#
+A#;Frígio;0,1,3,5,7,8,10;A# B C# D# F F# G#
+A#;Lídio;0,2,4,6,7,9,11;A# C D E F G A
+A#;Mixolídio;0,2,4,5,7,9,10;A# C D D# F G G#
+A#;Lócrio;0,1,3,5,6,8,10;A# B C# D# E F# G#
+A#;Menor harmônica;0,2,3,5,7,8,11;A# C C# D# F F# A
+A#;Menor melódica ascendente;0,2,3,5,7,9,11;A# C C# D# F G A
+A#;Maior harmônica;0,2,4,5,7,8,11;A# C D D# F F# A
+A#;Pentatônica maior;0,2,4,7,9;A# C D F G
+A#;Pentatônica menor;0,3,5,7,10;A# C# D# F G#
+A#;Blues maior;0,2,3,4,7,9;A# C C# D F G
+A#;Blues menor;0,3,5,6,7,10;A# C# D# E F G#
+A#;Tons inteiros;0,2,4,6,8,10;A# C D E F# G#
+A#;Diminuta tom–semitom;0,2,3,5,6,8,9,11;A# C C# D# E F# G A
+A#;Diminuta semitom–tom;0,1,3,4,6,7,9,10;A# B C# D E F G G#
+A#;Cromática;0,1,2,3,4,5,6,7,8,9,10,11;A# B C C# D D# E F F# G G# A
+A#;Bebop dominante;0,2,4,5,7,9,10,11;A# C D D# F G G# A
+A#;Bebop maior;0,2,4,5,7,8,9,11;A# C D D# F F# G A
+A#;Bebop dórico;0,2,3,4,5,7,9,10;A# C C# D D# F G G#
+A#;Bebop menor melódica;0,2,3,5,7,8,9,11;A# C C# D# F F# G A
+A#;Dórico ♭2;0,1,3,5,7,9,10;A# B C# D# F G G#
+A#;Lídio aumentado;0,2,4,6,8,10,11;A# C D E F# G# A
+A#;Lídio dominante;0,2,4,6,7,9,10;A# C D E F G G#
+A#;Mixolídio ♭6;0,2,4,5,7,8,10;A# C D D# F F# G#
+A#;Lócrio ♮2;0,2,3,5,6,8,10;A# C C# D# E F# G#
+A#;Alterada;0,1,3,4,6,8,10;A# B C# D E F# G#
+A#;Lócrio ♮6;0,1,3,5,6,9,10;A# B C# D# E G G#
+A#;Jônio aumentado;0,2,4,5,8,10,11;A# C D D# F# G# A
+A#;Dórico ♯4;0,2,3,6,7,9,10;A# C C# E F G G#
+A#;Frígio dominante;0,1,4,5,7,8,10;A# B D D# F F# G#
+A#;Lídio ♯2;0,3,4,6,7,9,11;A# C# D E F G A
+A#;Ultralócrio;0,1,3,4,6,8,9;A# B C# D E F# G
+A#;Dórico ♭5;0,2,3,5,6,9,10;A# C C# D# E G G#
+A#;Frígio ♭4;0,1,3,4,7,8,10;A# B C# D F F# G#
+A#;Lídio menor;0,2,3,6,7,9,11;A# C C# E F G A
+A#;Mixolídio ♭2;0,1,4,5,7,9,10;A# B D D# F G G#
+A#;Lídio aumentado ♯2;0,3,4,6,8,9,11;A# C# D E F# G A
+A#;Lócrio ♭♭7;0,1,3,5,6,8,9;A# B C# D# E F# G
+A#;Dupla harmônica maior;0,1,4,5,7,8,11;A# B D D# F F# A
+A#;Húngara menor;0,2,3,6,7,8,11;A# C C# E F F# A
+A#;Húngara maior;0,3,4,6,7,9,10;A# C# D E F G G#
+A#;Napolitana menor;0,1,3,5,7,8,11;A# B C# D# F F# A
+A#;Napolitana maior;0,1,3,5,7,9,11;A# B C# D# F G A
+A#;Persa;0,1,4,5,6,8,11;A# B D D# E F# A
+A#;Maior ♭2;0,1,4,5,7,9,11;A# B D D# F G A
+A#;Menor com quarta aumentada;0,2,3,6,7,8,10;A# C C# E F F# G#
+A#;Enigmática descendente;0,1,4,5,8,10,11;A# B D D# F# G# A
+A#;Enigmática ascendente;0,1,4,6,8,10,11;A# B D E F# G# A
+A#;Aumentada;0,3,4,7,8,11;A# C# D F F# A
+A#;Aumentada invertida;0,1,4,5,8,9;A# B D D# F# G
+A#;Hexatônica lídia;0,2,4,6,7,11;A# C D E F A
+A#;Prometeu;0,2,4,6,9,10;A# C D E G G#
+A#;Hexatônica com tons inteiros e quinta;0,2,4,6,7,8;A# C D E F F#
+A#;Trítono;0,1,4,6,7,10;A# B D E F G#
+A#;Suspensa · Egípcia;0,2,5,7,9;A# C D# F G
+A#;Pentatônica menor sem terça;0,2,5,7,10;A# C D# F G#
+A#;Pentatônica menor ♭6;0,3,5,8,10;A# C# D# F# G#
+A#;Pentatônica dominante;0,2,4,7,10;A# C D F G#
+A#;Kumoi;0,2,3,7,9;A# C C# F G
+A#;Hirajōshi;0,2,3,7,8;A# C C# F F#
+A#;Iwato;0,1,5,6,8;A# B D# E F#
+A#;In sen;0,1,5,7,10;A# B D# F G#
+A#;Akebono;0,2,5,7,8;A# C D# F F#
+A#;Pelog · aproximação;0,1,4,7,8;A# B D F F#
+A#;Pentatônica maior sem quinta;0,2,4,5,9;A# C D D# G
+A#;Menor hexatônica;0,2,3,5,7,10;A# C C# D# F G#
+A#;Maior hexatônica;0,2,4,5,7,9;A# C D D# F G
+A#;Dórica hexatônica;0,2,3,5,7,9;A# C C# D# F G
+A#;Pentacorde menor;0,2,3,5,7;A# C C# D# F
+A#;Maior pentacorde;0,2,4,5,7;A# C D D# F
+A#;Tetracorde aberto;0,2,4,7;A# C D F
+A#;Tríade maior;0,4,7;A# D F
+A#;Tríade menor;0,3,7;A# C# F
+A#;Quinta justa;0,7;A# F
+A#;Tônica;0;A#
+B;Maior · Jônio;0,2,4,5,7,9,11;B C# D# E F# G# A#
+B;Menor natural · Eólio;0,2,3,5,7,8,10;B C# D E F# G A
+B;Dórico;0,2,3,5,7,9,10;B C# D E F# G# A
+B;Frígio;0,1,3,5,7,8,10;B C D E F# G A
+B;Lídio;0,2,4,6,7,9,11;B C# D# F F# G# A#
+B;Mixolídio;0,2,4,5,7,9,10;B C# D# E F# G# A
+B;Lócrio;0,1,3,5,6,8,10;B C D E F G A
+B;Menor harmônica;0,2,3,5,7,8,11;B C# D E F# G A#
+B;Menor melódica ascendente;0,2,3,5,7,9,11;B C# D E F# G# A#
+B;Maior harmônica;0,2,4,5,7,8,11;B C# D# E F# G A#
+B;Pentatônica maior;0,2,4,7,9;B C# D# F# G#
+B;Pentatônica menor;0,3,5,7,10;B D E F# A
+B;Blues maior;0,2,3,4,7,9;B C# D D# F# G#
+B;Blues menor;0,3,5,6,7,10;B D E F F# A
+B;Tons inteiros;0,2,4,6,8,10;B C# D# F G A
+B;Diminuta tom–semitom;0,2,3,5,6,8,9,11;B C# D E F G G# A#
+B;Diminuta semitom–tom;0,1,3,4,6,7,9,10;B C D D# F F# G# A
+B;Cromática;0,1,2,3,4,5,6,7,8,9,10,11;B C C# D D# E F F# G G# A A#
+B;Bebop dominante;0,2,4,5,7,9,10,11;B C# D# E F# G# A A#
+B;Bebop maior;0,2,4,5,7,8,9,11;B C# D# E F# G G# A#
+B;Bebop dórico;0,2,3,4,5,7,9,10;B C# D D# E F# G# A
+B;Bebop menor melódica;0,2,3,5,7,8,9,11;B C# D E F# G G# A#
+B;Dórico ♭2;0,1,3,5,7,9,10;B C D E F# G# A
+B;Lídio aumentado;0,2,4,6,8,10,11;B C# D# F G A A#
+B;Lídio dominante;0,2,4,6,7,9,10;B C# D# F F# G# A
+B;Mixolídio ♭6;0,2,4,5,7,8,10;B C# D# E F# G A
+B;Lócrio ♮2;0,2,3,5,6,8,10;B C# D E F G A
+B;Alterada;0,1,3,4,6,8,10;B C D D# F G A
+B;Lócrio ♮6;0,1,3,5,6,9,10;B C D E F G# A
+B;Jônio aumentado;0,2,4,5,8,10,11;B C# D# E G A A#
+B;Dórico ♯4;0,2,3,6,7,9,10;B C# D F F# G# A
+B;Frígio dominante;0,1,4,5,7,8,10;B C D# E F# G A
+B;Lídio ♯2;0,3,4,6,7,9,11;B D D# F F# G# A#
+B;Ultralócrio;0,1,3,4,6,8,9;B C D D# F G G#
+B;Dórico ♭5;0,2,3,5,6,9,10;B C# D E F G# A
+B;Frígio ♭4;0,1,3,4,7,8,10;B C D D# F# G A
+B;Lídio menor;0,2,3,6,7,9,11;B C# D F F# G# A#
+B;Mixolídio ♭2;0,1,4,5,7,9,10;B C D# E F# G# A
+B;Lídio aumentado ♯2;0,3,4,6,8,9,11;B D D# F G G# A#
+B;Lócrio ♭♭7;0,1,3,5,6,8,9;B C D E F G G#
+B;Dupla harmônica maior;0,1,4,5,7,8,11;B C D# E F# G A#
+B;Húngara menor;0,2,3,6,7,8,11;B C# D F F# G A#
+B;Húngara maior;0,3,4,6,7,9,10;B D D# F F# G# A
+B;Napolitana menor;0,1,3,5,7,8,11;B C D E F# G A#
+B;Napolitana maior;0,1,3,5,7,9,11;B C D E F# G# A#
+B;Persa;0,1,4,5,6,8,11;B C D# E F G A#
+B;Maior ♭2;0,1,4,5,7,9,11;B C D# E F# G# A#
+B;Menor com quarta aumentada;0,2,3,6,7,8,10;B C# D F F# G A
+B;Enigmática descendente;0,1,4,5,8,10,11;B C D# E G A A#
+B;Enigmática ascendente;0,1,4,6,8,10,11;B C D# F G A A#
+B;Aumentada;0,3,4,7,8,11;B D D# F# G A#
+B;Aumentada invertida;0,1,4,5,8,9;B C D# E G G#
+B;Hexatônica lídia;0,2,4,6,7,11;B C# D# F F# A#
+B;Prometeu;0,2,4,6,9,10;B C# D# F G# A
+B;Hexatônica com tons inteiros e quinta;0,2,4,6,7,8;B C# D# F F# G
+B;Trítono;0,1,4,6,7,10;B C D# F F# A
+B;Suspensa · Egípcia;0,2,5,7,9;B C# E F# G#
+B;Pentatônica menor sem terça;0,2,5,7,10;B C# E F# A
+B;Pentatônica menor ♭6;0,3,5,8,10;B D E G A
+B;Pentatônica dominante;0,2,4,7,10;B C# D# F# A
+B;Kumoi;0,2,3,7,9;B C# D F# G#
+B;Hirajōshi;0,2,3,7,8;B C# D F# G
+B;Iwato;0,1,5,6,8;B C E F G
+B;In sen;0,1,5,7,10;B C E F# A
+B;Akebono;0,2,5,7,8;B C# E F# G
+B;Pelog · aproximação;0,1,4,7,8;B C D# F# G
+B;Pentatônica maior sem quinta;0,2,4,5,9;B C# D# E G#
+B;Menor hexatônica;0,2,3,5,7,10;B C# D E F# A
+B;Maior hexatônica;0,2,4,5,7,9;B C# D# E F# G#
+B;Dórica hexatônica;0,2,3,5,7,9;B C# D E F# G#
+B;Pentacorde menor;0,2,3,5,7;B C# D E F#
+B;Maior pentacorde;0,2,4,5,7;B C# D# E F#
+B;Tetracorde aberto;0,2,4,7;B C# D# F#
+B;Tríade maior;0,4,7;B D# F#
+B;Tríade menor;0,3,7;B D F#
+B;Quinta justa;0,7;B F#
+B;Tônica;0;B

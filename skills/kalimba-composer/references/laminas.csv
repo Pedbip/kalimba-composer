@@ -1,0 +1,1161 @@
+﻿ID;Modelo;Fonte;Lâmina;Nota;Solfejo;MIDI;Hz
+c17;Clássica 17 · Dó;Padrão;A1;D6;Ré6;86;1174.6591
+c17;Clássica 17 · Dó;Padrão;A2;B5;Si5;83;987.7666
+c17;Clássica 17 · Dó;Padrão;A3;G5;Sol5;79;783.9909
+c17;Clássica 17 · Dó;Padrão;A4;E5;Mi5;76;659.2551
+c17;Clássica 17 · Dó;Padrão;A5;C5;Dó5;72;523.2511
+c17;Clássica 17 · Dó;Padrão;A6;A4;Lá4;69;440.0
+c17;Clássica 17 · Dó;Padrão;A7;F4;Fá4;65;349.2282
+c17;Clássica 17 · Dó;Padrão;A8;D4;Ré4;62;293.6648
+c17;Clássica 17 · Dó;Padrão;A9;C4;Dó4;60;261.6256
+c17;Clássica 17 · Dó;Padrão;A10;E4;Mi4;64;329.6276
+c17;Clássica 17 · Dó;Padrão;A11;G4;Sol4;67;391.9954
+c17;Clássica 17 · Dó;Padrão;A12;B4;Si4;71;493.8833
+c17;Clássica 17 · Dó;Padrão;A13;D5;Ré5;74;587.3295
+c17;Clássica 17 · Dó;Padrão;A14;F5;Fá5;77;698.4565
+c17;Clássica 17 · Dó;Padrão;A15;A5;Lá5;81;880.0
+c17;Clássica 17 · Dó;Padrão;A16;C6;Dó6;84;1046.5023
+c17;Clássica 17 · Dó;Padrão;A17;E6;Mi6;88;1318.5102
+c21;Estendida 21 · Dó;Padrão;A1;D6;Ré6;86;1174.6591
+c21;Estendida 21 · Dó;Padrão;A2;B5;Si5;83;987.7666
+c21;Estendida 21 · Dó;Padrão;A3;G5;Sol5;79;783.9909
+c21;Estendida 21 · Dó;Padrão;A4;E5;Mi5;76;659.2551
+c21;Estendida 21 · Dó;Padrão;A5;C5;Dó5;72;523.2511
+c21;Estendida 21 · Dó;Padrão;A6;A4;Lá4;69;440.0
+c21;Estendida 21 · Dó;Padrão;A7;F4;Fá4;65;349.2282
+c21;Estendida 21 · Dó;Padrão;A8;D4;Ré4;62;293.6648
+c21;Estendida 21 · Dó;Padrão;A9;B3;Si3;59;246.9417
+c21;Estendida 21 · Dó;Padrão;A10;G3;Sol3;55;195.9977
+c21;Estendida 21 · Dó;Padrão;A11;F3;Fá3;53;174.6141
+c21;Estendida 21 · Dó;Padrão;A12;A3;Lá3;57;220.0
+c21;Estendida 21 · Dó;Padrão;A13;C4;Dó4;60;261.6256
+c21;Estendida 21 · Dó;Padrão;A14;E4;Mi4;64;329.6276
+c21;Estendida 21 · Dó;Padrão;A15;G4;Sol4;67;391.9954
+c21;Estendida 21 · Dó;Padrão;A16;B4;Si4;71;493.8833
+c21;Estendida 21 · Dó;Padrão;A17;D5;Ré5;74;587.3295
+c21;Estendida 21 · Dó;Padrão;A18;F5;Fá5;77;698.4565
+c21;Estendida 21 · Dó;Padrão;A19;A5;Lá5;81;880.0
+c21;Estendida 21 · Dó;Padrão;A20;C6;Dó6;84;1046.5023
+c21;Estendida 21 · Dó;Padrão;A21;E6;Mi6;88;1318.5102
+c5;Mini 5 · Dó;Virtual;A1;F4;Fá4;65;349.2282
+c5;Mini 5 · Dó;Virtual;A2;D4;Ré4;62;293.6648
+c5;Mini 5 · Dó;Virtual;A3;C4;Dó4;60;261.6256
+c5;Mini 5 · Dó;Virtual;A4;E4;Mi4;64;329.6276
+c5;Mini 5 · Dó;Virtual;A5;G4;Sol4;67;391.9954
+c6;Mini 6 · Dó;Virtual;A1;A4;Lá4;69;440.0
+c6;Mini 6 · Dó;Virtual;A2;F4;Fá4;65;349.2282
+c6;Mini 6 · Dó;Virtual;A3;D4;Ré4;62;293.6648
+c6;Mini 6 · Dó;Virtual;A4;C4;Dó4;60;261.6256
+c6;Mini 6 · Dó;Virtual;A5;E4;Mi4;64;329.6276
+c6;Mini 6 · Dó;Virtual;A6;G4;Sol4;67;391.9954
+c8;Mini 8 · Dó;Virtual;A1;C5;Dó5;72;523.2511
+c8;Mini 8 · Dó;Virtual;A2;A4;Lá4;69;440.0
+c8;Mini 8 · Dó;Virtual;A3;F4;Fá4;65;349.2282
+c8;Mini 8 · Dó;Virtual;A4;D4;Ré4;62;293.6648
+c8;Mini 8 · Dó;Virtual;A5;C4;Dó4;60;261.6256
+c8;Mini 8 · Dó;Virtual;A6;E4;Mi4;64;329.6276
+c8;Mini 8 · Dó;Virtual;A7;G4;Sol4;67;391.9954
+c8;Mini 8 · Dó;Virtual;A8;B4;Si4;71;493.8833
+c10;Diatônica 10 · Dó;Virtual;A1;E5;Mi5;76;659.2551
+c10;Diatônica 10 · Dó;Virtual;A2;C5;Dó5;72;523.2511
+c10;Diatônica 10 · Dó;Virtual;A3;A4;Lá4;69;440.0
+c10;Diatônica 10 · Dó;Virtual;A4;F4;Fá4;65;349.2282
+c10;Diatônica 10 · Dó;Virtual;A5;D4;Ré4;62;293.6648
+c10;Diatônica 10 · Dó;Virtual;A6;C4;Dó4;60;261.6256
+c10;Diatônica 10 · Dó;Virtual;A7;E4;Mi4;64;329.6276
+c10;Diatônica 10 · Dó;Virtual;A8;G4;Sol4;67;391.9954
+c10;Diatônica 10 · Dó;Virtual;A9;B4;Si4;71;493.8833
+c10;Diatônica 10 · Dó;Virtual;A10;D5;Ré5;74;587.3295
+c12;Diatônica 12 · Dó;Virtual;A1;G5;Sol5;79;783.9909
+c12;Diatônica 12 · Dó;Virtual;A2;E5;Mi5;76;659.2551
+c12;Diatônica 12 · Dó;Virtual;A3;C5;Dó5;72;523.2511
+c12;Diatônica 12 · Dó;Virtual;A4;A4;Lá4;69;440.0
+c12;Diatônica 12 · Dó;Virtual;A5;F4;Fá4;65;349.2282
+c12;Diatônica 12 · Dó;Virtual;A6;D4;Ré4;62;293.6648
+c12;Diatônica 12 · Dó;Virtual;A7;C4;Dó4;60;261.6256
+c12;Diatônica 12 · Dó;Virtual;A8;E4;Mi4;64;329.6276
+c12;Diatônica 12 · Dó;Virtual;A9;G4;Sol4;67;391.9954
+c12;Diatônica 12 · Dó;Virtual;A10;B4;Si4;71;493.8833
+c12;Diatônica 12 · Dó;Virtual;A11;D5;Ré5;74;587.3295
+c12;Diatônica 12 · Dó;Virtual;A12;F5;Fá5;77;698.4565
+c13;Diatônica 13 · Dó;Virtual;A1;G5;Sol5;79;783.9909
+c13;Diatônica 13 · Dó;Virtual;A2;E5;Mi5;76;659.2551
+c13;Diatônica 13 · Dó;Virtual;A3;C5;Dó5;72;523.2511
+c13;Diatônica 13 · Dó;Virtual;A4;A4;Lá4;69;440.0
+c13;Diatônica 13 · Dó;Virtual;A5;F4;Fá4;65;349.2282
+c13;Diatônica 13 · Dó;Virtual;A6;D4;Ré4;62;293.6648
+c13;Diatônica 13 · Dó;Virtual;A7;C4;Dó4;60;261.6256
+c13;Diatônica 13 · Dó;Virtual;A8;E4;Mi4;64;329.6276
+c13;Diatônica 13 · Dó;Virtual;A9;G4;Sol4;67;391.9954
+c13;Diatônica 13 · Dó;Virtual;A10;B4;Si4;71;493.8833
+c13;Diatônica 13 · Dó;Virtual;A11;D5;Ré5;74;587.3295
+c13;Diatônica 13 · Dó;Virtual;A12;F5;Fá5;77;698.4565
+c13;Diatônica 13 · Dó;Virtual;A13;A5;Lá5;81;880.0
+c15;Diatônica 15 · Dó;Virtual;A1;B5;Si5;83;987.7666
+c15;Diatônica 15 · Dó;Virtual;A2;G5;Sol5;79;783.9909
+c15;Diatônica 15 · Dó;Virtual;A3;E5;Mi5;76;659.2551
+c15;Diatônica 15 · Dó;Virtual;A4;C5;Dó5;72;523.2511
+c15;Diatônica 15 · Dó;Virtual;A5;A4;Lá4;69;440.0
+c15;Diatônica 15 · Dó;Virtual;A6;F4;Fá4;65;349.2282
+c15;Diatônica 15 · Dó;Virtual;A7;D4;Ré4;62;293.6648
+c15;Diatônica 15 · Dó;Virtual;A8;C4;Dó4;60;261.6256
+c15;Diatônica 15 · Dó;Virtual;A9;E4;Mi4;64;329.6276
+c15;Diatônica 15 · Dó;Virtual;A10;G4;Sol4;67;391.9954
+c15;Diatônica 15 · Dó;Virtual;A11;B4;Si4;71;493.8833
+c15;Diatônica 15 · Dó;Virtual;A12;D5;Ré5;74;587.3295
+c15;Diatônica 15 · Dó;Virtual;A13;F5;Fá5;77;698.4565
+c15;Diatônica 15 · Dó;Virtual;A14;A5;Lá5;81;880.0
+c15;Diatônica 15 · Dó;Virtual;A15;C6;Dó6;84;1046.5023
+c16;Diatônica 16 · Dó;Virtual;A1;D6;Ré6;86;1174.6591
+c16;Diatônica 16 · Dó;Virtual;A2;B5;Si5;83;987.7666
+c16;Diatônica 16 · Dó;Virtual;A3;G5;Sol5;79;783.9909
+c16;Diatônica 16 · Dó;Virtual;A4;E5;Mi5;76;659.2551
+c16;Diatônica 16 · Dó;Virtual;A5;C5;Dó5;72;523.2511
+c16;Diatônica 16 · Dó;Virtual;A6;A4;Lá4;69;440.0
+c16;Diatônica 16 · Dó;Virtual;A7;F4;Fá4;65;349.2282
+c16;Diatônica 16 · Dó;Virtual;A8;D4;Ré4;62;293.6648
+c16;Diatônica 16 · Dó;Virtual;A9;C4;Dó4;60;261.6256
+c16;Diatônica 16 · Dó;Virtual;A10;E4;Mi4;64;329.6276
+c16;Diatônica 16 · Dó;Virtual;A11;G4;Sol4;67;391.9954
+c16;Diatônica 16 · Dó;Virtual;A12;B4;Si4;71;493.8833
+c16;Diatônica 16 · Dó;Virtual;A13;D5;Ré5;74;587.3295
+c16;Diatônica 16 · Dó;Virtual;A14;F5;Fá5;77;698.4565
+c16;Diatônica 16 · Dó;Virtual;A15;A5;Lá5;81;880.0
+c16;Diatônica 16 · Dó;Virtual;A16;C6;Dó6;84;1046.5023
+c18;Diatônica 18 · Dó;Virtual;A1;F6;Fá6;89;1396.9129
+c18;Diatônica 18 · Dó;Virtual;A2;D6;Ré6;86;1174.6591
+c18;Diatônica 18 · Dó;Virtual;A3;B5;Si5;83;987.7666
+c18;Diatônica 18 · Dó;Virtual;A4;G5;Sol5;79;783.9909
+c18;Diatônica 18 · Dó;Virtual;A5;E5;Mi5;76;659.2551
+c18;Diatônica 18 · Dó;Virtual;A6;C5;Dó5;72;523.2511
+c18;Diatônica 18 · Dó;Virtual;A7;A4;Lá4;69;440.0
+c18;Diatônica 18 · Dó;Virtual;A8;F4;Fá4;65;349.2282
+c18;Diatônica 18 · Dó;Virtual;A9;D4;Ré4;62;293.6648
+c18;Diatônica 18 · Dó;Virtual;A10;C4;Dó4;60;261.6256
+c18;Diatônica 18 · Dó;Virtual;A11;E4;Mi4;64;329.6276
+c18;Diatônica 18 · Dó;Virtual;A12;G4;Sol4;67;391.9954
+c18;Diatônica 18 · Dó;Virtual;A13;B4;Si4;71;493.8833
+c18;Diatônica 18 · Dó;Virtual;A14;D5;Ré5;74;587.3295
+c18;Diatônica 18 · Dó;Virtual;A15;F5;Fá5;77;698.4565
+c18;Diatônica 18 · Dó;Virtual;A16;A5;Lá5;81;880.0
+c18;Diatônica 18 · Dó;Virtual;A17;C6;Dó6;84;1046.5023
+c18;Diatônica 18 · Dó;Virtual;A18;E6;Mi6;88;1318.5102
+c19;Diatônica 19 · Dó;Virtual;A1;F6;Fá6;89;1396.9129
+c19;Diatônica 19 · Dó;Virtual;A2;D6;Ré6;86;1174.6591
+c19;Diatônica 19 · Dó;Virtual;A3;B5;Si5;83;987.7666
+c19;Diatônica 19 · Dó;Virtual;A4;G5;Sol5;79;783.9909
+c19;Diatônica 19 · Dó;Virtual;A5;E5;Mi5;76;659.2551
+c19;Diatônica 19 · Dó;Virtual;A6;C5;Dó5;72;523.2511
+c19;Diatônica 19 · Dó;Virtual;A7;A4;Lá4;69;440.0
+c19;Diatônica 19 · Dó;Virtual;A8;F4;Fá4;65;349.2282
+c19;Diatônica 19 · Dó;Virtual;A9;D4;Ré4;62;293.6648
+c19;Diatônica 19 · Dó;Virtual;A10;C4;Dó4;60;261.6256
+c19;Diatônica 19 · Dó;Virtual;A11;E4;Mi4;64;329.6276
+c19;Diatônica 19 · Dó;Virtual;A12;G4;Sol4;67;391.9954
+c19;Diatônica 19 · Dó;Virtual;A13;B4;Si4;71;493.8833
+c19;Diatônica 19 · Dó;Virtual;A14;D5;Ré5;74;587.3295
+c19;Diatônica 19 · Dó;Virtual;A15;F5;Fá5;77;698.4565
+c19;Diatônica 19 · Dó;Virtual;A16;A5;Lá5;81;880.0
+c19;Diatônica 19 · Dó;Virtual;A17;C6;Dó6;84;1046.5023
+c19;Diatônica 19 · Dó;Virtual;A18;E6;Mi6;88;1318.5102
+c19;Diatônica 19 · Dó;Virtual;A19;G6;Sol6;91;1567.9817
+c20;Diatônica 20 · Dó;Virtual;A1;A6;Lá6;93;1760.0
+c20;Diatônica 20 · Dó;Virtual;A2;F6;Fá6;89;1396.9129
+c20;Diatônica 20 · Dó;Virtual;A3;D6;Ré6;86;1174.6591
+c20;Diatônica 20 · Dó;Virtual;A4;B5;Si5;83;987.7666
+c20;Diatônica 20 · Dó;Virtual;A5;G5;Sol5;79;783.9909
+c20;Diatônica 20 · Dó;Virtual;A6;E5;Mi5;76;659.2551
+c20;Diatônica 20 · Dó;Virtual;A7;C5;Dó5;72;523.2511
+c20;Diatônica 20 · Dó;Virtual;A8;A4;Lá4;69;440.0
+c20;Diatônica 20 · Dó;Virtual;A9;F4;Fá4;65;349.2282
+c20;Diatônica 20 · Dó;Virtual;A10;D4;Ré4;62;293.6648
+c20;Diatônica 20 · Dó;Virtual;A11;C4;Dó4;60;261.6256
+c20;Diatônica 20 · Dó;Virtual;A12;E4;Mi4;64;329.6276
+c20;Diatônica 20 · Dó;Virtual;A13;G4;Sol4;67;391.9954
+c20;Diatônica 20 · Dó;Virtual;A14;B4;Si4;71;493.8833
+c20;Diatônica 20 · Dó;Virtual;A15;D5;Ré5;74;587.3295
+c20;Diatônica 20 · Dó;Virtual;A16;F5;Fá5;77;698.4565
+c20;Diatônica 20 · Dó;Virtual;A17;A5;Lá5;81;880.0
+c20;Diatônica 20 · Dó;Virtual;A18;C6;Dó6;84;1046.5023
+c20;Diatônica 20 · Dó;Virtual;A19;E6;Mi6;88;1318.5102
+c20;Diatônica 20 · Dó;Virtual;A20;G6;Sol6;91;1567.9817
+c24;Diatônica 24 · Dó;Virtual;A1;E7;Mi7;100;2637.0205
+c24;Diatônica 24 · Dó;Virtual;A2;C7;Dó7;96;2093.0045
+c24;Diatônica 24 · Dó;Virtual;A3;A6;Lá6;93;1760.0
+c24;Diatônica 24 · Dó;Virtual;A4;F6;Fá6;89;1396.9129
+c24;Diatônica 24 · Dó;Virtual;A5;D6;Ré6;86;1174.6591
+c24;Diatônica 24 · Dó;Virtual;A6;B5;Si5;83;987.7666
+c24;Diatônica 24 · Dó;Virtual;A7;G5;Sol5;79;783.9909
+c24;Diatônica 24 · Dó;Virtual;A8;E5;Mi5;76;659.2551
+c24;Diatônica 24 · Dó;Virtual;A9;C5;Dó5;72;523.2511
+c24;Diatônica 24 · Dó;Virtual;A10;A4;Lá4;69;440.0
+c24;Diatônica 24 · Dó;Virtual;A11;F4;Fá4;65;349.2282
+c24;Diatônica 24 · Dó;Virtual;A12;D4;Ré4;62;293.6648
+c24;Diatônica 24 · Dó;Virtual;A13;C4;Dó4;60;261.6256
+c24;Diatônica 24 · Dó;Virtual;A14;E4;Mi4;64;329.6276
+c24;Diatônica 24 · Dó;Virtual;A15;G4;Sol4;67;391.9954
+c24;Diatônica 24 · Dó;Virtual;A16;B4;Si4;71;493.8833
+c24;Diatônica 24 · Dó;Virtual;A17;D5;Ré5;74;587.3295
+c24;Diatônica 24 · Dó;Virtual;A18;F5;Fá5;77;698.4565
+c24;Diatônica 24 · Dó;Virtual;A19;A5;Lá5;81;880.0
+c24;Diatônica 24 · Dó;Virtual;A20;C6;Dó6;84;1046.5023
+c24;Diatônica 24 · Dó;Virtual;A21;E6;Mi6;88;1318.5102
+c24;Diatônica 24 · Dó;Virtual;A22;G6;Sol6;91;1567.9817
+c24;Diatônica 24 · Dó;Virtual;A23;B6;Si6;95;1975.5332
+c24;Diatônica 24 · Dó;Virtual;A24;D7;Ré7;98;2349.3181
+b17;Diatônica 17 · Si;Virtual;A1;C#6;Dó♯6;85;1108.7305
+b17;Diatônica 17 · Si;Virtual;A2;A#5;Si♭5;82;932.3275
+b17;Diatônica 17 · Si;Virtual;A3;F#5;Fá♯5;78;739.9888
+b17;Diatônica 17 · Si;Virtual;A4;D#5;Mi♭5;75;622.254
+b17;Diatônica 17 · Si;Virtual;A5;B4;Si4;71;493.8833
+b17;Diatônica 17 · Si;Virtual;A6;G#4;Lá♭4;68;415.3047
+b17;Diatônica 17 · Si;Virtual;A7;E4;Mi4;64;329.6276
+b17;Diatônica 17 · Si;Virtual;A8;C#4;Dó♯4;61;277.1826
+b17;Diatônica 17 · Si;Virtual;A9;B3;Si3;59;246.9417
+b17;Diatônica 17 · Si;Virtual;A10;D#4;Mi♭4;63;311.127
+b17;Diatônica 17 · Si;Virtual;A11;F#4;Fá♯4;66;369.9944
+b17;Diatônica 17 · Si;Virtual;A12;A#4;Si♭4;70;466.1638
+b17;Diatônica 17 · Si;Virtual;A13;C#5;Dó♯5;73;554.3653
+b17;Diatônica 17 · Si;Virtual;A14;E5;Mi5;76;659.2551
+b17;Diatônica 17 · Si;Virtual;A15;G#5;Lá♭5;80;830.6094
+b17;Diatônica 17 · Si;Virtual;A16;B5;Si5;83;987.7666
+b17;Diatônica 17 · Si;Virtual;A17;D#6;Mi♭6;87;1244.5079
+bb17;Diatônica 17 · Si♭;Virtual;A1;C6;Dó6;84;1046.5023
+bb17;Diatônica 17 · Si♭;Virtual;A2;A5;Lá5;81;880.0
+bb17;Diatônica 17 · Si♭;Virtual;A3;F5;Fá5;77;698.4565
+bb17;Diatônica 17 · Si♭;Virtual;A4;D5;Ré5;74;587.3295
+bb17;Diatônica 17 · Si♭;Virtual;A5;A#4;Si♭4;70;466.1638
+bb17;Diatônica 17 · Si♭;Virtual;A6;G4;Sol4;67;391.9954
+bb17;Diatônica 17 · Si♭;Virtual;A7;D#4;Mi♭4;63;311.127
+bb17;Diatônica 17 · Si♭;Virtual;A8;C4;Dó4;60;261.6256
+bb17;Diatônica 17 · Si♭;Virtual;A9;A#3;Si♭3;58;233.0819
+bb17;Diatônica 17 · Si♭;Virtual;A10;D4;Ré4;62;293.6648
+bb17;Diatônica 17 · Si♭;Virtual;A11;F4;Fá4;65;349.2282
+bb17;Diatônica 17 · Si♭;Virtual;A12;A4;Lá4;69;440.0
+bb17;Diatônica 17 · Si♭;Virtual;A13;C5;Dó5;72;523.2511
+bb17;Diatônica 17 · Si♭;Virtual;A14;D#5;Mi♭5;75;622.254
+bb17;Diatônica 17 · Si♭;Virtual;A15;G5;Sol5;79;783.9909
+bb17;Diatônica 17 · Si♭;Virtual;A16;A#5;Si♭5;82;932.3275
+bb17;Diatônica 17 · Si♭;Virtual;A17;D6;Ré6;86;1174.6591
+d17;Diatônica 17 · Ré;Virtual;A1;E6;Mi6;88;1318.5102
+d17;Diatônica 17 · Ré;Virtual;A2;C#6;Dó♯6;85;1108.7305
+d17;Diatônica 17 · Ré;Virtual;A3;A5;Lá5;81;880.0
+d17;Diatônica 17 · Ré;Virtual;A4;F#5;Fá♯5;78;739.9888
+d17;Diatônica 17 · Ré;Virtual;A5;D5;Ré5;74;587.3295
+d17;Diatônica 17 · Ré;Virtual;A6;B4;Si4;71;493.8833
+d17;Diatônica 17 · Ré;Virtual;A7;G4;Sol4;67;391.9954
+d17;Diatônica 17 · Ré;Virtual;A8;E4;Mi4;64;329.6276
+d17;Diatônica 17 · Ré;Virtual;A9;D4;Ré4;62;293.6648
+d17;Diatônica 17 · Ré;Virtual;A10;F#4;Fá♯4;66;369.9944
+d17;Diatônica 17 · Ré;Virtual;A11;A4;Lá4;69;440.0
+d17;Diatônica 17 · Ré;Virtual;A12;C#5;Dó♯5;73;554.3653
+d17;Diatônica 17 · Ré;Virtual;A13;E5;Mi5;76;659.2551
+d17;Diatônica 17 · Ré;Virtual;A14;G5;Sol5;79;783.9909
+d17;Diatônica 17 · Ré;Virtual;A15;B5;Si5;83;987.7666
+d17;Diatônica 17 · Ré;Virtual;A16;D6;Ré6;86;1174.6591
+d17;Diatônica 17 · Ré;Virtual;A17;F#6;Fá♯6;90;1479.9777
+a17;Diatônica 17 · Lá;Virtual;A1;B5;Si5;83;987.7666
+a17;Diatônica 17 · Lá;Virtual;A2;G#5;Lá♭5;80;830.6094
+a17;Diatônica 17 · Lá;Virtual;A3;E5;Mi5;76;659.2551
+a17;Diatônica 17 · Lá;Virtual;A4;C#5;Dó♯5;73;554.3653
+a17;Diatônica 17 · Lá;Virtual;A5;A4;Lá4;69;440.0
+a17;Diatônica 17 · Lá;Virtual;A6;F#4;Fá♯4;66;369.9944
+a17;Diatônica 17 · Lá;Virtual;A7;D4;Ré4;62;293.6648
+a17;Diatônica 17 · Lá;Virtual;A8;B3;Si3;59;246.9417
+a17;Diatônica 17 · Lá;Virtual;A9;A3;Lá3;57;220.0
+a17;Diatônica 17 · Lá;Virtual;A10;C#4;Dó♯4;61;277.1826
+a17;Diatônica 17 · Lá;Virtual;A11;E4;Mi4;64;329.6276
+a17;Diatônica 17 · Lá;Virtual;A12;G#4;Lá♭4;68;415.3047
+a17;Diatônica 17 · Lá;Virtual;A13;B4;Si4;71;493.8833
+a17;Diatônica 17 · Lá;Virtual;A14;D5;Ré5;74;587.3295
+a17;Diatônica 17 · Lá;Virtual;A15;F#5;Fá♯5;78;739.9888
+a17;Diatônica 17 · Lá;Virtual;A16;A5;Lá5;81;880.0
+a17;Diatônica 17 · Lá;Virtual;A17;C#6;Dó♯6;85;1108.7305
+g17;Diatônica 17 · Sol;Virtual;A1;A5;Lá5;81;880.0
+g17;Diatônica 17 · Sol;Virtual;A2;F#5;Fá♯5;78;739.9888
+g17;Diatônica 17 · Sol;Virtual;A3;D5;Ré5;74;587.3295
+g17;Diatônica 17 · Sol;Virtual;A4;B4;Si4;71;493.8833
+g17;Diatônica 17 · Sol;Virtual;A5;G4;Sol4;67;391.9954
+g17;Diatônica 17 · Sol;Virtual;A6;E4;Mi4;64;329.6276
+g17;Diatônica 17 · Sol;Virtual;A7;C4;Dó4;60;261.6256
+g17;Diatônica 17 · Sol;Virtual;A8;A3;Lá3;57;220.0
+g17;Diatônica 17 · Sol;Virtual;A9;G3;Sol3;55;195.9977
+g17;Diatônica 17 · Sol;Virtual;A10;B3;Si3;59;246.9417
+g17;Diatônica 17 · Sol;Virtual;A11;D4;Ré4;62;293.6648
+g17;Diatônica 17 · Sol;Virtual;A12;F#4;Fá♯4;66;369.9944
+g17;Diatônica 17 · Sol;Virtual;A13;A4;Lá4;69;440.0
+g17;Diatônica 17 · Sol;Virtual;A14;C5;Dó5;72;523.2511
+g17;Diatônica 17 · Sol;Virtual;A15;E5;Mi5;76;659.2551
+g17;Diatônica 17 · Sol;Virtual;A16;G5;Sol5;79;783.9909
+g17;Diatônica 17 · Sol;Virtual;A17;B5;Si5;83;987.7666
+low17;Diatônica 17 · Dó grave;Virtual;A1;D5;Ré5;74;587.3295
+low17;Diatônica 17 · Dó grave;Virtual;A2;B4;Si4;71;493.8833
+low17;Diatônica 17 · Dó grave;Virtual;A3;G4;Sol4;67;391.9954
+low17;Diatônica 17 · Dó grave;Virtual;A4;E4;Mi4;64;329.6276
+low17;Diatônica 17 · Dó grave;Virtual;A5;C4;Dó4;60;261.6256
+low17;Diatônica 17 · Dó grave;Virtual;A6;A3;Lá3;57;220.0
+low17;Diatônica 17 · Dó grave;Virtual;A7;F3;Fá3;53;174.6141
+low17;Diatônica 17 · Dó grave;Virtual;A8;D3;Ré3;50;146.8324
+low17;Diatônica 17 · Dó grave;Virtual;A9;C3;Dó3;48;130.8128
+low17;Diatônica 17 · Dó grave;Virtual;A10;E3;Mi3;52;164.8138
+low17;Diatônica 17 · Dó grave;Virtual;A11;G3;Sol3;55;195.9977
+low17;Diatônica 17 · Dó grave;Virtual;A12;B3;Si3;59;246.9417
+low17;Diatônica 17 · Dó grave;Virtual;A13;D4;Ré4;62;293.6648
+low17;Diatônica 17 · Dó grave;Virtual;A14;F4;Fá4;65;349.2282
+low17;Diatônica 17 · Dó grave;Virtual;A15;A4;Lá4;69;440.0
+low17;Diatônica 17 · Dó grave;Virtual;A16;C5;Dó5;72;523.2511
+low17;Diatônica 17 · Dó grave;Virtual;A17;E5;Mi5;76;659.2551
+f21;Diatônica 21 · Fá;Virtual;A1;D6;Ré6;86;1174.6591
+f21;Diatônica 21 · Fá;Virtual;A2;A#5;Si♭5;82;932.3275
+f21;Diatônica 21 · Fá;Virtual;A3;G5;Sol5;79;783.9909
+f21;Diatônica 21 · Fá;Virtual;A4;E5;Mi5;76;659.2551
+f21;Diatônica 21 · Fá;Virtual;A5;C5;Dó5;72;523.2511
+f21;Diatônica 21 · Fá;Virtual;A6;A4;Lá4;69;440.0
+f21;Diatônica 21 · Fá;Virtual;A7;F4;Fá4;65;349.2282
+f21;Diatônica 21 · Fá;Virtual;A8;D4;Ré4;62;293.6648
+f21;Diatônica 21 · Fá;Virtual;A9;A#3;Si♭3;58;233.0819
+f21;Diatônica 21 · Fá;Virtual;A10;G3;Sol3;55;195.9977
+f21;Diatônica 21 · Fá;Virtual;A11;F3;Fá3;53;174.6141
+f21;Diatônica 21 · Fá;Virtual;A12;A3;Lá3;57;220.0
+f21;Diatônica 21 · Fá;Virtual;A13;C4;Dó4;60;261.6256
+f21;Diatônica 21 · Fá;Virtual;A14;E4;Mi4;64;329.6276
+f21;Diatônica 21 · Fá;Virtual;A15;G4;Sol4;67;391.9954
+f21;Diatônica 21 · Fá;Virtual;A16;A#4;Si♭4;70;466.1638
+f21;Diatônica 21 · Fá;Virtual;A17;D5;Ré5;74;587.3295
+f21;Diatônica 21 · Fá;Virtual;A18;F5;Fá5;77;698.4565
+f21;Diatônica 21 · Fá;Virtual;A19;A5;Lá5;81;880.0
+f21;Diatônica 21 · Fá;Virtual;A20;C6;Dó6;84;1046.5023
+f21;Diatônica 21 · Fá;Virtual;A21;E6;Mi6;88;1318.5102
+p7;Penta 7 · Dó;Virtual;A1;C5;Dó5;72;523.2511
+p7;Penta 7 · Dó;Virtual;A2;G4;Sol4;67;391.9954
+p7;Penta 7 · Dó;Virtual;A3;D4;Ré4;62;293.6648
+p7;Penta 7 · Dó;Virtual;A4;C4;Dó4;60;261.6256
+p7;Penta 7 · Dó;Virtual;A5;E4;Mi4;64;329.6276
+p7;Penta 7 · Dó;Virtual;A6;A4;Lá4;69;440.0
+p7;Penta 7 · Dó;Virtual;A7;D5;Ré5;74;587.3295
+p9;Penta 9 · Lá m;Virtual;A1;D5;Ré5;74;587.3295
+p9;Penta 9 · Lá m;Virtual;A2;A4;Lá4;69;440.0
+p9;Penta 9 · Lá m;Virtual;A3;E4;Mi4;64;329.6276
+p9;Penta 9 · Lá m;Virtual;A4;C4;Dó4;60;261.6256
+p9;Penta 9 · Lá m;Virtual;A5;A3;Lá3;57;220.0
+p9;Penta 9 · Lá m;Virtual;A6;D4;Ré4;62;293.6648
+p9;Penta 9 · Lá m;Virtual;A7;G4;Sol4;67;391.9954
+p9;Penta 9 · Lá m;Virtual;A8;C5;Dó5;72;523.2511
+p9;Penta 9 · Lá m;Virtual;A9;E5;Mi5;76;659.2551
+p11;Penta 11 · Sol;Virtual;A1;E5;Mi5;76;659.2551
+p11;Penta 11 · Sol;Virtual;A2;B4;Si4;71;493.8833
+p11;Penta 11 · Sol;Virtual;A3;G4;Sol4;67;391.9954
+p11;Penta 11 · Sol;Virtual;A4;D4;Ré4;62;293.6648
+p11;Penta 11 · Sol;Virtual;A5;A3;Lá3;57;220.0
+p11;Penta 11 · Sol;Virtual;A6;G3;Sol3;55;195.9977
+p11;Penta 11 · Sol;Virtual;A7;B3;Si3;59;246.9417
+p11;Penta 11 · Sol;Virtual;A8;E4;Mi4;64;329.6276
+p11;Penta 11 · Sol;Virtual;A9;A4;Lá4;69;440.0
+p11;Penta 11 · Sol;Virtual;A10;D5;Ré5;74;587.3295
+p11;Penta 11 · Sol;Virtual;A11;G5;Sol5;79;783.9909
+p12;Penta 12 · Lá m;Virtual;A1;C6;Dó6;84;1046.5023
+p12;Penta 12 · Lá m;Virtual;A2;G5;Sol5;79;783.9909
+p12;Penta 12 · Lá m;Virtual;A3;D5;Ré5;74;587.3295
+p12;Penta 12 · Lá m;Virtual;A4;A4;Lá4;69;440.0
+p12;Penta 12 · Lá m;Virtual;A5;E4;Mi4;64;329.6276
+p12;Penta 12 · Lá m;Virtual;A6;C4;Dó4;60;261.6256
+p12;Penta 12 · Lá m;Virtual;A7;A3;Lá3;57;220.0
+p12;Penta 12 · Lá m;Virtual;A8;D4;Ré4;62;293.6648
+p12;Penta 12 · Lá m;Virtual;A9;G4;Sol4;67;391.9954
+p12;Penta 12 · Lá m;Virtual;A10;C5;Dó5;72;523.2511
+p12;Penta 12 · Lá m;Virtual;A11;E5;Mi5;76;659.2551
+p12;Penta 12 · Lá m;Virtual;A12;A5;Lá5;81;880.0
+p15;Modal 15 · Hirajōshi;Virtual;A1;A6;Lá6;93;1760.0
+p15;Modal 15 · Hirajōshi;Virtual;A2;E6;Mi6;88;1318.5102
+p15;Modal 15 · Hirajōshi;Virtual;A3;A#5;Si♭5;82;932.3275
+p15;Modal 15 · Hirajōshi;Virtual;A4;F5;Fá5;77;698.4565
+p15;Modal 15 · Hirajōshi;Virtual;A5;D5;Ré5;74;587.3295
+p15;Modal 15 · Hirajōshi;Virtual;A6;A4;Lá4;69;440.0
+p15;Modal 15 · Hirajōshi;Virtual;A7;E4;Mi4;64;329.6276
+p15;Modal 15 · Hirajōshi;Virtual;A8;D4;Ré4;62;293.6648
+p15;Modal 15 · Hirajōshi;Virtual;A9;F4;Fá4;65;349.2282
+p15;Modal 15 · Hirajōshi;Virtual;A10;A#4;Si♭4;70;466.1638
+p15;Modal 15 · Hirajōshi;Virtual;A11;E5;Mi5;76;659.2551
+p15;Modal 15 · Hirajōshi;Virtual;A12;A5;Lá5;81;880.0
+p15;Modal 15 · Hirajōshi;Virtual;A13;D6;Ré6;86;1174.6591
+p15;Modal 15 · Hirajōshi;Virtual;A14;F6;Fá6;89;1396.9129
+p15;Modal 15 · Hirajōshi;Virtual;A15;A#6;Si♭6;94;1864.655
+p17;Diatônica 17 · Lá menor;Virtual;A1;B5;Si5;83;987.7666
+p17;Diatônica 17 · Lá menor;Virtual;A2;G5;Sol5;79;783.9909
+p17;Diatônica 17 · Lá menor;Virtual;A3;E5;Mi5;76;659.2551
+p17;Diatônica 17 · Lá menor;Virtual;A4;C5;Dó5;72;523.2511
+p17;Diatônica 17 · Lá menor;Virtual;A5;A4;Lá4;69;440.0
+p17;Diatônica 17 · Lá menor;Virtual;A6;F4;Fá4;65;349.2282
+p17;Diatônica 17 · Lá menor;Virtual;A7;D4;Ré4;62;293.6648
+p17;Diatônica 17 · Lá menor;Virtual;A8;B3;Si3;59;246.9417
+p17;Diatônica 17 · Lá menor;Virtual;A9;A3;Lá3;57;220.0
+p17;Diatônica 17 · Lá menor;Virtual;A10;C4;Dó4;60;261.6256
+p17;Diatônica 17 · Lá menor;Virtual;A11;E4;Mi4;64;329.6276
+p17;Diatônica 17 · Lá menor;Virtual;A12;G4;Sol4;67;391.9954
+p17;Diatônica 17 · Lá menor;Virtual;A13;B4;Si4;71;493.8833
+p17;Diatônica 17 · Lá menor;Virtual;A14;D5;Ré5;74;587.3295
+p17;Diatônica 17 · Lá menor;Virtual;A15;F5;Fá5;77;698.4565
+p17;Diatônica 17 · Lá menor;Virtual;A16;A5;Lá5;81;880.0
+p17;Diatônica 17 · Lá menor;Virtual;A17;C6;Dó6;84;1046.5023
+p17-h;Harmônica 17 · Ré m harmônica;Virtual;A1;E6;Mi6;88;1318.5102
+p17-h;Harmônica 17 · Ré m harmônica;Virtual;A2;C#6;Dó♯6;85;1108.7305
+p17-h;Harmônica 17 · Ré m harmônica;Virtual;A3;A5;Lá5;81;880.0
+p17-h;Harmônica 17 · Ré m harmônica;Virtual;A4;F5;Fá5;77;698.4565
+p17-h;Harmônica 17 · Ré m harmônica;Virtual;A5;D5;Ré5;74;587.3295
+p17-h;Harmônica 17 · Ré m harmônica;Virtual;A6;A#4;Si♭4;70;466.1638
+p17-h;Harmônica 17 · Ré m harmônica;Virtual;A7;G4;Sol4;67;391.9954
+p17-h;Harmônica 17 · Ré m harmônica;Virtual;A8;E4;Mi4;64;329.6276
+p17-h;Harmônica 17 · Ré m harmônica;Virtual;A9;D4;Ré4;62;293.6648
+p17-h;Harmônica 17 · Ré m harmônica;Virtual;A10;F4;Fá4;65;349.2282
+p17-h;Harmônica 17 · Ré m harmônica;Virtual;A11;A4;Lá4;69;440.0
+p17-h;Harmônica 17 · Ré m harmônica;Virtual;A12;C#5;Dó♯5;73;554.3653
+p17-h;Harmônica 17 · Ré m harmônica;Virtual;A13;E5;Mi5;76;659.2551
+p17-h;Harmônica 17 · Ré m harmônica;Virtual;A14;G5;Sol5;79;783.9909
+p17-h;Harmônica 17 · Ré m harmônica;Virtual;A15;A#5;Si♭5;82;932.3275
+p17-h;Harmônica 17 · Ré m harmônica;Virtual;A16;D6;Ré6;86;1174.6591
+p17-h;Harmônica 17 · Ré m harmônica;Virtual;A17;F6;Fá6;89;1396.9129
+x17;Cromática 17 · C4 a E5;Virtual;A1;E5;Mi5;76;659.2551
+x17;Cromática 17 · C4 a E5;Virtual;A2;C5;Dó5;72;523.2511
+x17;Cromática 17 · C4 a E5;Virtual;A3;A4;Lá4;69;440.0
+x17;Cromática 17 · C4 a E5;Virtual;A4;F4;Fá4;65;349.2282
+x17;Cromática 17 · C4 a E5;Virtual;A5;D4;Ré4;62;293.6648
+x17;Cromática 17 · C4 a E5;Virtual;A6;C4;Dó4;60;261.6256
+x17;Cromática 17 · C4 a E5;Virtual;A7;E4;Mi4;64;329.6276
+x17;Cromática 17 · C4 a E5;Virtual;A8;G4;Sol4;67;391.9954
+x17;Cromática 17 · C4 a E5;Virtual;A9;B4;Si4;71;493.8833
+x17;Cromática 17 · C4 a E5;Virtual;A10;D5;Ré5;74;587.3295
+x17;Cromática 17 · C4 a E5;Virtual;B1;C#5;Dó♯5;73;554.3653
+x17;Cromática 17 · C4 a E5;Virtual;B2;G#4;Lá♭4;68;415.3047
+x17;Cromática 17 · C4 a E5;Virtual;B3;D#4;Mi♭4;63;311.127
+x17;Cromática 17 · C4 a E5;Virtual;B4;C#4;Dó♯4;61;277.1826
+x17;Cromática 17 · C4 a E5;Virtual;B5;F#4;Fá♯4;66;369.9944
+x17;Cromática 17 · C4 a E5;Virtual;B6;A#4;Si♭4;70;466.1638
+x17;Cromática 17 · C4 a E5;Virtual;B7;D#5;Mi♭5;75;622.254
+x24;Cromática 24 · C4 a B5;Virtual;A1;B5;Si5;83;987.7666
+x24;Cromática 24 · C4 a B5;Virtual;A2;G5;Sol5;79;783.9909
+x24;Cromática 24 · C4 a B5;Virtual;A3;E5;Mi5;76;659.2551
+x24;Cromática 24 · C4 a B5;Virtual;A4;C5;Dó5;72;523.2511
+x24;Cromática 24 · C4 a B5;Virtual;A5;A4;Lá4;69;440.0
+x24;Cromática 24 · C4 a B5;Virtual;A6;F4;Fá4;65;349.2282
+x24;Cromática 24 · C4 a B5;Virtual;A7;D4;Ré4;62;293.6648
+x24;Cromática 24 · C4 a B5;Virtual;A8;C4;Dó4;60;261.6256
+x24;Cromática 24 · C4 a B5;Virtual;A9;E4;Mi4;64;329.6276
+x24;Cromática 24 · C4 a B5;Virtual;A10;G4;Sol4;67;391.9954
+x24;Cromática 24 · C4 a B5;Virtual;A11;B4;Si4;71;493.8833
+x24;Cromática 24 · C4 a B5;Virtual;A12;D5;Ré5;74;587.3295
+x24;Cromática 24 · C4 a B5;Virtual;A13;F5;Fá5;77;698.4565
+x24;Cromática 24 · C4 a B5;Virtual;A14;A5;Lá5;81;880.0
+x24;Cromática 24 · C4 a B5;Virtual;B1;A#5;Si♭5;82;932.3275
+x24;Cromática 24 · C4 a B5;Virtual;B2;F#5;Fá♯5;78;739.9888
+x24;Cromática 24 · C4 a B5;Virtual;B3;C#5;Dó♯5;73;554.3653
+x24;Cromática 24 · C4 a B5;Virtual;B4;G#4;Lá♭4;68;415.3047
+x24;Cromática 24 · C4 a B5;Virtual;B5;D#4;Mi♭4;63;311.127
+x24;Cromática 24 · C4 a B5;Virtual;B6;C#4;Dó♯4;61;277.1826
+x24;Cromática 24 · C4 a B5;Virtual;B7;F#4;Fá♯4;66;369.9944
+x24;Cromática 24 · C4 a B5;Virtual;B8;A#4;Si♭4;70;466.1638
+x24;Cromática 24 · C4 a B5;Virtual;B9;D#5;Mi♭5;75;622.254
+x24;Cromática 24 · C4 a B5;Virtual;B10;G#5;Lá♭5;80;830.6094
+x30;Cromática 30 · G3 a C6;Virtual;A1;C6;Dó6;84;1046.5023
+x30;Cromática 30 · G3 a C6;Virtual;A2;A5;Lá5;81;880.0
+x30;Cromática 30 · G3 a C6;Virtual;A3;F5;Fá5;77;698.4565
+x30;Cromática 30 · G3 a C6;Virtual;A4;D5;Ré5;74;587.3295
+x30;Cromática 30 · G3 a C6;Virtual;A5;B4;Si4;71;493.8833
+x30;Cromática 30 · G3 a C6;Virtual;A6;G4;Sol4;67;391.9954
+x30;Cromática 30 · G3 a C6;Virtual;A7;E4;Mi4;64;329.6276
+x30;Cromática 30 · G3 a C6;Virtual;A8;C4;Dó4;60;261.6256
+x30;Cromática 30 · G3 a C6;Virtual;A9;A3;Lá3;57;220.0
+x30;Cromática 30 · G3 a C6;Virtual;A10;G3;Sol3;55;195.9977
+x30;Cromática 30 · G3 a C6;Virtual;A11;B3;Si3;59;246.9417
+x30;Cromática 30 · G3 a C6;Virtual;A12;D4;Ré4;62;293.6648
+x30;Cromática 30 · G3 a C6;Virtual;A13;F4;Fá4;65;349.2282
+x30;Cromática 30 · G3 a C6;Virtual;A14;A4;Lá4;69;440.0
+x30;Cromática 30 · G3 a C6;Virtual;A15;C5;Dó5;72;523.2511
+x30;Cromática 30 · G3 a C6;Virtual;A16;E5;Mi5;76;659.2551
+x30;Cromática 30 · G3 a C6;Virtual;A17;G5;Sol5;79;783.9909
+x30;Cromática 30 · G3 a C6;Virtual;A18;B5;Si5;83;987.7666
+x30;Cromática 30 · G3 a C6;Virtual;B1;A#5;Si♭5;82;932.3275
+x30;Cromática 30 · G3 a C6;Virtual;B2;F#5;Fá♯5;78;739.9888
+x30;Cromática 30 · G3 a C6;Virtual;B3;C#5;Dó♯5;73;554.3653
+x30;Cromática 30 · G3 a C6;Virtual;B4;G#4;Lá♭4;68;415.3047
+x30;Cromática 30 · G3 a C6;Virtual;B5;D#4;Mi♭4;63;311.127
+x30;Cromática 30 · G3 a C6;Virtual;B6;A#3;Si♭3;58;233.0819
+x30;Cromática 30 · G3 a C6;Virtual;B7;G#3;Lá♭3;56;207.6523
+x30;Cromática 30 · G3 a C6;Virtual;B8;C#4;Dó♯4;61;277.1826
+x30;Cromática 30 · G3 a C6;Virtual;B9;F#4;Fá♯4;66;369.9944
+x30;Cromática 30 · G3 a C6;Virtual;B10;A#4;Si♭4;70;466.1638
+x30;Cromática 30 · G3 a C6;Virtual;B11;D#5;Mi♭5;75;622.254
+x30;Cromática 30 · G3 a C6;Virtual;B12;G#5;Lá♭5;80;830.6094
+x32;Cromática 32 · F3 a C6;Virtual;A1;B5;Si5;83;987.7666
+x32;Cromática 32 · F3 a C6;Virtual;A2;G5;Sol5;79;783.9909
+x32;Cromática 32 · F3 a C6;Virtual;A3;E5;Mi5;76;659.2551
+x32;Cromática 32 · F3 a C6;Virtual;A4;C5;Dó5;72;523.2511
+x32;Cromática 32 · F3 a C6;Virtual;A5;A4;Lá4;69;440.0
+x32;Cromática 32 · F3 a C6;Virtual;A6;F4;Fá4;65;349.2282
+x32;Cromática 32 · F3 a C6;Virtual;A7;D4;Ré4;62;293.6648
+x32;Cromática 32 · F3 a C6;Virtual;A8;B3;Si3;59;246.9417
+x32;Cromática 32 · F3 a C6;Virtual;A9;G3;Sol3;55;195.9977
+x32;Cromática 32 · F3 a C6;Virtual;A10;F3;Fá3;53;174.6141
+x32;Cromática 32 · F3 a C6;Virtual;A11;A3;Lá3;57;220.0
+x32;Cromática 32 · F3 a C6;Virtual;A12;C4;Dó4;60;261.6256
+x32;Cromática 32 · F3 a C6;Virtual;A13;E4;Mi4;64;329.6276
+x32;Cromática 32 · F3 a C6;Virtual;A14;G4;Sol4;67;391.9954
+x32;Cromática 32 · F3 a C6;Virtual;A15;B4;Si4;71;493.8833
+x32;Cromática 32 · F3 a C6;Virtual;A16;D5;Ré5;74;587.3295
+x32;Cromática 32 · F3 a C6;Virtual;A17;F5;Fá5;77;698.4565
+x32;Cromática 32 · F3 a C6;Virtual;A18;A5;Lá5;81;880.0
+x32;Cromática 32 · F3 a C6;Virtual;A19;C6;Dó6;84;1046.5023
+x32;Cromática 32 · F3 a C6;Virtual;B1;G#5;Lá♭5;80;830.6094
+x32;Cromática 32 · F3 a C6;Virtual;B2;D#5;Mi♭5;75;622.254
+x32;Cromática 32 · F3 a C6;Virtual;B3;A#4;Si♭4;70;466.1638
+x32;Cromática 32 · F3 a C6;Virtual;B4;F#4;Fá♯4;66;369.9944
+x32;Cromática 32 · F3 a C6;Virtual;B5;C#4;Dó♯4;61;277.1826
+x32;Cromática 32 · F3 a C6;Virtual;B6;G#3;Lá♭3;56;207.6523
+x32;Cromática 32 · F3 a C6;Virtual;B7;F#3;Fá♯3;54;184.9972
+x32;Cromática 32 · F3 a C6;Virtual;B8;A#3;Si♭3;58;233.0819
+x32;Cromática 32 · F3 a C6;Virtual;B9;D#4;Mi♭4;63;311.127
+x32;Cromática 32 · F3 a C6;Virtual;B10;G#4;Lá♭4;68;415.3047
+x32;Cromática 32 · F3 a C6;Virtual;B11;C#5;Dó♯5;73;554.3653
+x32;Cromática 32 · F3 a C6;Virtual;B12;F#5;Fá♯5;78;739.9888
+x32;Cromática 32 · F3 a C6;Virtual;B13;A#5;Si♭5;82;932.3275
+x34;Cromática 34 · F3 a D6;Virtual;A1;D6;Ré6;86;1174.6591
+x34;Cromática 34 · F3 a D6;Virtual;A2;B5;Si5;83;987.7666
+x34;Cromática 34 · F3 a D6;Virtual;A3;G5;Sol5;79;783.9909
+x34;Cromática 34 · F3 a D6;Virtual;A4;E5;Mi5;76;659.2551
+x34;Cromática 34 · F3 a D6;Virtual;A5;C5;Dó5;72;523.2511
+x34;Cromática 34 · F3 a D6;Virtual;A6;A4;Lá4;69;440.0
+x34;Cromática 34 · F3 a D6;Virtual;A7;F4;Fá4;65;349.2282
+x34;Cromática 34 · F3 a D6;Virtual;A8;D4;Ré4;62;293.6648
+x34;Cromática 34 · F3 a D6;Virtual;A9;B3;Si3;59;246.9417
+x34;Cromática 34 · F3 a D6;Virtual;A10;G3;Sol3;55;195.9977
+x34;Cromática 34 · F3 a D6;Virtual;A11;F3;Fá3;53;174.6141
+x34;Cromática 34 · F3 a D6;Virtual;A12;A3;Lá3;57;220.0
+x34;Cromática 34 · F3 a D6;Virtual;A13;C4;Dó4;60;261.6256
+x34;Cromática 34 · F3 a D6;Virtual;A14;E4;Mi4;64;329.6276
+x34;Cromática 34 · F3 a D6;Virtual;A15;G4;Sol4;67;391.9954
+x34;Cromática 34 · F3 a D6;Virtual;A16;B4;Si4;71;493.8833
+x34;Cromática 34 · F3 a D6;Virtual;A17;D5;Ré5;74;587.3295
+x34;Cromática 34 · F3 a D6;Virtual;A18;F5;Fá5;77;698.4565
+x34;Cromática 34 · F3 a D6;Virtual;A19;A5;Lá5;81;880.0
+x34;Cromática 34 · F3 a D6;Virtual;A20;C6;Dó6;84;1046.5023
+x34;Cromática 34 · F3 a D6;Virtual;B1;C#6;Dó♯6;85;1108.7305
+x34;Cromática 34 · F3 a D6;Virtual;B2;G#5;Lá♭5;80;830.6094
+x34;Cromática 34 · F3 a D6;Virtual;B3;D#5;Mi♭5;75;622.254
+x34;Cromática 34 · F3 a D6;Virtual;B4;A#4;Si♭4;70;466.1638
+x34;Cromática 34 · F3 a D6;Virtual;B5;F#4;Fá♯4;66;369.9944
+x34;Cromática 34 · F3 a D6;Virtual;B6;C#4;Dó♯4;61;277.1826
+x34;Cromática 34 · F3 a D6;Virtual;B7;G#3;Lá♭3;56;207.6523
+x34;Cromática 34 · F3 a D6;Virtual;B8;F#3;Fá♯3;54;184.9972
+x34;Cromática 34 · F3 a D6;Virtual;B9;A#3;Si♭3;58;233.0819
+x34;Cromática 34 · F3 a D6;Virtual;B10;D#4;Mi♭4;63;311.127
+x34;Cromática 34 · F3 a D6;Virtual;B11;G#4;Lá♭4;68;415.3047
+x34;Cromática 34 · F3 a D6;Virtual;B12;C#5;Dó♯5;73;554.3653
+x34;Cromática 34 · F3 a D6;Virtual;B13;F#5;Fá♯5;78;739.9888
+x34;Cromática 34 · F3 a D6;Virtual;B14;A#5;Si♭5;82;932.3275
+x36;Cromática 36 · F3 a E6;Virtual;A1;D6;Ré6;86;1174.6591
+x36;Cromática 36 · F3 a E6;Virtual;A2;B5;Si5;83;987.7666
+x36;Cromática 36 · F3 a E6;Virtual;A3;G5;Sol5;79;783.9909
+x36;Cromática 36 · F3 a E6;Virtual;A4;E5;Mi5;76;659.2551
+x36;Cromática 36 · F3 a E6;Virtual;A5;C5;Dó5;72;523.2511
+x36;Cromática 36 · F3 a E6;Virtual;A6;A4;Lá4;69;440.0
+x36;Cromática 36 · F3 a E6;Virtual;A7;F4;Fá4;65;349.2282
+x36;Cromática 36 · F3 a E6;Virtual;A8;D4;Ré4;62;293.6648
+x36;Cromática 36 · F3 a E6;Virtual;A9;B3;Si3;59;246.9417
+x36;Cromática 36 · F3 a E6;Virtual;A10;G3;Sol3;55;195.9977
+x36;Cromática 36 · F3 a E6;Virtual;A11;F3;Fá3;53;174.6141
+x36;Cromática 36 · F3 a E6;Virtual;A12;A3;Lá3;57;220.0
+x36;Cromática 36 · F3 a E6;Virtual;A13;C4;Dó4;60;261.6256
+x36;Cromática 36 · F3 a E6;Virtual;A14;E4;Mi4;64;329.6276
+x36;Cromática 36 · F3 a E6;Virtual;A15;G4;Sol4;67;391.9954
+x36;Cromática 36 · F3 a E6;Virtual;A16;B4;Si4;71;493.8833
+x36;Cromática 36 · F3 a E6;Virtual;A17;D5;Ré5;74;587.3295
+x36;Cromática 36 · F3 a E6;Virtual;A18;F5;Fá5;77;698.4565
+x36;Cromática 36 · F3 a E6;Virtual;A19;A5;Lá5;81;880.0
+x36;Cromática 36 · F3 a E6;Virtual;A20;C6;Dó6;84;1046.5023
+x36;Cromática 36 · F3 a E6;Virtual;A21;E6;Mi6;88;1318.5102
+x36;Cromática 36 · F3 a E6;Virtual;B1;C#6;Dó♯6;85;1108.7305
+x36;Cromática 36 · F3 a E6;Virtual;B2;G#5;Lá♭5;80;830.6094
+x36;Cromática 36 · F3 a E6;Virtual;B3;D#5;Mi♭5;75;622.254
+x36;Cromática 36 · F3 a E6;Virtual;B4;A#4;Si♭4;70;466.1638
+x36;Cromática 36 · F3 a E6;Virtual;B5;F#4;Fá♯4;66;369.9944
+x36;Cromática 36 · F3 a E6;Virtual;B6;C#4;Dó♯4;61;277.1826
+x36;Cromática 36 · F3 a E6;Virtual;B7;G#3;Lá♭3;56;207.6523
+x36;Cromática 36 · F3 a E6;Virtual;B8;F#3;Fá♯3;54;184.9972
+x36;Cromática 36 · F3 a E6;Virtual;B9;A#3;Si♭3;58;233.0819
+x36;Cromática 36 · F3 a E6;Virtual;B10;D#4;Mi♭4;63;311.127
+x36;Cromática 36 · F3 a E6;Virtual;B11;G#4;Lá♭4;68;415.3047
+x36;Cromática 36 · F3 a E6;Virtual;B12;C#5;Dó♯5;73;554.3653
+x36;Cromática 36 · F3 a E6;Virtual;B13;F#5;Fá♯5;78;739.9888
+x36;Cromática 36 · F3 a E6;Virtual;B14;A#5;Si♭5;82;932.3275
+x36;Cromática 36 · F3 a E6;Virtual;B15;D#6;Mi♭6;87;1244.5079
+x37;Cromática 37 · C3 a C6;Virtual;A1;C6;Dó6;84;1046.5023
+x37;Cromática 37 · C3 a C6;Virtual;A2;A5;Lá5;81;880.0
+x37;Cromática 37 · C3 a C6;Virtual;A3;F5;Fá5;77;698.4565
+x37;Cromática 37 · C3 a C6;Virtual;A4;D5;Ré5;74;587.3295
+x37;Cromática 37 · C3 a C6;Virtual;A5;B4;Si4;71;493.8833
+x37;Cromática 37 · C3 a C6;Virtual;A6;G4;Sol4;67;391.9954
+x37;Cromática 37 · C3 a C6;Virtual;A7;E4;Mi4;64;329.6276
+x37;Cromática 37 · C3 a C6;Virtual;A8;C4;Dó4;60;261.6256
+x37;Cromática 37 · C3 a C6;Virtual;A9;A3;Lá3;57;220.0
+x37;Cromática 37 · C3 a C6;Virtual;A10;F3;Fá3;53;174.6141
+x37;Cromática 37 · C3 a C6;Virtual;A11;D3;Ré3;50;146.8324
+x37;Cromática 37 · C3 a C6;Virtual;A12;C3;Dó3;48;130.8128
+x37;Cromática 37 · C3 a C6;Virtual;A13;E3;Mi3;52;164.8138
+x37;Cromática 37 · C3 a C6;Virtual;A14;G3;Sol3;55;195.9977
+x37;Cromática 37 · C3 a C6;Virtual;A15;B3;Si3;59;246.9417
+x37;Cromática 37 · C3 a C6;Virtual;A16;D4;Ré4;62;293.6648
+x37;Cromática 37 · C3 a C6;Virtual;A17;F4;Fá4;65;349.2282
+x37;Cromática 37 · C3 a C6;Virtual;A18;A4;Lá4;69;440.0
+x37;Cromática 37 · C3 a C6;Virtual;A19;C5;Dó5;72;523.2511
+x37;Cromática 37 · C3 a C6;Virtual;A20;E5;Mi5;76;659.2551
+x37;Cromática 37 · C3 a C6;Virtual;A21;G5;Sol5;79;783.9909
+x37;Cromática 37 · C3 a C6;Virtual;A22;B5;Si5;83;987.7666
+x37;Cromática 37 · C3 a C6;Virtual;B1;G#5;Lá♭5;80;830.6094
+x37;Cromática 37 · C3 a C6;Virtual;B2;D#5;Mi♭5;75;622.254
+x37;Cromática 37 · C3 a C6;Virtual;B3;A#4;Si♭4;70;466.1638
+x37;Cromática 37 · C3 a C6;Virtual;B4;F#4;Fá♯4;66;369.9944
+x37;Cromática 37 · C3 a C6;Virtual;B5;C#4;Dó♯4;61;277.1826
+x37;Cromática 37 · C3 a C6;Virtual;B6;G#3;Lá♭3;56;207.6523
+x37;Cromática 37 · C3 a C6;Virtual;B7;D#3;Mi♭3;51;155.5635
+x37;Cromática 37 · C3 a C6;Virtual;B8;C#3;Dó♯3;49;138.5913
+x37;Cromática 37 · C3 a C6;Virtual;B9;F#3;Fá♯3;54;184.9972
+x37;Cromática 37 · C3 a C6;Virtual;B10;A#3;Si♭3;58;233.0819
+x37;Cromática 37 · C3 a C6;Virtual;B11;D#4;Mi♭4;63;311.127
+x37;Cromática 37 · C3 a C6;Virtual;B12;G#4;Lá♭4;68;415.3047
+x37;Cromática 37 · C3 a C6;Virtual;B13;C#5;Dó♯5;73;554.3653
+x37;Cromática 37 · C3 a C6;Virtual;B14;F#5;Fá♯5;78;739.9888
+x37;Cromática 37 · C3 a C6;Virtual;B15;A#5;Si♭5;82;932.3275
+x38;Cromática 38 · C3 a C#6;Virtual;A1;C6;Dó6;84;1046.5023
+x38;Cromática 38 · C3 a C#6;Virtual;A2;A5;Lá5;81;880.0
+x38;Cromática 38 · C3 a C#6;Virtual;A3;F5;Fá5;77;698.4565
+x38;Cromática 38 · C3 a C#6;Virtual;A4;D5;Ré5;74;587.3295
+x38;Cromática 38 · C3 a C#6;Virtual;A5;B4;Si4;71;493.8833
+x38;Cromática 38 · C3 a C#6;Virtual;A6;G4;Sol4;67;391.9954
+x38;Cromática 38 · C3 a C#6;Virtual;A7;E4;Mi4;64;329.6276
+x38;Cromática 38 · C3 a C#6;Virtual;A8;C4;Dó4;60;261.6256
+x38;Cromática 38 · C3 a C#6;Virtual;A9;A3;Lá3;57;220.0
+x38;Cromática 38 · C3 a C#6;Virtual;A10;F3;Fá3;53;174.6141
+x38;Cromática 38 · C3 a C#6;Virtual;A11;D3;Ré3;50;146.8324
+x38;Cromática 38 · C3 a C#6;Virtual;A12;C3;Dó3;48;130.8128
+x38;Cromática 38 · C3 a C#6;Virtual;A13;E3;Mi3;52;164.8138
+x38;Cromática 38 · C3 a C#6;Virtual;A14;G3;Sol3;55;195.9977
+x38;Cromática 38 · C3 a C#6;Virtual;A15;B3;Si3;59;246.9417
+x38;Cromática 38 · C3 a C#6;Virtual;A16;D4;Ré4;62;293.6648
+x38;Cromática 38 · C3 a C#6;Virtual;A17;F4;Fá4;65;349.2282
+x38;Cromática 38 · C3 a C#6;Virtual;A18;A4;Lá4;69;440.0
+x38;Cromática 38 · C3 a C#6;Virtual;A19;C5;Dó5;72;523.2511
+x38;Cromática 38 · C3 a C#6;Virtual;A20;E5;Mi5;76;659.2551
+x38;Cromática 38 · C3 a C#6;Virtual;A21;G5;Sol5;79;783.9909
+x38;Cromática 38 · C3 a C#6;Virtual;A22;B5;Si5;83;987.7666
+x38;Cromática 38 · C3 a C#6;Virtual;B1;C#6;Dó♯6;85;1108.7305
+x38;Cromática 38 · C3 a C#6;Virtual;B2;G#5;Lá♭5;80;830.6094
+x38;Cromática 38 · C3 a C#6;Virtual;B3;D#5;Mi♭5;75;622.254
+x38;Cromática 38 · C3 a C#6;Virtual;B4;A#4;Si♭4;70;466.1638
+x38;Cromática 38 · C3 a C#6;Virtual;B5;F#4;Fá♯4;66;369.9944
+x38;Cromática 38 · C3 a C#6;Virtual;B6;C#4;Dó♯4;61;277.1826
+x38;Cromática 38 · C3 a C#6;Virtual;B7;G#3;Lá♭3;56;207.6523
+x38;Cromática 38 · C3 a C#6;Virtual;B8;D#3;Mi♭3;51;155.5635
+x38;Cromática 38 · C3 a C#6;Virtual;B9;C#3;Dó♯3;49;138.5913
+x38;Cromática 38 · C3 a C#6;Virtual;B10;F#3;Fá♯3;54;184.9972
+x38;Cromática 38 · C3 a C#6;Virtual;B11;A#3;Si♭3;58;233.0819
+x38;Cromática 38 · C3 a C#6;Virtual;B12;D#4;Mi♭4;63;311.127
+x38;Cromática 38 · C3 a C#6;Virtual;B13;G#4;Lá♭4;68;415.3047
+x38;Cromática 38 · C3 a C#6;Virtual;B14;C#5;Dó♯5;73;554.3653
+x38;Cromática 38 · C3 a C#6;Virtual;B15;F#5;Fá♯5;78;739.9888
+x38;Cromática 38 · C3 a C#6;Virtual;B16;A#5;Si♭5;82;932.3275
+x41;Cromática 41 · C3 a E6;Virtual;A1;E6;Mi6;88;1318.5102
+x41;Cromática 41 · C3 a E6;Virtual;A2;C6;Dó6;84;1046.5023
+x41;Cromática 41 · C3 a E6;Virtual;A3;A5;Lá5;81;880.0
+x41;Cromática 41 · C3 a E6;Virtual;A4;F5;Fá5;77;698.4565
+x41;Cromática 41 · C3 a E6;Virtual;A5;D5;Ré5;74;587.3295
+x41;Cromática 41 · C3 a E6;Virtual;A6;B4;Si4;71;493.8833
+x41;Cromática 41 · C3 a E6;Virtual;A7;G4;Sol4;67;391.9954
+x41;Cromática 41 · C3 a E6;Virtual;A8;E4;Mi4;64;329.6276
+x41;Cromática 41 · C3 a E6;Virtual;A9;C4;Dó4;60;261.6256
+x41;Cromática 41 · C3 a E6;Virtual;A10;A3;Lá3;57;220.0
+x41;Cromática 41 · C3 a E6;Virtual;A11;F3;Fá3;53;174.6141
+x41;Cromática 41 · C3 a E6;Virtual;A12;D3;Ré3;50;146.8324
+x41;Cromática 41 · C3 a E6;Virtual;A13;C3;Dó3;48;130.8128
+x41;Cromática 41 · C3 a E6;Virtual;A14;E3;Mi3;52;164.8138
+x41;Cromática 41 · C3 a E6;Virtual;A15;G3;Sol3;55;195.9977
+x41;Cromática 41 · C3 a E6;Virtual;A16;B3;Si3;59;246.9417
+x41;Cromática 41 · C3 a E6;Virtual;A17;D4;Ré4;62;293.6648
+x41;Cromática 41 · C3 a E6;Virtual;A18;F4;Fá4;65;349.2282
+x41;Cromática 41 · C3 a E6;Virtual;A19;A4;Lá4;69;440.0
+x41;Cromática 41 · C3 a E6;Virtual;A20;C5;Dó5;72;523.2511
+x41;Cromática 41 · C3 a E6;Virtual;A21;E5;Mi5;76;659.2551
+x41;Cromática 41 · C3 a E6;Virtual;A22;G5;Sol5;79;783.9909
+x41;Cromática 41 · C3 a E6;Virtual;A23;B5;Si5;83;987.7666
+x41;Cromática 41 · C3 a E6;Virtual;A24;D6;Ré6;86;1174.6591
+x41;Cromática 41 · C3 a E6;Virtual;B1;C#6;Dó♯6;85;1108.7305
+x41;Cromática 41 · C3 a E6;Virtual;B2;G#5;Lá♭5;80;830.6094
+x41;Cromática 41 · C3 a E6;Virtual;B3;D#5;Mi♭5;75;622.254
+x41;Cromática 41 · C3 a E6;Virtual;B4;A#4;Si♭4;70;466.1638
+x41;Cromática 41 · C3 a E6;Virtual;B5;F#4;Fá♯4;66;369.9944
+x41;Cromática 41 · C3 a E6;Virtual;B6;C#4;Dó♯4;61;277.1826
+x41;Cromática 41 · C3 a E6;Virtual;B7;G#3;Lá♭3;56;207.6523
+x41;Cromática 41 · C3 a E6;Virtual;B8;D#3;Mi♭3;51;155.5635
+x41;Cromática 41 · C3 a E6;Virtual;B9;C#3;Dó♯3;49;138.5913
+x41;Cromática 41 · C3 a E6;Virtual;B10;F#3;Fá♯3;54;184.9972
+x41;Cromática 41 · C3 a E6;Virtual;B11;A#3;Si♭3;58;233.0819
+x41;Cromática 41 · C3 a E6;Virtual;B12;D#4;Mi♭4;63;311.127
+x41;Cromática 41 · C3 a E6;Virtual;B13;G#4;Lá♭4;68;415.3047
+x41;Cromática 41 · C3 a E6;Virtual;B14;C#5;Dó♯5;73;554.3653
+x41;Cromática 41 · C3 a E6;Virtual;B15;F#5;Fá♯5;78;739.9888
+x41;Cromática 41 · C3 a E6;Virtual;B16;A#5;Si♭5;82;932.3275
+x41;Cromática 41 · C3 a E6;Virtual;B17;D#6;Mi♭6;87;1244.5079
+x42;Cromática 42 · C3 a F6;Virtual;A1;E6;Mi6;88;1318.5102
+x42;Cromática 42 · C3 a F6;Virtual;A2;C6;Dó6;84;1046.5023
+x42;Cromática 42 · C3 a F6;Virtual;A3;A5;Lá5;81;880.0
+x42;Cromática 42 · C3 a F6;Virtual;A4;F5;Fá5;77;698.4565
+x42;Cromática 42 · C3 a F6;Virtual;A5;D5;Ré5;74;587.3295
+x42;Cromática 42 · C3 a F6;Virtual;A6;B4;Si4;71;493.8833
+x42;Cromática 42 · C3 a F6;Virtual;A7;G4;Sol4;67;391.9954
+x42;Cromática 42 · C3 a F6;Virtual;A8;E4;Mi4;64;329.6276
+x42;Cromática 42 · C3 a F6;Virtual;A9;C4;Dó4;60;261.6256
+x42;Cromática 42 · C3 a F6;Virtual;A10;A3;Lá3;57;220.0
+x42;Cromática 42 · C3 a F6;Virtual;A11;F3;Fá3;53;174.6141
+x42;Cromática 42 · C3 a F6;Virtual;A12;D3;Ré3;50;146.8324
+x42;Cromática 42 · C3 a F6;Virtual;A13;C3;Dó3;48;130.8128
+x42;Cromática 42 · C3 a F6;Virtual;A14;E3;Mi3;52;164.8138
+x42;Cromática 42 · C3 a F6;Virtual;A15;G3;Sol3;55;195.9977
+x42;Cromática 42 · C3 a F6;Virtual;A16;B3;Si3;59;246.9417
+x42;Cromática 42 · C3 a F6;Virtual;A17;D4;Ré4;62;293.6648
+x42;Cromática 42 · C3 a F6;Virtual;A18;F4;Fá4;65;349.2282
+x42;Cromática 42 · C3 a F6;Virtual;A19;A4;Lá4;69;440.0
+x42;Cromática 42 · C3 a F6;Virtual;A20;C5;Dó5;72;523.2511
+x42;Cromática 42 · C3 a F6;Virtual;A21;E5;Mi5;76;659.2551
+x42;Cromática 42 · C3 a F6;Virtual;A22;G5;Sol5;79;783.9909
+x42;Cromática 42 · C3 a F6;Virtual;A23;B5;Si5;83;987.7666
+x42;Cromática 42 · C3 a F6;Virtual;A24;D6;Ré6;86;1174.6591
+x42;Cromática 42 · C3 a F6;Virtual;A25;F6;Fá6;89;1396.9129
+x42;Cromática 42 · C3 a F6;Virtual;B1;C#6;Dó♯6;85;1108.7305
+x42;Cromática 42 · C3 a F6;Virtual;B2;G#5;Lá♭5;80;830.6094
+x42;Cromática 42 · C3 a F6;Virtual;B3;D#5;Mi♭5;75;622.254
+x42;Cromática 42 · C3 a F6;Virtual;B4;A#4;Si♭4;70;466.1638
+x42;Cromática 42 · C3 a F6;Virtual;B5;F#4;Fá♯4;66;369.9944
+x42;Cromática 42 · C3 a F6;Virtual;B6;C#4;Dó♯4;61;277.1826
+x42;Cromática 42 · C3 a F6;Virtual;B7;G#3;Lá♭3;56;207.6523
+x42;Cromática 42 · C3 a F6;Virtual;B8;D#3;Mi♭3;51;155.5635
+x42;Cromática 42 · C3 a F6;Virtual;B9;C#3;Dó♯3;49;138.5913
+x42;Cromática 42 · C3 a F6;Virtual;B10;F#3;Fá♯3;54;184.9972
+x42;Cromática 42 · C3 a F6;Virtual;B11;A#3;Si♭3;58;233.0819
+x42;Cromática 42 · C3 a F6;Virtual;B12;D#4;Mi♭4;63;311.127
+x42;Cromática 42 · C3 a F6;Virtual;B13;G#4;Lá♭4;68;415.3047
+x42;Cromática 42 · C3 a F6;Virtual;B14;C#5;Dó♯5;73;554.3653
+x42;Cromática 42 · C3 a F6;Virtual;B15;F#5;Fá♯5;78;739.9888
+x42;Cromática 42 · C3 a F6;Virtual;B16;A#5;Si♭5;82;932.3275
+x42;Cromática 42 · C3 a F6;Virtual;B17;D#6;Mi♭6;87;1244.5079
+x48;Cromática 48 · C3 a B6;Virtual;A1;B6;Si6;95;1975.5332
+x48;Cromática 48 · C3 a B6;Virtual;A2;G6;Sol6;91;1567.9817
+x48;Cromática 48 · C3 a B6;Virtual;A3;E6;Mi6;88;1318.5102
+x48;Cromática 48 · C3 a B6;Virtual;A4;C6;Dó6;84;1046.5023
+x48;Cromática 48 · C3 a B6;Virtual;A5;A5;Lá5;81;880.0
+x48;Cromática 48 · C3 a B6;Virtual;A6;F5;Fá5;77;698.4565
+x48;Cromática 48 · C3 a B6;Virtual;A7;D5;Ré5;74;587.3295
+x48;Cromática 48 · C3 a B6;Virtual;A8;B4;Si4;71;493.8833
+x48;Cromática 48 · C3 a B6;Virtual;A9;G4;Sol4;67;391.9954
+x48;Cromática 48 · C3 a B6;Virtual;A10;E4;Mi4;64;329.6276
+x48;Cromática 48 · C3 a B6;Virtual;A11;C4;Dó4;60;261.6256
+x48;Cromática 48 · C3 a B6;Virtual;A12;A3;Lá3;57;220.0
+x48;Cromática 48 · C3 a B6;Virtual;A13;F3;Fá3;53;174.6141
+x48;Cromática 48 · C3 a B6;Virtual;A14;D3;Ré3;50;146.8324
+x48;Cromática 48 · C3 a B6;Virtual;A15;C3;Dó3;48;130.8128
+x48;Cromática 48 · C3 a B6;Virtual;A16;E3;Mi3;52;164.8138
+x48;Cromática 48 · C3 a B6;Virtual;A17;G3;Sol3;55;195.9977
+x48;Cromática 48 · C3 a B6;Virtual;A18;B3;Si3;59;246.9417
+x48;Cromática 48 · C3 a B6;Virtual;A19;D4;Ré4;62;293.6648
+x48;Cromática 48 · C3 a B6;Virtual;A20;F4;Fá4;65;349.2282
+x48;Cromática 48 · C3 a B6;Virtual;A21;A4;Lá4;69;440.0
+x48;Cromática 48 · C3 a B6;Virtual;A22;C5;Dó5;72;523.2511
+x48;Cromática 48 · C3 a B6;Virtual;A23;E5;Mi5;76;659.2551
+x48;Cromática 48 · C3 a B6;Virtual;A24;G5;Sol5;79;783.9909
+x48;Cromática 48 · C3 a B6;Virtual;A25;B5;Si5;83;987.7666
+x48;Cromática 48 · C3 a B6;Virtual;A26;D6;Ré6;86;1174.6591
+x48;Cromática 48 · C3 a B6;Virtual;A27;F6;Fá6;89;1396.9129
+x48;Cromática 48 · C3 a B6;Virtual;A28;A6;Lá6;93;1760.0
+x48;Cromática 48 · C3 a B6;Virtual;B1;A#6;Si♭6;94;1864.655
+x48;Cromática 48 · C3 a B6;Virtual;B2;F#6;Fá♯6;90;1479.9777
+x48;Cromática 48 · C3 a B6;Virtual;B3;C#6;Dó♯6;85;1108.7305
+x48;Cromática 48 · C3 a B6;Virtual;B4;G#5;Lá♭5;80;830.6094
+x48;Cromática 48 · C3 a B6;Virtual;B5;D#5;Mi♭5;75;622.254
+x48;Cromática 48 · C3 a B6;Virtual;B6;A#4;Si♭4;70;466.1638
+x48;Cromática 48 · C3 a B6;Virtual;B7;F#4;Fá♯4;66;369.9944
+x48;Cromática 48 · C3 a B6;Virtual;B8;C#4;Dó♯4;61;277.1826
+x48;Cromática 48 · C3 a B6;Virtual;B9;G#3;Lá♭3;56;207.6523
+x48;Cromática 48 · C3 a B6;Virtual;B10;D#3;Mi♭3;51;155.5635
+x48;Cromática 48 · C3 a B6;Virtual;B11;C#3;Dó♯3;49;138.5913
+x48;Cromática 48 · C3 a B6;Virtual;B12;F#3;Fá♯3;54;184.9972
+x48;Cromática 48 · C3 a B6;Virtual;B13;A#3;Si♭3;58;233.0819
+x48;Cromática 48 · C3 a B6;Virtual;B14;D#4;Mi♭4;63;311.127
+x48;Cromática 48 · C3 a B6;Virtual;B15;G#4;Lá♭4;68;415.3047
+x48;Cromática 48 · C3 a B6;Virtual;B16;C#5;Dó♯5;73;554.3653
+x48;Cromática 48 · C3 a B6;Virtual;B17;F#5;Fá♯5;78;739.9888
+x48;Cromática 48 · C3 a B6;Virtual;B18;A#5;Si♭5;82;932.3275
+x48;Cromática 48 · C3 a B6;Virtual;B19;D#6;Mi♭6;87;1244.5079
+x48;Cromática 48 · C3 a B6;Virtual;B20;G#6;Lá♭6;92;1661.2188
+x49;Cromática 49 · C3 a C7;Virtual;A1;B6;Si6;95;1975.5332
+x49;Cromática 49 · C3 a C7;Virtual;A2;G6;Sol6;91;1567.9817
+x49;Cromática 49 · C3 a C7;Virtual;A3;E6;Mi6;88;1318.5102
+x49;Cromática 49 · C3 a C7;Virtual;A4;C6;Dó6;84;1046.5023
+x49;Cromática 49 · C3 a C7;Virtual;A5;A5;Lá5;81;880.0
+x49;Cromática 49 · C3 a C7;Virtual;A6;F5;Fá5;77;698.4565
+x49;Cromática 49 · C3 a C7;Virtual;A7;D5;Ré5;74;587.3295
+x49;Cromática 49 · C3 a C7;Virtual;A8;B4;Si4;71;493.8833
+x49;Cromática 49 · C3 a C7;Virtual;A9;G4;Sol4;67;391.9954
+x49;Cromática 49 · C3 a C7;Virtual;A10;E4;Mi4;64;329.6276
+x49;Cromática 49 · C3 a C7;Virtual;A11;C4;Dó4;60;261.6256
+x49;Cromática 49 · C3 a C7;Virtual;A12;A3;Lá3;57;220.0
+x49;Cromática 49 · C3 a C7;Virtual;A13;F3;Fá3;53;174.6141
+x49;Cromática 49 · C3 a C7;Virtual;A14;D3;Ré3;50;146.8324
+x49;Cromática 49 · C3 a C7;Virtual;A15;C3;Dó3;48;130.8128
+x49;Cromática 49 · C3 a C7;Virtual;A16;E3;Mi3;52;164.8138
+x49;Cromática 49 · C3 a C7;Virtual;A17;G3;Sol3;55;195.9977
+x49;Cromática 49 · C3 a C7;Virtual;A18;B3;Si3;59;246.9417
+x49;Cromática 49 · C3 a C7;Virtual;A19;D4;Ré4;62;293.6648
+x49;Cromática 49 · C3 a C7;Virtual;A20;F4;Fá4;65;349.2282
+x49;Cromática 49 · C3 a C7;Virtual;A21;A4;Lá4;69;440.0
+x49;Cromática 49 · C3 a C7;Virtual;A22;C5;Dó5;72;523.2511
+x49;Cromática 49 · C3 a C7;Virtual;A23;E5;Mi5;76;659.2551
+x49;Cromática 49 · C3 a C7;Virtual;A24;G5;Sol5;79;783.9909
+x49;Cromática 49 · C3 a C7;Virtual;A25;B5;Si5;83;987.7666
+x49;Cromática 49 · C3 a C7;Virtual;A26;D6;Ré6;86;1174.6591
+x49;Cromática 49 · C3 a C7;Virtual;A27;F6;Fá6;89;1396.9129
+x49;Cromática 49 · C3 a C7;Virtual;A28;A6;Lá6;93;1760.0
+x49;Cromática 49 · C3 a C7;Virtual;A29;C7;Dó7;96;2093.0045
+x49;Cromática 49 · C3 a C7;Virtual;B1;A#6;Si♭6;94;1864.655
+x49;Cromática 49 · C3 a C7;Virtual;B2;F#6;Fá♯6;90;1479.9777
+x49;Cromática 49 · C3 a C7;Virtual;B3;C#6;Dó♯6;85;1108.7305
+x49;Cromática 49 · C3 a C7;Virtual;B4;G#5;Lá♭5;80;830.6094
+x49;Cromática 49 · C3 a C7;Virtual;B5;D#5;Mi♭5;75;622.254
+x49;Cromática 49 · C3 a C7;Virtual;B6;A#4;Si♭4;70;466.1638
+x49;Cromática 49 · C3 a C7;Virtual;B7;F#4;Fá♯4;66;369.9944
+x49;Cromática 49 · C3 a C7;Virtual;B8;C#4;Dó♯4;61;277.1826
+x49;Cromática 49 · C3 a C7;Virtual;B9;G#3;Lá♭3;56;207.6523
+x49;Cromática 49 · C3 a C7;Virtual;B10;D#3;Mi♭3;51;155.5635
+x49;Cromática 49 · C3 a C7;Virtual;B11;C#3;Dó♯3;49;138.5913
+x49;Cromática 49 · C3 a C7;Virtual;B12;F#3;Fá♯3;54;184.9972
+x49;Cromática 49 · C3 a C7;Virtual;B13;A#3;Si♭3;58;233.0819
+x49;Cromática 49 · C3 a C7;Virtual;B14;D#4;Mi♭4;63;311.127
+x49;Cromática 49 · C3 a C7;Virtual;B15;G#4;Lá♭4;68;415.3047
+x49;Cromática 49 · C3 a C7;Virtual;B16;C#5;Dó♯5;73;554.3653
+x49;Cromática 49 · C3 a C7;Virtual;B17;F#5;Fá♯5;78;739.9888
+x49;Cromática 49 · C3 a C7;Virtual;B18;A#5;Si♭5;82;932.3275
+x49;Cromática 49 · C3 a C7;Virtual;B19;D#6;Mi♭6;87;1244.5079
+x49;Cromática 49 · C3 a C7;Virtual;B20;G#6;Lá♭6;92;1661.2188
+x61;Cromática 61 · C2 a C7;Virtual;A1;C7;Dó7;96;2093.0045
+x61;Cromática 61 · C2 a C7;Virtual;A2;A6;Lá6;93;1760.0
+x61;Cromática 61 · C2 a C7;Virtual;A3;F6;Fá6;89;1396.9129
+x61;Cromática 61 · C2 a C7;Virtual;A4;D6;Ré6;86;1174.6591
+x61;Cromática 61 · C2 a C7;Virtual;A5;B5;Si5;83;987.7666
+x61;Cromática 61 · C2 a C7;Virtual;A6;G5;Sol5;79;783.9909
+x61;Cromática 61 · C2 a C7;Virtual;A7;E5;Mi5;76;659.2551
+x61;Cromática 61 · C2 a C7;Virtual;A8;C5;Dó5;72;523.2511
+x61;Cromática 61 · C2 a C7;Virtual;A9;A4;Lá4;69;440.0
+x61;Cromática 61 · C2 a C7;Virtual;A10;F4;Fá4;65;349.2282
+x61;Cromática 61 · C2 a C7;Virtual;A11;D4;Ré4;62;293.6648
+x61;Cromática 61 · C2 a C7;Virtual;A12;B3;Si3;59;246.9417
+x61;Cromática 61 · C2 a C7;Virtual;A13;G3;Sol3;55;195.9977
+x61;Cromática 61 · C2 a C7;Virtual;A14;E3;Mi3;52;164.8138
+x61;Cromática 61 · C2 a C7;Virtual;A15;C3;Dó3;48;130.8128
+x61;Cromática 61 · C2 a C7;Virtual;A16;A2;Lá2;45;110.0
+x61;Cromática 61 · C2 a C7;Virtual;A17;F2;Fá2;41;87.3071
+x61;Cromática 61 · C2 a C7;Virtual;A18;D2;Ré2;38;73.4162
+x61;Cromática 61 · C2 a C7;Virtual;A19;C2;Dó2;36;65.4064
+x61;Cromática 61 · C2 a C7;Virtual;A20;E2;Mi2;40;82.4069
+x61;Cromática 61 · C2 a C7;Virtual;A21;G2;Sol2;43;97.9989
+x61;Cromática 61 · C2 a C7;Virtual;A22;B2;Si2;47;123.4708
+x61;Cromática 61 · C2 a C7;Virtual;A23;D3;Ré3;50;146.8324
+x61;Cromática 61 · C2 a C7;Virtual;A24;F3;Fá3;53;174.6141
+x61;Cromática 61 · C2 a C7;Virtual;A25;A3;Lá3;57;220.0
+x61;Cromática 61 · C2 a C7;Virtual;A26;C4;Dó4;60;261.6256
+x61;Cromática 61 · C2 a C7;Virtual;A27;E4;Mi4;64;329.6276
+x61;Cromática 61 · C2 a C7;Virtual;A28;G4;Sol4;67;391.9954
+x61;Cromática 61 · C2 a C7;Virtual;A29;B4;Si4;71;493.8833
+x61;Cromática 61 · C2 a C7;Virtual;A30;D5;Ré5;74;587.3295
+x61;Cromática 61 · C2 a C7;Virtual;A31;F5;Fá5;77;698.4565
+x61;Cromática 61 · C2 a C7;Virtual;A32;A5;Lá5;81;880.0
+x61;Cromática 61 · C2 a C7;Virtual;A33;C6;Dó6;84;1046.5023
+x61;Cromática 61 · C2 a C7;Virtual;A34;E6;Mi6;88;1318.5102
+x61;Cromática 61 · C2 a C7;Virtual;A35;G6;Sol6;91;1567.9817
+x61;Cromática 61 · C2 a C7;Virtual;A36;B6;Si6;95;1975.5332
+x61;Cromática 61 · C2 a C7;Virtual;B1;G#6;Lá♭6;92;1661.2188
+x61;Cromática 61 · C2 a C7;Virtual;B2;D#6;Mi♭6;87;1244.5079
+x61;Cromática 61 · C2 a C7;Virtual;B3;A#5;Si♭5;82;932.3275
+x61;Cromática 61 · C2 a C7;Virtual;B4;F#5;Fá♯5;78;739.9888
+x61;Cromática 61 · C2 a C7;Virtual;B5;C#5;Dó♯5;73;554.3653
+x61;Cromática 61 · C2 a C7;Virtual;B6;G#4;Lá♭4;68;415.3047
+x61;Cromática 61 · C2 a C7;Virtual;B7;D#4;Mi♭4;63;311.127
+x61;Cromática 61 · C2 a C7;Virtual;B8;A#3;Si♭3;58;233.0819
+x61;Cromática 61 · C2 a C7;Virtual;B9;F#3;Fá♯3;54;184.9972
+x61;Cromática 61 · C2 a C7;Virtual;B10;C#3;Dó♯3;49;138.5913
+x61;Cromática 61 · C2 a C7;Virtual;B11;G#2;Lá♭2;44;103.8262
+x61;Cromática 61 · C2 a C7;Virtual;B12;D#2;Mi♭2;39;77.7817
+x61;Cromática 61 · C2 a C7;Virtual;B13;C#2;Dó♯2;37;69.2957
+x61;Cromática 61 · C2 a C7;Virtual;B14;F#2;Fá♯2;42;92.4986
+x61;Cromática 61 · C2 a C7;Virtual;B15;A#2;Si♭2;46;116.5409
+x61;Cromática 61 · C2 a C7;Virtual;B16;D#3;Mi♭3;51;155.5635
+x61;Cromática 61 · C2 a C7;Virtual;B17;G#3;Lá♭3;56;207.6523
+x61;Cromática 61 · C2 a C7;Virtual;B18;C#4;Dó♯4;61;277.1826
+x61;Cromática 61 · C2 a C7;Virtual;B19;F#4;Fá♯4;66;369.9944
+x61;Cromática 61 · C2 a C7;Virtual;B20;A#4;Si♭4;70;466.1638
+x61;Cromática 61 · C2 a C7;Virtual;B21;D#5;Mi♭5;75;622.254
+x61;Cromática 61 · C2 a C7;Virtual;B22;G#5;Lá♭5;80;830.6094
+x61;Cromática 61 · C2 a C7;Virtual;B23;C#6;Dó♯6;85;1108.7305
+x61;Cromática 61 · C2 a C7;Virtual;B24;F#6;Fá♯6;90;1479.9777
+x61;Cromática 61 · C2 a C7;Virtual;B25;A#6;Si♭6;94;1864.655
+hb5;HOKEMA B5;HOKEMA;A1;G#5;Lá♭5;80;830.6094
+hb5;HOKEMA B5;HOKEMA;A2;C5;Dó5;72;523.2511
+hb5;HOKEMA B5;HOKEMA;A3;F4;Fá4;65;349.2282
+hb5;HOKEMA B5;HOKEMA;A4;F5;Fá5;77;698.4565
+hb5;HOKEMA B5;HOKEMA;A5;C6;Dó6;84;1046.5023
+hb7;HOKEMA B7;HOKEMA;A1;E4;Mi4;64;329.6276
+hb7;HOKEMA B7;HOKEMA;A2;G3;Sol3;55;195.9977
+hb7;HOKEMA B7;HOKEMA;A3;D4;Ré4;62;293.6648
+hb7;HOKEMA B7;HOKEMA;A4;E3;Mi3;52;164.8138
+hb7;HOKEMA B7;HOKEMA;A5;C4;Dó4;60;261.6256
+hb7;HOKEMA B7;HOKEMA;A6;A3;Lá3;57;220.0
+hb7;HOKEMA B7;HOKEMA;A7;A4;Lá4;69;440.0
+hb9;HOKEMA B9;HOKEMA;A1;A4;Lá4;69;440.0
+hb9;HOKEMA B9;HOKEMA;A2;C5;Dó5;72;523.2511
+hb9;HOKEMA B9;HOKEMA;A3;C4;Dó4;60;261.6256
+hb9;HOKEMA B9;HOKEMA;A4;A4;Lá4;69;440.0
+hb9;HOKEMA B9;HOKEMA;A5;A3;Lá3;57;220.0
+hb9;HOKEMA B9;HOKEMA;A6;F4;Fá4;65;349.2282
+hb9;HOKEMA B9;HOKEMA;A7;E4;Mi4;64;329.6276
+hb9;HOKEMA B9;HOKEMA;A8;E5;Mi5;76;659.2551
+hb9;HOKEMA B9;HOKEMA;A9;B4;Si4;71;493.8833
+sansula9;Sansula Basic;HOKEMA;A1;A4;Lá4;69;440.0
+sansula9;Sansula Basic;HOKEMA;A2;C5;Dó5;72;523.2511
+sansula9;Sansula Basic;HOKEMA;A3;C4;Dó4;60;261.6256
+sansula9;Sansula Basic;HOKEMA;A4;A4;Lá4;69;440.0
+sansula9;Sansula Basic;HOKEMA;A5;A3;Lá3;57;220.0
+sansula9;Sansula Basic;HOKEMA;A6;F4;Fá4;65;349.2282
+sansula9;Sansula Basic;HOKEMA;A7;E4;Mi4;64;329.6276
+sansula9;Sansula Basic;HOKEMA;A8;E5;Mi5;76;659.2551
+sansula9;Sansula Basic;HOKEMA;A9;B4;Si4;71;493.8833
+hb11;HOKEMA B11 Melody;HOKEMA;A1;G5;Sol5;79;783.9909
+hb11;HOKEMA B11 Melody;HOKEMA;A2;A4;Lá4;69;440.0
+hb11;HOKEMA B11 Melody;HOKEMA;A3;E5;Mi5;76;659.2551
+hb11;HOKEMA B11 Melody;HOKEMA;A4;D4;Ré4;62;293.6648
+hb11;HOKEMA B11 Melody;HOKEMA;A5;C5;Dó5;72;523.2511
+hb11;HOKEMA B11 Melody;HOKEMA;A6;G3;Sol3;55;195.9977
+hb11;HOKEMA B11 Melody;HOKEMA;A7;D5;Ré5;74;587.3295
+hb11;HOKEMA B11 Melody;HOKEMA;A8;G4;Sol4;67;391.9954
+hb11;HOKEMA B11 Melody;HOKEMA;A9;F#5;Fá♯5;78;739.9888
+hb11;HOKEMA B11 Melody;HOKEMA;A10;B4;Si4;71;493.8833
+hb11;HOKEMA B11 Melody;HOKEMA;A11;A5;Lá5;81;880.0
+sansula11;Sansula Basic Melody;HOKEMA;A1;G5;Sol5;79;783.9909
+sansula11;Sansula Basic Melody;HOKEMA;A2;A4;Lá4;69;440.0
+sansula11;Sansula Basic Melody;HOKEMA;A3;E5;Mi5;76;659.2551
+sansula11;Sansula Basic Melody;HOKEMA;A4;D4;Ré4;62;293.6648
+sansula11;Sansula Basic Melody;HOKEMA;A5;C5;Dó5;72;523.2511
+sansula11;Sansula Basic Melody;HOKEMA;A6;G3;Sol3;55;195.9977
+sansula11;Sansula Basic Melody;HOKEMA;A7;D5;Ré5;74;587.3295
+sansula11;Sansula Basic Melody;HOKEMA;A8;G4;Sol4;67;391.9954
+sansula11;Sansula Basic Melody;HOKEMA;A9;F#5;Fá♯5;78;739.9888
+sansula11;Sansula Basic Melody;HOKEMA;A10;B4;Si4;71;493.8833
+sansula11;Sansula Basic Melody;HOKEMA;A11;A5;Lá5;81;880.0
+hb15;HOKEMA B15;HOKEMA;A1;F#5;Fá♯5;78;739.9888
+hb15;HOKEMA B15;HOKEMA;A2;E4;Mi4;64;329.6276
+hb15;HOKEMA B15;HOKEMA;A3;D5;Ré5;74;587.3295
+hb15;HOKEMA B15;HOKEMA;A4;C4;Dó4;60;261.6256
+hb15;HOKEMA B15;HOKEMA;A5;B4;Si4;71;493.8833
+hb15;HOKEMA B15;HOKEMA;A6;A3;Lá3;57;220.0
+hb15;HOKEMA B15;HOKEMA;A7;G4;Sol4;67;391.9954
+hb15;HOKEMA B15;HOKEMA;A8;G3;Sol3;55;195.9977
+hb15;HOKEMA B15;HOKEMA;A9;A4;Lá4;69;440.0
+hb15;HOKEMA B15;HOKEMA;A10;B3;Si3;59;246.9417
+hb15;HOKEMA B15;HOKEMA;A11;C5;Dó5;72;523.2511
+hb15;HOKEMA B15;HOKEMA;A12;D4;Ré4;62;293.6648
+hb15;HOKEMA B15;HOKEMA;A13;E5;Mi5;76;659.2551
+hb15;HOKEMA B15;HOKEMA;A14;F#4;Fá♯4;66;369.9944
+hb15;HOKEMA B15;HOKEMA;A15;G5;Sol5;79;783.9909
+hb17;HOKEMA B17;HOKEMA;A1;D6;Ré6;86;1174.6591
+hb17;HOKEMA B17;HOKEMA;A2;B5;Si5;83;987.7666
+hb17;HOKEMA B17;HOKEMA;A3;G5;Sol5;79;783.9909
+hb17;HOKEMA B17;HOKEMA;A4;E5;Mi5;76;659.2551
+hb17;HOKEMA B17;HOKEMA;A5;C5;Dó5;72;523.2511
+hb17;HOKEMA B17;HOKEMA;A6;A4;Lá4;69;440.0
+hb17;HOKEMA B17;HOKEMA;A7;F4;Fá4;65;349.2282
+hb17;HOKEMA B17;HOKEMA;A8;D4;Ré4;62;293.6648
+hb17;HOKEMA B17;HOKEMA;A9;C4;Dó4;60;261.6256
+hb17;HOKEMA B17;HOKEMA;A10;E4;Mi4;64;329.6276
+hb17;HOKEMA B17;HOKEMA;A11;G4;Sol4;67;391.9954
+hb17;HOKEMA B17;HOKEMA;A12;B4;Si4;71;493.8833
+hb17;HOKEMA B17;HOKEMA;A13;D5;Ré5;74;587.3295
+hb17;HOKEMA B17;HOKEMA;A14;F5;Fá5;77;698.4565
+hb17;HOKEMA B17;HOKEMA;A15;A5;Lá5;81;880.0
+hb17;HOKEMA B17;HOKEMA;A16;C6;Dó6;84;1046.5023
+hb17;HOKEMA B17;HOKEMA;A17;E6;Mi6;88;1318.5102
+ht15;Hugh Tracey Alto · Sol;Referência;A1;F#5;Fá♯5;78;739.9888
+ht15;Hugh Tracey Alto · Sol;Referência;A2;D5;Ré5;74;587.3295
+ht15;Hugh Tracey Alto · Sol;Referência;A3;B4;Si4;71;493.8833
+ht15;Hugh Tracey Alto · Sol;Referência;A4;G4;Sol4;67;391.9954
+ht15;Hugh Tracey Alto · Sol;Referência;A5;E4;Mi4;64;329.6276
+ht15;Hugh Tracey Alto · Sol;Referência;A6;C4;Dó4;60;261.6256
+ht15;Hugh Tracey Alto · Sol;Referência;A7;A3;Lá3;57;220.0
+ht15;Hugh Tracey Alto · Sol;Referência;A8;G3;Sol3;55;195.9977
+ht15;Hugh Tracey Alto · Sol;Referência;A9;B3;Si3;59;246.9417
+ht15;Hugh Tracey Alto · Sol;Referência;A10;D4;Ré4;62;293.6648
+ht15;Hugh Tracey Alto · Sol;Referência;A11;F#4;Fá♯4;66;369.9944
+ht15;Hugh Tracey Alto · Sol;Referência;A12;A4;Lá4;69;440.0
+ht15;Hugh Tracey Alto · Sol;Referência;A13;C5;Dó5;72;523.2511
+ht15;Hugh Tracey Alto · Sol;Referência;A14;E5;Mi5;76;659.2551
+ht15;Hugh Tracey Alto · Sol;Referência;A15;G5;Sol5;79;783.9909
+ht17;Hugh Tracey Treble · Sol;Referência;A1;C6;Dó6;84;1046.5023
+ht17;Hugh Tracey Treble · Sol;Referência;A2;A5;Lá5;81;880.0
+ht17;Hugh Tracey Treble · Sol;Referência;A3;F#5;Fá♯5;78;739.9888
+ht17;Hugh Tracey Treble · Sol;Referência;A4;D5;Ré5;74;587.3295
+ht17;Hugh Tracey Treble · Sol;Referência;A5;B4;Si4;71;493.8833
+ht17;Hugh Tracey Treble · Sol;Referência;A6;G4;Sol4;67;391.9954
+ht17;Hugh Tracey Treble · Sol;Referência;A7;E4;Mi4;64;329.6276
+ht17;Hugh Tracey Treble · Sol;Referência;A8;C4;Dó4;60;261.6256
+ht17;Hugh Tracey Treble · Sol;Referência;A9;B3;Si3;59;246.9417
+ht17;Hugh Tracey Treble · Sol;Referência;A10;D4;Ré4;62;293.6648
+ht17;Hugh Tracey Treble · Sol;Referência;A11;F#4;Fá♯4;66;369.9944
+ht17;Hugh Tracey Treble · Sol;Referência;A12;A4;Lá4;69;440.0
+ht17;Hugh Tracey Treble · Sol;Referência;A13;C5;Dó5;72;523.2511
+ht17;Hugh Tracey Treble · Sol;Referência;A14;E5;Mi5;76;659.2551
+ht17;Hugh Tracey Treble · Sol;Referência;A15;G5;Sol5;79;783.9909
+ht17;Hugh Tracey Treble · Sol;Referência;A16;B5;Si5;83;987.7666
+ht17;Hugh Tracey Treble · Sol;Referência;A17;D6;Ré6;86;1174.6591
+htbb;Hugh Tracey Treble · Si♭;Referência;A1;C6;Dó6;84;1046.5023
+htbb;Hugh Tracey Treble · Si♭;Referência;A2;A5;Lá5;81;880.0
+htbb;Hugh Tracey Treble · Si♭;Referência;A3;F5;Fá5;77;698.4565
+htbb;Hugh Tracey Treble · Si♭;Referência;A4;D5;Ré5;74;587.3295
+htbb;Hugh Tracey Treble · Si♭;Referência;A5;A#4;Si♭4;70;466.1638
+htbb;Hugh Tracey Treble · Si♭;Referência;A6;G4;Sol4;67;391.9954
+htbb;Hugh Tracey Treble · Si♭;Referência;A7;D#4;Mi♭4;63;311.127
+htbb;Hugh Tracey Treble · Si♭;Referência;A8;C4;Dó4;60;261.6256
+htbb;Hugh Tracey Treble · Si♭;Referência;A9;A#3;Si♭3;58;233.0819
+htbb;Hugh Tracey Treble · Si♭;Referência;A10;D4;Ré4;62;293.6648
+htbb;Hugh Tracey Treble · Si♭;Referência;A11;F4;Fá4;65;349.2282
+htbb;Hugh Tracey Treble · Si♭;Referência;A12;A4;Lá4;69;440.0
+htbb;Hugh Tracey Treble · Si♭;Referência;A13;C5;Dó5;72;523.2511
+htbb;Hugh Tracey Treble · Si♭;Referência;A14;D#5;Mi♭5;75;622.254
+htbb;Hugh Tracey Treble · Si♭;Referência;A15;G5;Sol5;79;783.9909
+htbb;Hugh Tracey Treble · Si♭;Referência;A16;A#5;Si♭5;82;932.3275
+htbb;Hugh Tracey Treble · Si♭;Referência;A17;D6;Ré6;86;1174.6591
+htd;Hugh Tracey Treble · Ré;Referência;A1;C#6;Dó♯6;85;1108.7305
+htd;Hugh Tracey Treble · Ré;Referência;A2;A5;Lá5;81;880.0
+htd;Hugh Tracey Treble · Ré;Referência;A3;F#5;Fá♯5;78;739.9888
+htd;Hugh Tracey Treble · Ré;Referência;A4;D5;Ré5;74;587.3295
+htd;Hugh Tracey Treble · Ré;Referência;A5;B4;Si4;71;493.8833
+htd;Hugh Tracey Treble · Ré;Referência;A6;G4;Sol4;67;391.9954
+htd;Hugh Tracey Treble · Ré;Referência;A7;E4;Mi4;64;329.6276
+htd;Hugh Tracey Treble · Ré;Referência;A8;C#4;Dó♯4;61;277.1826
+htd;Hugh Tracey Treble · Ré;Referência;A9;B3;Si3;59;246.9417
+htd;Hugh Tracey Treble · Ré;Referência;A10;D4;Ré4;62;293.6648
+htd;Hugh Tracey Treble · Ré;Referência;A11;F#4;Fá♯4;66;369.9944
+htd;Hugh Tracey Treble · Ré;Referência;A12;A4;Lá4;69;440.0
+htd;Hugh Tracey Treble · Ré;Referência;A13;C#5;Dó♯5;73;554.3653
+htd;Hugh Tracey Treble · Ré;Referência;A14;E5;Mi5;76;659.2551
+htd;Hugh Tracey Treble · Ré;Referência;A15;G5;Sol5;79;783.9909
+htd;Hugh Tracey Treble · Ré;Referência;A16;B5;Si5;83;987.7666
+htd;Hugh Tracey Treble · Ré;Referência;A17;D6;Ré6;86;1174.6591
+hl17;Hluru EQ 17 · Dó;Hluru;A1;D6;Ré6;86;1174.6591
+hl17;Hluru EQ 17 · Dó;Hluru;A2;B5;Si5;83;987.7666
+hl17;Hluru EQ 17 · Dó;Hluru;A3;G5;Sol5;79;783.9909
+hl17;Hluru EQ 17 · Dó;Hluru;A4;E5;Mi5;76;659.2551
+hl17;Hluru EQ 17 · Dó;Hluru;A5;C5;Dó5;72;523.2511
+hl17;Hluru EQ 17 · Dó;Hluru;A6;A4;Lá4;69;440.0
+hl17;Hluru EQ 17 · Dó;Hluru;A7;F4;Fá4;65;349.2282
+hl17;Hluru EQ 17 · Dó;Hluru;A8;D4;Ré4;62;293.6648
+hl17;Hluru EQ 17 · Dó;Hluru;A9;C4;Dó4;60;261.6256
+hl17;Hluru EQ 17 · Dó;Hluru;A10;E4;Mi4;64;329.6276
+hl17;Hluru EQ 17 · Dó;Hluru;A11;G4;Sol4;67;391.9954
+hl17;Hluru EQ 17 · Dó;Hluru;A12;B4;Si4;71;493.8833
+hl17;Hluru EQ 17 · Dó;Hluru;A13;D5;Ré5;74;587.3295
+hl17;Hluru EQ 17 · Dó;Hluru;A14;F5;Fá5;77;698.4565
+hl17;Hluru EQ 17 · Dó;Hluru;A15;A5;Lá5;81;880.0
+hl17;Hluru EQ 17 · Dó;Hluru;A16;C6;Dó6;84;1046.5023
+hl17;Hluru EQ 17 · Dó;Hluru;A17;E6;Mi6;88;1318.5102
+hl21;Hluru EQ 21 · Dó;Hluru;A1;D6;Ré6;86;1174.6591
+hl21;Hluru EQ 21 · Dó;Hluru;A2;B5;Si5;83;987.7666
+hl21;Hluru EQ 21 · Dó;Hluru;A3;G5;Sol5;79;783.9909
+hl21;Hluru EQ 21 · Dó;Hluru;A4;E5;Mi5;76;659.2551
+hl21;Hluru EQ 21 · Dó;Hluru;A5;C5;Dó5;72;523.2511
+hl21;Hluru EQ 21 · Dó;Hluru;A6;A4;Lá4;69;440.0
+hl21;Hluru EQ 21 · Dó;Hluru;A7;F4;Fá4;65;349.2282
+hl21;Hluru EQ 21 · Dó;Hluru;A8;D4;Ré4;62;293.6648
+hl21;Hluru EQ 21 · Dó;Hluru;A9;B3;Si3;59;246.9417
+hl21;Hluru EQ 21 · Dó;Hluru;A10;G3;Sol3;55;195.9977
+hl21;Hluru EQ 21 · Dó;Hluru;A11;F3;Fá3;53;174.6141
+hl21;Hluru EQ 21 · Dó;Hluru;A12;A3;Lá3;57;220.0
+hl21;Hluru EQ 21 · Dó;Hluru;A13;C4;Dó4;60;261.6256
+hl21;Hluru EQ 21 · Dó;Hluru;A14;E4;Mi4;64;329.6276
+hl21;Hluru EQ 21 · Dó;Hluru;A15;G4;Sol4;67;391.9954
+hl21;Hluru EQ 21 · Dó;Hluru;A16;B4;Si4;71;493.8833
+hl21;Hluru EQ 21 · Dó;Hluru;A17;D5;Ré5;74;587.3295
+hl21;Hluru EQ 21 · Dó;Hluru;A18;F5;Fá5;77;698.4565
+hl21;Hluru EQ 21 · Dó;Hluru;A19;A5;Lá5;81;880.0
+hl21;Hluru EQ 21 · Dó;Hluru;A20;C6;Dó6;84;1046.5023
+hl21;Hluru EQ 21 · Dó;Hluru;A21;E6;Mi6;88;1318.5102
+hl34c;Hluru 34 · Dó;Hluru;A1;D6;Ré6;86;1174.6591
+hl34c;Hluru 34 · Dó;Hluru;A2;B5;Si5;83;987.7666
+hl34c;Hluru 34 · Dó;Hluru;A3;G5;Sol5;79;783.9909
+hl34c;Hluru 34 · Dó;Hluru;A4;E5;Mi5;76;659.2551
+hl34c;Hluru 34 · Dó;Hluru;A5;C5;Dó5;72;523.2511
+hl34c;Hluru 34 · Dó;Hluru;A6;A4;Lá4;69;440.0
+hl34c;Hluru 34 · Dó;Hluru;A7;F4;Fá4;65;349.2282
+hl34c;Hluru 34 · Dó;Hluru;A8;D4;Ré4;62;293.6648
+hl34c;Hluru 34 · Dó;Hluru;A9;C4;Dó4;60;261.6256
+hl34c;Hluru 34 · Dó;Hluru;A10;E4;Mi4;64;329.6276
+hl34c;Hluru 34 · Dó;Hluru;A11;G4;Sol4;67;391.9954
+hl34c;Hluru 34 · Dó;Hluru;A12;B4;Si4;71;493.8833
+hl34c;Hluru 34 · Dó;Hluru;A13;D5;Ré5;74;587.3295
+hl34c;Hluru 34 · Dó;Hluru;A14;F5;Fá5;77;698.4565
+hl34c;Hluru 34 · Dó;Hluru;A15;A5;Lá5;81;880.0
+hl34c;Hluru 34 · Dó;Hluru;A16;C6;Dó6;84;1046.5023
+hl34c;Hluru 34 · Dó;Hluru;A17;E6;Mi6;88;1318.5102
+hl34c;Hluru 34 · Dó;Hluru;B1;D#6;Mi♭6;87;1244.5079
+hl34c;Hluru 34 · Dó;Hluru;B2;C6;Dó6;84;1046.5023
+hl34c;Hluru 34 · Dó;Hluru;B3;G#5;Lá♭5;80;830.6094
+hl34c;Hluru 34 · Dó;Hluru;B4;F5;Fá5;77;698.4565
+hl34c;Hluru 34 · Dó;Hluru;B5;C#5;Dó♯5;73;554.3653
+hl34c;Hluru 34 · Dó;Hluru;B6;A#4;Si♭4;70;466.1638
+hl34c;Hluru 34 · Dó;Hluru;B7;B3;Si3;59;246.9417
+hl34c;Hluru 34 · Dó;Hluru;B8;G3;Sol3;55;195.9977
+hl34c;Hluru 34 · Dó;Hluru;B9;F3;Fá3;53;174.6141
+hl34c;Hluru 34 · Dó;Hluru;B10;A3;Lá3;57;220.0
+hl34c;Hluru 34 · Dó;Hluru;B11;G#4;Lá♭4;68;415.3047
+hl34c;Hluru 34 · Dó;Hluru;B12;C5;Dó5;72;523.2511
+hl34c;Hluru 34 · Dó;Hluru;B13;D#5;Mi♭5;75;622.254
+hl34c;Hluru 34 · Dó;Hluru;B14;F#5;Fá♯5;78;739.9888
+hl34c;Hluru 34 · Dó;Hluru;B15;A#5;Si♭5;82;932.3275
+hl34c;Hluru 34 · Dó;Hluru;B16;C#6;Dó♯6;85;1108.7305
+hl34c;Hluru 34 · Dó;Hluru;B17;F6;Fá6;89;1396.9129
+hl34b;Hluru 34 · Si;Hluru;A1;C#6;Dó♯6;85;1108.7305
+hl34b;Hluru 34 · Si;Hluru;A2;A#5;Si♭5;82;932.3275
+hl34b;Hluru 34 · Si;Hluru;A3;F#5;Fá♯5;78;739.9888
+hl34b;Hluru 34 · Si;Hluru;A4;D#5;Mi♭5;75;622.254
+hl34b;Hluru 34 · Si;Hluru;A5;B4;Si4;71;493.8833
+hl34b;Hluru 34 · Si;Hluru;A6;G#4;Lá♭4;68;415.3047
+hl34b;Hluru 34 · Si;Hluru;A7;E4;Mi4;64;329.6276
+hl34b;Hluru 34 · Si;Hluru;A8;C#4;Dó♯4;61;277.1826
+hl34b;Hluru 34 · Si;Hluru;A9;B3;Si3;59;246.9417
+hl34b;Hluru 34 · Si;Hluru;A10;D#4;Mi♭4;63;311.127
+hl34b;Hluru 34 · Si;Hluru;A11;F#4;Fá♯4;66;369.9944
+hl34b;Hluru 34 · Si;Hluru;A12;A#4;Si♭4;70;466.1638
+hl34b;Hluru 34 · Si;Hluru;A13;C#5;Dó♯5;73;554.3653
+hl34b;Hluru 34 · Si;Hluru;A14;E5;Mi5;76;659.2551
+hl34b;Hluru 34 · Si;Hluru;A15;G#5;Lá♭5;80;830.6094
+hl34b;Hluru 34 · Si;Hluru;A16;B5;Si5;83;987.7666
+hl34b;Hluru 34 · Si;Hluru;A17;D#6;Mi♭6;87;1244.5079
+hl34b;Hluru 34 · Si;Hluru;B1;D6;Ré6;86;1174.6591
+hl34b;Hluru 34 · Si;Hluru;B2;B5;Si5;83;987.7666
+hl34b;Hluru 34 · Si;Hluru;B3;G5;Sol5;79;783.9909
+hl34b;Hluru 34 · Si;Hluru;B4;E5;Mi5;76;659.2551
+hl34b;Hluru 34 · Si;Hluru;B5;C5;Dó5;72;523.2511
+hl34b;Hluru 34 · Si;Hluru;B6;A4;Lá4;69;440.0
+hl34b;Hluru 34 · Si;Hluru;B7;A#3;Si♭3;58;233.0819
+hl34b;Hluru 34 · Si;Hluru;B8;F#3;Fá♯3;54;184.9972
+hl34b;Hluru 34 · Si;Hluru;B9;E3;Mi3;52;164.8138
+hl34b;Hluru 34 · Si;Hluru;B10;G#3;Lá♭3;56;207.6523
+hl34b;Hluru 34 · Si;Hluru;B11;G4;Sol4;67;391.9954
+hl34b;Hluru 34 · Si;Hluru;B12;B4;Si4;71;493.8833
+hl34b;Hluru 34 · Si;Hluru;B13;D5;Ré5;74;587.3295
+hl34b;Hluru 34 · Si;Hluru;B14;F5;Fá5;77;698.4565
+hl34b;Hluru 34 · Si;Hluru;B15;A5;Lá5;81;880.0
+hl34b;Hluru 34 · Si;Hluru;B16;C6;Dó6;84;1046.5023
+hl34b;Hluru 34 · Si;Hluru;B17;E6;Mi6;88;1318.5102

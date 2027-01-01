@@ -1,0 +1,12 @@
+﻿ID;Label;Profile;Duration;Metal;Noise;Body;Low_Hz;High_Hz
+acustica;Acústica · FreePats;acustica;1;1;1;1;172.271;559.639
+quenia;Quênia · VCSL;quenia;1;1;1;1;245.435;860.574
+tanzania;Tanzânia · VCSL;tanzania;1;1;1;1;158.487;2259.829
+caixa;Caixa de madeira;acustica;1.08;0.82;0.76;1.14;172.271;559.639
+placa;Madeira maciça;acustica;1.15;0.78;0.78;0.7;172.271;559.639
+cristal;Acrílica;acustica;0.85;1.2;0.86;0.57;172.271;559.639
+membrana;Membrana;acustica;1.32;0.54;0.67;1.18;172.271;559.639
+grave;Caixa grave;tanzania;1.19;0.55;0.78;1.13;158.487;2259.829
+eletrica;Eletroacústica;acustica;1.08;1.06;0.65;0.52;172.271;559.639
+buzz;Com chocalho;quenia;0.94;1;1.04;1.03;245.435;860.574
+feltro;Abafada;acustica;0.32;0.2;0.25;0.6;172.271;559.639

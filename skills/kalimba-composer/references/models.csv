@@ -1,0 +1,58 @@
+﻿ID;Name;Source;Root;Default_voice;Tines;Low;High;Pitch_classes
+c17;Clássica 17 · Dó;Padrão;C;acustica;17;C4;E6;C D E F G A B
+c21;Estendida 21 · Dó;Padrão;C;acustica;21;F3;E6;C D E F G A B
+c5;Mini 5 · Dó;Virtual;C;cristal;5;C4;G4;C D E F G
+c6;Mini 6 · Dó;Virtual;C;cristal;6;C4;A4;C D E F G A
+c8;Mini 8 · Dó;Virtual;C;cristal;8;C4;C5;C D E F G A B
+c10;Diatônica 10 · Dó;Virtual;C;caixa;10;C4;E5;C D E F G A B
+c12;Diatônica 12 · Dó;Virtual;C;caixa;12;C4;G5;C D E F G A B
+c13;Diatônica 13 · Dó;Virtual;C;caixa;13;C4;A5;C D E F G A B
+c15;Diatônica 15 · Dó;Virtual;C;caixa;15;C4;C6;C D E F G A B
+c16;Diatônica 16 · Dó;Virtual;C;caixa;16;C4;D6;C D E F G A B
+c18;Diatônica 18 · Dó;Virtual;C;caixa;18;C4;F6;C D E F G A B
+c19;Diatônica 19 · Dó;Virtual;C;caixa;19;C4;G6;C D E F G A B
+c20;Diatônica 20 · Dó;Virtual;C;caixa;20;C4;A6;C D E F G A B
+c24;Diatônica 24 · Dó;Virtual;C;caixa;24;C4;E7;C D E F G A B
+b17;Diatônica 17 · Si;Virtual;B;placa;17;B3;D#6;C# D# E F# G# A# B
+bb17;Diatônica 17 · Si♭;Virtual;A#;placa;17;A#3;D6;C D D# F G A A#
+d17;Diatônica 17 · Ré;Virtual;D;placa;17;D4;F#6;C# D E F# G A B
+a17;Diatônica 17 · Lá;Virtual;A;placa;17;A3;C#6;C# D E F# G# A B
+g17;Diatônica 17 · Sol;Virtual;G;grave;17;G3;B5;C D E F# G A B
+low17;Diatônica 17 · Dó grave;Virtual;C;grave;17;C3;E5;C D E F G A B
+f21;Diatônica 21 · Fá;Virtual;F;grave;21;F3;E6;C D E F G A A#
+p7;Penta 7 · Dó;Virtual;C;placa;7;C4;D5;C D E G A
+p9;Penta 9 · Lá m;Virtual;A;placa;9;A3;E5;C D E G A
+p11;Penta 11 · Sol;Virtual;G;placa;11;G3;G5;D E G A B
+p12;Penta 12 · Lá m;Virtual;A;placa;12;A3;C6;C D E G A
+p15;Modal 15 · Hirajōshi;Virtual;D;placa;15;D4;A#6;D E F A A#
+p17;Diatônica 17 · Lá menor;Virtual;A;placa;17;A3;C6;C D E F G A B
+p17-h;Harmônica 17 · Ré m harmônica;Virtual;D;placa;17;D4;F6;C# D E F G A A#
+x17;Cromática 17 · C4 a E5;Virtual;C;placa;17;C4;E5;C C# D D# E F F# G G# A A# B
+x24;Cromática 24 · C4 a B5;Virtual;C;placa;24;C4;B5;C C# D D# E F F# G G# A A# B
+x30;Cromática 30 · G3 a C6;Virtual;C;placa;30;G3;C6;C C# D D# E F F# G G# A A# B
+x32;Cromática 32 · F3 a C6;Virtual;C;placa;32;F3;C6;C C# D D# E F F# G G# A A# B
+x34;Cromática 34 · F3 a D6;Virtual;C;placa;34;F3;D6;C C# D D# E F F# G G# A A# B
+x36;Cromática 36 · F3 a E6;Virtual;C;placa;36;F3;E6;C C# D D# E F F# G G# A A# B
+x37;Cromática 37 · C3 a C6;Virtual;C;placa;37;C3;C6;C C# D D# E F F# G G# A A# B
+x38;Cromática 38 · C3 a C#6;Virtual;C;placa;38;C3;C#6;C C# D D# E F F# G G# A A# B
+x41;Cromática 41 · C3 a E6;Virtual;C;placa;41;C3;E6;C C# D D# E F F# G G# A A# B
+x42;Cromática 42 · C3 a F6;Virtual;C;placa;42;C3;F6;C C# D D# E F F# G G# A A# B
+x48;Cromática 48 · C3 a B6;Virtual;C;placa;48;C3;B6;C C# D D# E F F# G G# A A# B
+x49;Cromática 49 · C3 a C7;Virtual;C;placa;49;C3;C7;C C# D D# E F F# G G# A A# B
+x61;Cromática 61 · C2 a C7;Virtual;C;placa;61;C2;C7;C C# D D# E F F# G G# A A# B
+hb5;HOKEMA B5;HOKEMA;F;placa;5;F4;C6;C F G#
+hb7;HOKEMA B7;HOKEMA;C;placa;7;E3;A4;C D E G A
+hb9;HOKEMA B9;HOKEMA;A;placa;9;A3;E5;C E F A B
+sansula9;Sansula Basic;HOKEMA;A;membrana;9;A3;E5;C E F A B
+hb11;HOKEMA B11 Melody;HOKEMA;G;placa;11;G3;A5;C D E F# G A B
+sansula11;Sansula Basic Melody;HOKEMA;G;membrana;11;G3;A5;C D E F# G A B
+hb15;HOKEMA B15;HOKEMA;G;placa;15;G3;G5;C D E F# G A B
+hb17;HOKEMA B17;HOKEMA;C;placa;17;C4;E6;C D E F G A B
+ht15;Hugh Tracey Alto · Sol;Referência;G;caixa;15;G3;G5;C D E F# G A B
+ht17;Hugh Tracey Treble · Sol;Referência;G;caixa;17;B3;D6;C D E F# G A B
+htbb;Hugh Tracey Treble · Si♭;Referência;A#;caixa;17;A#3;D6;C D D# F G A A#
+htd;Hugh Tracey Treble · Ré;Referência;D;caixa;17;B3;D6;C# D E F# G A B
+hl17;Hluru EQ 17 · Dó;Hluru;C;eletrica;17;C4;E6;C D E F G A B
+hl21;Hluru EQ 21 · Dó;Hluru;C;eletrica;21;F3;E6;C D E F G A B
+hl34c;Hluru 34 · Dó;Hluru;C;placa;34;F3;F6;C C# D D# E F F# G G# A A# B
+hl34b;Hluru 34 · Si;Hluru;B;placa;34;E3;E6;C C# D D# E F F# G G# A A# B

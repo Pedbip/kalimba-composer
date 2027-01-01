@@ -1,0 +1,16 @@
+{
+  "name": "pedbip-kalimba",
+  "owner": {
+    "name": "Pedbip"
+  },
+  "plugins": [
+    {
+      "name": "kalimba-composer",
+      "source": "./",
+      "description": "Compose for 57 kalimba layouts and 11 voices, mix duets and trios, export audio, tabs, stems and MIDI."
+    }
+  ],
+  "metadata": {
+    "description": "Install Kalimba Composer for AI-assisted composition, local synthesis and multi-instrument sessions."
+  }
+}

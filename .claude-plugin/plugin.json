@@ -1,0 +1,10 @@
+{
+  "name": "kalimba-composer",
+  "version": "6.0.0",
+  "description": "Write kalimba solos, duets and trios across 57 layouts and 11 voices. Mix other Composer skills.",
+  "author": {
+    "name": "Pedbip"
+  },
+  "homepage": "https://github.com/Pedbip/kalmiba-composer",
+  "repository": "https://github.com/Pedbip/kalmiba-composer"
+}
