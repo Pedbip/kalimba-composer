@@ -3,7 +3,7 @@ name: kalimba-composer
 description: Compose, play, arrange, edit and render original kalimba music. Use for kalimba, calimba, thumb piano, Sansula, HOKEMA, Hluru and Hugh Tracey layouts, solos, duos, trios, alternate tunings, scales, numbered tabs, retuning, cents, chord inversions, gestures, timbre, stereo synthesis, MIDI, WAV, MP3 and stems. Mix with Omnichord, Stylophone, Handpan, Handmusic, LIVEN Ambient, Kaossilator, Chiptune, Seaboard, Theremin and Otamatone Composer. Atende pedidos de kalimba, piano de polegar, tablatura, duplas e trios.
 ---
 
-# Kalimba Composer 6.0.0
+# Kalimba Composer 6.0.1
 
 Use this instrument to answer playing questions and to make original music. Respond in the user's language. For an arrangement, start with the desired duration, roles, mood and any fixed cue points. Preserve the user's notes and existing choices on edits. Give each player a physical map, voice and independent gestures. Where the brief leaves room, choose musical defaults, finish the work and describe those choices.
 

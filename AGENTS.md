@@ -1,6 +1,6 @@
 # Composing with Kalimba Composer
 
-For kalimba questions or original music, read [the skill](skills/kalimba-composer/SKILL.md) first. Keep source files in `skills/kalimba-composer`. Copies in agent installation folders are for discovery. The GitHub repository is `Pedbip/kalmiba-composer`. The installed skill is `kalimba-composer`.
+For kalimba questions or original music, read [the skill](skills/kalimba-composer/SKILL.md) first. Keep source files in `skills/kalimba-composer`. Copies in agent installation folders are for discovery. The source is [Pedbip/kalimba-composer](https://github.com/Pedbip/kalimba-composer).
 
 ## From a request to an arrangement
 

@@ -17,6 +17,7 @@ PYTHON = ENV / ("Scripts/python.exe" if os.name == "nt" else "bin/python")
 
 # Only a known stock tree is eligible for an in-place upgrade.
 V5_DIGEST = "c3de3e0ee10466f8d6eb8796c16d33ad09a4bf3187a783fbb7c54d50a2f77fd4"
+V600_DIGEST = "dd1e2b0b30e7717cb2a0236dabd3bf61f0d91997d769480014272f92744d5611"
 
 
 def stock_release(path, files):
@@ -24,7 +25,7 @@ def stock_release(path, files):
     for f in sorted(files, key=lambda p: p.as_posix()):
         data = (path / f).read_bytes().replace(b"\r\n", b"\n")
         value.update(f.as_posix().encode() + b"\0" + hashlib.sha256(data).digest())
-    return value.hexdigest() == V5_DIGEST
+    return value.hexdigest() in {V5_DIGEST, V600_DIGEST}
 
 
 def register(agent, user):

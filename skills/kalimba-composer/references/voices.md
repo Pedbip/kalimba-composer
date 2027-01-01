@@ -4,7 +4,7 @@ Model selects the notes and tine locations. Voice selects the resonator. Gesture
 
 ## All 11 voices
 
-Listen to [the 44-second comparison](https://github.com/Pedbip/kalmiba-composer/blob/main/previews/voices.mp3). Every four seconds the next instrument plays C4, E4 and G4 with the same open touch. The table gives design suggestions. [Exact factors](voices.csv) and [measured anchors](profiles.csv) give the implemented settings.
+Listen to [the 44-second comparison](https://github.com/Pedbip/kalimba-composer/blob/main/previews/voices.mp3). Every four seconds the next instrument plays C4, E4 and G4 with the same open touch. The table gives design suggestions. [Exact factors](voices.csv) and [measured anchors](profiles.csv) give the implemented settings.
 
 | Start | Voice | Sound and useful role | What to control |
 |---|---|---|---|

@@ -1,8 +1,8 @@
-# Kalimba Composer 6.0.0
+# Kalimba Composer 6.0.1
 
 An AI agent skill and offline instrument for **kalimba solos, duets and trios**. Choose from 57 tine layouts and 11 synthesized voices. Write independent parts, play them together, and export stereo WAV, MP3, MIDI, numbered tablature and separate tracks.
 
-[Hear the trio](https://raw.githubusercontent.com/Pedbip/kalmiba-composer/main/previews/trio.mp3) · [Compare all 11 voices](https://raw.githubusercontent.com/Pedbip/kalmiba-composer/main/previews/voices.mp3) · [Download the offline instrument](https://raw.githubusercontent.com/Pedbip/kalmiba-composer/main/skills/kalimba-composer/assets/Kalimba.html) · [Português](docs/primeiros-passos.md)
+[Hear the trio](https://raw.githubusercontent.com/Pedbip/kalimba-composer/main/previews/trio.mp3) · [Compare all 11 voices](https://raw.githubusercontent.com/Pedbip/kalimba-composer/main/previews/voices.mp3) · [Download the offline instrument](https://raw.githubusercontent.com/Pedbip/kalimba-composer/main/skills/kalimba-composer/assets/Kalimba.html) · [Português](docs/primeiros-passos.md)
 
 ![Three parts in the offline Kalimba Composer editor](docs/trio.png)
 
@@ -21,12 +21,12 @@ Download [Kalimba.html](skills/kalimba-composer/assets/Kalimba.html) and open th
 
 ## Install for an AI agent
 
-Choose one method per client. The repository is spelled **kalmiba-composer** and the skill and plugin are spelled **kalimba-composer**. The repository hosts its own Codex and Claude Code marketplace manifests. The Python renderer needs Python 3.10+ with [these dependencies](skills/kalimba-composer/scripts/requirements.txt). After installation, the kalimba engine runs locally.
+Choose one method per client. The repository hosts its own Codex and Claude Code marketplace manifests. The Python renderer needs Python 3.10+ with [these dependencies](skills/kalimba-composer/scripts/requirements.txt). After installation, the kalimba engine runs locally.
 
 ### Codex marketplace
 
 ```sh
-codex plugin marketplace add Pedbip/kalmiba-composer
+codex plugin marketplace add Pedbip/kalimba-composer
 codex plugin add kalimba-composer@pedbip-kalimba
 codex plugin list --marketplace pedbip-kalimba
 ```
@@ -34,23 +34,23 @@ codex plugin list --marketplace pedbip-kalimba
 ### Claude Code marketplace
 
 ```text
-/plugin marketplace add Pedbip/kalmiba-composer
+/plugin marketplace add Pedbip/kalimba-composer
 /plugin install kalimba-composer@pedbip-kalimba
 ```
 
 ### Skills CLI or manual ZIP
 
 ```sh
-npx skills add Pedbip/kalmiba-composer --skill kalimba-composer
+npx skills add Pedbip/kalimba-composer --skill kalimba-composer
 ```
 
-Or download [the repository ZIP](https://github.com/Pedbip/kalmiba-composer/archive/refs/heads/main.zip) and copy only `skills/kalimba-composer` into your agent's skills directory. For these methods, install dependencies from the skill directory with `python -m pip install -r scripts/requirements.txt`. Start a new agent session after installation.
+Or download [the repository ZIP](https://github.com/Pedbip/kalimba-composer/archive/refs/heads/main.zip) and copy only `skills/kalimba-composer` into your agent's skills directory. For these methods, install dependencies from the skill directory with `python -m pip install -r scripts/requirements.txt`. Start a new agent session after installation.
 
 ### Git and Python
 
 ```sh
-git clone https://github.com/Pedbip/kalmiba-composer.git
-cd kalmiba-composer
+git clone https://github.com/Pedbip/kalimba-composer.git
+cd kalimba-composer
 python setup.py --test
 python compose.py --demo --stems --out output/first
 ```
